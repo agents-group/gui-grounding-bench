@@ -1,5 +1,7 @@
 # Interface Bench
 
+[![Deploy dashboard to GitHub Pages](https://github.com/agents-group/gui-grounding-bench/actions/workflows/pages.yml/badge.svg)](https://github.com/agents-group/gui-grounding-bench/actions/workflows/pages.yml)
+
 一个可复现的 **computer-use 元素定位 + 下一步动作** 评测项目。
 
 同一张截图上，模型需要完成两件事：
@@ -49,7 +51,7 @@ python serve.py --port 8765
 - 一并带上 `data/`（用例图片）、`docs/`（校验图）和 `results/latest.json`
 - 首次运行会自动开启 Pages（Source = GitHub Actions）
 
-访问地址：`https://agents-group.github.io/gui-grounding-bench/`
+线上站点：`https://agents-group.github.io/gui-grounding-bench/`
 
 本地模拟 Pages 子路径：
 
