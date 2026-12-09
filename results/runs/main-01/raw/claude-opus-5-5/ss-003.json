@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-003",
+  "content": "{\"elements\":[{\"name\":\"display calendar in week view\",\"role\":\"tab\",\"bbox\":[300,250,210,150]}],\"action\":{\"type\":\"click\",\"x\":405,\"y\":325,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Week tab\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 89,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3796,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3792,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3885
+  },
+  "latency_ms": 7719
+}

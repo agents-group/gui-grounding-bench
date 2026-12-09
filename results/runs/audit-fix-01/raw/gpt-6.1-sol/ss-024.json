@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-024",
+  "content": "{\"elements\":[{\"name\":\"click the fork icon on the right side of the a11y project row\",\"role\":\"icon\",\"bbox\":[1722,698,26,28]}],\"action\":{\"type\":\"click\",\"x\":1735,\"y\":712,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the fork icon in the a11y project row.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3947,
+    "completion_tokens": 121,
+    "total_tokens": 4068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3945
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "latency_ms": 6387
+}

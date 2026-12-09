@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-054",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"input word to search in wikidata\",\n      \"role\": \"textbox\",\n      \"bbox\": [1938, 116, 510, 70]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2193,\n    \"y\": 151,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Search Wikidata input box to focus it for typing a search query.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 740,
+    "total_tokens": 2227,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 595,
+      "text_tokens": 145
+    }
+  },
+  "latency_ms": 20855
+}

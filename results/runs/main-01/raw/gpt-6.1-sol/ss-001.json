@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-001",
+  "content": "{\"elements\":[{\"name\":\"change the language to be translated into\",\"role\":\"button\",\"bbox\":[0,1382,1080,160]}],\"action\":{\"type\":\"click\",\"x\":540,\"y\":1462,\"reason\":\"Open Translate into to change the destination language.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2873,
+    "completion_tokens": 61,
+    "total_tokens": 2934,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2871
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4565
+}

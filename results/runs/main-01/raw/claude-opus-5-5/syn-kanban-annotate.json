@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-kanban-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search board\",\"role\":\"textbox\",\"bbox\":[701,116,340,39]},{\"name\":\"New task\",\"role\":\"button\",\"bbox\":[1161,115,150,40]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1321,115,90,40]},{\"name\":\"Assignee\",\"role\":\"button\",\"bbox\":[1241,246,40,38]}],\"action\":{\"type\":\"type\",\"x\":871,\"y\":135,\"text\":\"login bug\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Type query into search board field\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 177,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2223,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2219,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2400
+  },
+  "latency_ms": 11406
+}

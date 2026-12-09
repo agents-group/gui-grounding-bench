@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-014",
+  "content": "{\"elements\":[{\"name\":\"don't show post previews\",\"role\":\"toggle\",\"bbox\":[442,1137,36,36]}],\"action\":{\"type\":\"click\",\"x\":459,\"y\":1155,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Uncheck Show post previews checkbox\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 99,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5223,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5219,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5322
+  },
+  "latency_ms": 5003
+}

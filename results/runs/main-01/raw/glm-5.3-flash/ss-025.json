@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-025",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"add this song to library\", \"role\": \"button\", \"bbox\": [400, 145, 740, 130]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 700,\n    \"y\": 205,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Add to Library' option at the top of the context menu to add the song to the library.\"\n  }\n}",
+  "reasoning": "The user wants to locate \"Add to Library\" in the context menu. The menu shows \"Add to Library\" with a + icon at the top of the popup menu. The bounding box appears to be roughly from x=400 to x=1140, y=145 to y=270. The click point would be around [700, 205].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4144,
+    "completion_tokens": 187,
+    "total_tokens": 4331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "latency_ms": 6932
+}

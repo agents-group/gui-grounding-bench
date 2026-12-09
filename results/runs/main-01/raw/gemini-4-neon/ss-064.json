@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-064",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"insert an image\",\n      \"role\": \"button\",\n      \"bbox\": [218, 282, 24, 22]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 230,\n    \"y\": 293,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the insert image icon on the bottom toolbar\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 1017,
+    "total_tokens": 2475,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 884,
+      "text_tokens": 133
+    }
+  },
+  "latency_ms": 48228
+}

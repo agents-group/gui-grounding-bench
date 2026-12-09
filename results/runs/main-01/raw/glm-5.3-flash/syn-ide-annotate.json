@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-ide-annotate",
+  "content": "{\"elements\": [{\"name\": \"Search files\", \"role\": \"textbox\", \"bbox\": [862, 114, 238, 38]}, {\"name\": \"Run\", \"role\": \"button\", \"bbox\": [1181, 114, 110, 38]}, {\"name\": \"File explorer\", \"role\": \"other\", \"bbox\": [41, 145, 197, 37]}, {\"name\": \"Terminal\", \"role\": \"other\", \"bbox\": [293, 766, 1117, 112]}], \"action\": {\"type\": \"press_key\", \"x\": 852, \"y\": 470, \"text\": \"\", \"key\": \"Enter\", \"direction\": \"\", \"reason\": \"Press Enter in the focused editor to run the current file\"}}",
+  "reasoning": "Let me analyze the screenshot.\n\nElements requested:\n1. \"Search files\" — a search input box at around x=862-1100, y=115-152. Center approx [981, 133]. Bounding box roughly [862, 114, 238, 38].\n2. \"Run\" — a button at approx [1181, 115] to [1291, 152]. Center [1236, 133]. Bounding box [1181, 114, 110, 38].\n3. \"File explorer\" — likely the \"Explorer\" item in the sidebar at [41, 145] to [238, 182]. Center [139, 163]. Bounding box [41, 145, 197, 37].\n4. \"Terminal\" — the terminal panel at bottom, approx [293, 766] to [1410, 877]. Bounding box [293, 766, 1117, 111].\n\nTask 2: Press Enter to run current file. Use type=\"press_key\", key=\"Enter\". x/y may be the focused editor center — editor center approx [852, 470].\n\nReturn JSON only.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2085,
+    "completion_tokens": 436,
+    "total_tokens": 2521,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 260
+    }
+  },
+  "latency_ms": 7695
+}

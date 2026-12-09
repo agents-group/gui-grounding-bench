@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-031",
+  "content": "{\"elements\":[{\"name\":\"view personal information\",\"role\":\"button\",\"bbox\":[1026,301,88,88]}],\"action\":{\"type\":\"click\",\"x\":1070,\"y\":345,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Profile icon opens personal information\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 91,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4255,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4251,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4346
+  },
+  "latency_ms": 8592
+}

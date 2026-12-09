@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-032",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"stop sharing my location\", \"role\": \"toggle\", \"bbox\": [550, 658, 107, 55]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 603,\n    \"y\": 686,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the green 'Share My Location' toggle to turn it off and stop sharing my location\"\n  }\n}",
+  "reasoning": "The task is to stop sharing my location. In the Find My app, there's a \"Share My Location\" toggle in the Me panel. The toggle is currently green (on). To stop sharing my location, I need to click the toggle next to \"Share My Location\".\n\nThe toggle appears to be located at approximately x=603, y=685 in the screenshot. The toggle switch is at around [550, 660] to [655, 712]. Let me estimate the bounding box: the toggle center is around (603, 686). The toggle width is about 105 pixels, height about 52 pixels.\n\nSo bbox would be approximately [550, 660, 105, 52].\n\nThe click point would be [603, 686].\n\nThe element name should be \"stop sharing my location\" as given in the request. Role: toggle.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 5334,
+    "completion_tokens": 298,
+    "total_tokens": 5632,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 187
+    }
+  },
+  "latency_ms": 8817
+}

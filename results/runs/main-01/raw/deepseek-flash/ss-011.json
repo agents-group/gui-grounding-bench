@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-011",
+  "content": "{\"elements\":[{\"name\":\"follow sadie gurman\",\"role\":\"button\",\"bbox\":[394,1263,98,36]}],\"action\":{\"type\":\"click\",\"x\":443,\"y\":1281,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Follow button next to Sadie Gurman's byline.\"}}",
+  "reasoning": "We need answer JSON only. Need locate follow Sadie Gurman. Screenshot 2560x1440. Target \"follow sadie gurman\" likely Follow button next to By Sadie Gurman. Need bbox and click point. We need exact one element. Need infer coords. In image, \"By Sadie Gurman\" around x=107-383 y=1278 maybe, Follow button box at x=394-492? Let's inspect. At bottom screenshot: \"By Sadie Gurman [Follow] and Alex Leary [Follow]\" at y around 1279. Follow buttons outlined. First Follow after Sadie Gurman: bbox roughly [394,1263,98,35]? Need precise. Let's estimate from screenshot dimensions. Text \"By Sadie Gurman\" begins x=107, y baseline maybe 1292. The first Follow button: appears x=395 to 491, y=1264 to 1299. Center x~443 y~1281. Second follow x=778-875. The target name \"follow sadie gurman\" — could be button with text Follow next to author. Role button. bbox [394,1263,98,36]. action click at center [443,1281]. Need ensure coordinates.\n\nLet's map from visual: Image displayed 2560x1440. Article starts x=105. Byline at y=1280. \"By Sadie Gurman\" ends around 382. Follow button left edge maybe 396, top 1264, height 36, width 96. Center 444,1282.\n\nNeed return JSON exactly schema. Elements one. No markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1314,
+    "completion_tokens": 424,
+    "total_tokens": 1738,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 353
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1314
+  },
+  "latency_ms": 4016
+}

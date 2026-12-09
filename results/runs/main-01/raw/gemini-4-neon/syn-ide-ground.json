@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-ide-ground",
+  "content": "{\"elements\": [{\"name\": \"Debug\", \"role\": \"button\", \"bbox\": [1302, 115, 108, 36]}], \"action\": {\"type\": \"click\", \"x\": 1356, \"y\": 133, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the Debug button to start debugging the current file.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 2649,
+    "total_tokens": 4114,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2553,
+      "text_tokens": 96
+    }
+  },
+  "latency_ms": 33032
+}

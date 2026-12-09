@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "syn-mail-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search mail\", \"role\": \"textbox\", \"bbox\": [701, 115, 420, 40]},\n    {\"name\": \"Compose\", \"role\": \"button\", \"bbox\": [1042, 185, 160, 43]},\n    {\"name\": \"Settings\", \"role\": \"button\", \"bbox\": [1341, 186, 40, 41]},\n    {\"name\": \"Inbox\", \"role\": \"tab\", \"bbox\": [38, 145, 198, 37]}\n  ],\n  \"action\": {\n    \"type\": \"type\",\n    \"x\": 911,\n    \"y\": 135,\n    \"text\": \"quarterly report\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Type 'quarterly report' into the Search mail textbox.\"\n  }\n}",
+  "reasoning": "**Identifying Mail Search**\n\nI'm currently pinpointing the precise coordinates for the \"Search mail\" functionality within the provided screenshot. My initial estimations are being refined through careful measurement of the search box's boundaries.\n\n**Refining Search Coordinates**\n\nI've honed in on the search bar's dimensions. It appears to span from approximately x=700 to x=1120 horizontally, with a height of around 40 pixels, starting near y=115.\n\n**Adjusting Mail Coordinates**\n\nI've refined the vertical positioning for \"Compose,\" noting its bounding box is approximately y=185 to y=228. This is lower than the search bar, with each email row consistently measuring around 71 pixels in height.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 1459,
+    "total_tokens": 2983,
+    "prompt_tokens_details": {
+      "text_tokens": 432
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1224,
+      "text_tokens": 235
+    }
+  },
+  "latency_ms": 9819
+}

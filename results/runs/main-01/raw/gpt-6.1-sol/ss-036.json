@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-036",
+  "content": "{\"elements\":[{\"name\":\"check battery usage history\",\"role\":\"tab\",\"bbox\":[21,539,266,62]}],\"action\":{\"type\":\"click\",\"x\":154,\"y\":570,\"reason\":\"Open Usage History to check battery usage history.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1658,
+    "completion_tokens": 55,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1656
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5372
+}

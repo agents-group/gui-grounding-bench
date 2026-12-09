@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-057",
+  "content": "{\"elements\": [{\"name\": \"check email and account\", \"role\": \"button\", \"bbox\": [21, 202, 322, 50]}], \"action\": {\"type\": \"click\", \"x\": 182, \"y\": 227, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click on Email and accounts to check email and account\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1486,
+    "completion_tokens": 990,
+    "total_tokens": 2476,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 895,
+      "text_tokens": 95
+    }
+  },
+  "latency_ms": 16741
+}

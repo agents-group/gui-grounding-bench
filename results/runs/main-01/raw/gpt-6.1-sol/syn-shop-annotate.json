@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-shop-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search products\",\"role\":\"textbox\",\"bbox\":[481,112,420,46]},{\"name\":\"Size Large\",\"role\":\"button\",\"bbox\":[1041,521,70,42]},{\"name\":\"Add to cart\",\"role\":\"button\",\"bbox\":[901,603,280,58]},{\"name\":\"Reviews\",\"role\":\"button\",\"bbox\":[901,696,180,41]}],\"action\":{\"type\":\"click\",\"x\":1076,\"y\":542,\"reason\":\"Select size Large.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1662,
+    "completion_tokens": 110,
+    "total_tokens": 1772,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1660
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4253
+}

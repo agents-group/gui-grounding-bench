@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-chat-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search messages\",\"role\":\"textbox\",\"bbox\":[701,119,420,40]},{\"name\":\"Channel list\",\"role\":\"other\",\"bbox\":[41,150,198,221]},{\"name\":\"Attach file\",\"role\":\"button\",\"bbox\":[1181,840,40,42]},{\"name\":\"Send\",\"role\":\"button\",\"bbox\":[1291,840,110,42]}],\"action\":{\"type\":\"click\",\"x\":1346,\"y\":861,\"reason\":\"Click Send to send the current message.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1661,
+    "completion_tokens": 172,
+    "total_tokens": 1833,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1659
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 56
+    }
+  },
+  "latency_ms": 5641
+}

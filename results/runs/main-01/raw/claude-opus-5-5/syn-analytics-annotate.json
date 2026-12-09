@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-analytics-annotate",
+  "content": "{\"elements\":[{\"name\":\"Date range\",\"role\":\"button\",\"bbox\":[981,115,199,40]},{\"name\":\"Export\",\"role\":\"button\",\"bbox\":[1201,115,109,40]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1321,115,89,40]},{\"name\":\"Refresh\",\"role\":\"icon\",\"bbox\":[1322,178,38,36]}],\"action\":{\"type\":\"click\",\"x\":1080,\"y\":135,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open date range picker\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 173,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2217,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2213,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2390
+  },
+  "latency_ms": 12123
+}

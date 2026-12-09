@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-027",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"launch the photos app\",\n      \"role\": \"icon\",\n      \"bbox\": [630, 230, 180, 180]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 720,\n    \"y\": 320,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Photos app icon to launch it\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1456,
+    "completion_tokens": 1258,
+    "total_tokens": 2714,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1123,
+      "text_tokens": 135
+    }
+  },
+  "latency_ms": 21324
+}

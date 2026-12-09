@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-014",
+  "content": "{\"elements\":[{\"name\":\"don't show post previews\",\"role\":\"toggle\",\"bbox\":[448,1148,26,26]}],\"action\":{\"type\":\"click\",\"x\":461,\"y\":1161,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the 'Show post previews' checkbox to turn off post previews.\"}}",
+  "reasoning": "We need answer JSON only. Need locate requested UI element \"don't show post previews\" — likely checkbox labeled \"Show post previews\" currently checked. The target name is \"don't show post previews\" perhaps implies toggling existing \"Show post previews\" checkbox. Need bounding box and click point. Screenshot 2560x1440. Checkbox at around x=457, y=1158? Let's inspect coordinates.\n\nImage: \"Posting\" section. Checkbox for \"Auto-fetch submission titles\" at x approx 457, y 1069, and \"Show post previews\" x approx 457, y 1158. Target don't show post previews likely this checkbox. Bbox [450,1148,24,24] maybe. Need exact center [460,1160]. Let's compute from visual: screenshot shown 2560x1440 (yes). The checkbox square for Show post previews appears at x ~449 to 469, y ~1149 to 1169. Center ~459,1159. Use bbox [448,1148,26,26] maybe. Need role toggle? It's checkbox, role toggle likely. Name exact \"don't show post previews\" or exact element name from request? They said name=\"don't show post previews\" — don't show post previews. Return exact element name from request. So name maybe \"don't show post previews\". role toggle.\n\nAction click at [459,1158]. Need JSON only. Ensure no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1314,
+    "completion_tokens": 398,
+    "total_tokens": 1712,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 325
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1314
+  },
+  "latency_ms": 2584
+}

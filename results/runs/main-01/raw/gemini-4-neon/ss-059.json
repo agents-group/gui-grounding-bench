@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-059",
+  "content": "{\"elements\": [{\"name\": \"open the menu\", \"role\": \"button\", \"bbox\": [1, 28, 62, 62]}], \"action\": {\"type\": \"click\", \"x\": 32, \"y\": 59, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the Menu button in the top-left corner to open the menu\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 636,
+    "total_tokens": 2109,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 543,
+      "text_tokens": 93
+    }
+  },
+  "latency_ms": 21763
+}

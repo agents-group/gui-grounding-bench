@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-032",
+  "content": "{\"elements\":[{\"name\":\"stop sharing my location\",\"role\":\"toggle\",\"bbox\":[551,657,99,49]}],\"action\":{\"type\":\"click\",\"x\":600,\"y\":682,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Share My Location toggle to stop sharing location.\"}}",
+  "reasoning": "We need answer JSON only. Need locate \"stop sharing my location\" element. Screenshot Find My Me pane. There's \"Share My Location\" toggle currently on (green). Instruction \"stop sharing my location\" likely click toggle to turn off. Target name is \"stop sharing my location\" perhaps accessibility label? Need bounding box of toggle likely around x 603? Let's inspect image dimensions. Left panel x 30-720. Share My Location row at y ~680. Text x 100-382. Toggle at x 551-650? y 657-706. Center around 600,682. Need exact bbox. Let's derive.\n\nImage 2360x1640. The UI displayed screenshot dimensions exactly. Left pane width ~692 from x 30 to 722. Share My Location label y ~674. Toggle green rectangle x 551 to 650, y 658 to 705? Center ~600,681.\n\nNeed return elements one object name exact \"stop sharing my location\", role toggle, bbox [551,658,99,47] maybe. Action click center x600 y681. Need ensure target is the toggle itself. \"stop sharing my location\" not text. We need maybe element is Share My Location toggle. Name requested \"stop sharing my location\" maybe could be in context menu? But visible only toggle. Need use exact requested name. Could bbox include row/toggle. Let's estimate carefully.\n\nScreenshot shown likely original at 2360x1640 and displayed maybe same. Share row in panel:\n\"Share My Location\" baseline around y 674. Toggle green outer bbox x551? Let's zoom mentally. Green toggle from x551 to 650 and y657 to 706. iOS UISwitch dimensions 51x31 points at scale? But screenshot pixels maybe 99x48 due retina 2x? Could be. Toggle knob white at x608-646. Outer green x552-650, y657-706. Yes.\n\nNeed JSON only. Action click. Could click center of toggle. Provide no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1330,
+    "completion_tokens": 497,
+    "total_tokens": 1827,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 433
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1330
+  },
+  "latency_ms": 4456
+}

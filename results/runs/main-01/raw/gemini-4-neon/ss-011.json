@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-011",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"follow sadie gurman\",\n      \"role\": \"button\",\n      \"bbox\": [385, 1266, 121, 48]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 445,\n    \"y\": 1290,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Follow button next to Sadie Gurman\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1481,
+    "completion_tokens": 1154,
+    "total_tokens": 2635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1016,
+      "text_tokens": 138
+    }
+  },
+  "latency_ms": 23362
+}

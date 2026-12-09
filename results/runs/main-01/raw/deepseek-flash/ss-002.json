@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-002",
+  "content": "{\"elements\":[{\"name\":\"copy link to share\",\"role\":\"button\",\"bbox\":[575,2085,210,150]}],\"action\":{\"type\":\"click\",\"x\":680,\"y\":2160,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Select the Copy link option in the share sheet.\"}}",
+  "reasoning": "We need answer JSON only. Need locate \"copy link to share\" likely visible \"Copy link\" in share sheet. Need bbox coordinates pixels. Screenshot 1080x2400. \"Copy link\" icon chain and text at lower panel. Need estimate bbox element perhaps text/button. The target name exact \"copy link to share\" but UI says Copy link. Need return one element bbox for the Copy link option. Then action click center.\n\nNeed determine coordinates. Image 1080 wide. Share sheet row bottom icons: WeChat x~230 y~1690? Let's inspect. Screenshot displayed 1080x2400. Copy link icon around x=680? Text \"Copy link\" centered x~680, y~1780? Let's estimate more accurately.\n\nIn screenshot: bottom share sheet spans y ~1692 to 2400? Actually white panel starts around y=1695. \"Share to\" y~1785? Wait displayed image dimensions maybe 1080x2400 original. The text \"Share to\" appears around y=1774? Let's map from visual.\n\nImage shown 1080 x 2400. White bottom sheet starts at y~1695. Header \"Share to\" around y=1770. Icons row around y=1910? Labels at y=2000? Second row icons y=2120 labels y=2210. Let's calculate using pixel proportions from displayed. In screenshot, header Share to at maybe y=1777. First row icons around y=1936, labels y=2010. Second row icons around y=2120, labels y=2204. Copy link at x~680 y~2122 icon, label y~2200. The clickable element could bbox [573, 2080, 215, 150]? Need center.\n\nLet's use actual known dimensions: The image is 1080x2400. The bottom sheet starts around 1693 (visible top rounded corners). There are two rows. In the displayed, \"Copy link\" label line near y=2202. Icon at y=2131. So button center maybe x=680, y=2160 or 2190. Click point should center of target. If target is \"copy link to share\" entire option maybe bounding box [572, 2080, 220, 170] center [682, 2165]. Need be precise.\n\nLet's measure by pixel positions based on text. The row labels from screenshot: \"WeChat\" at x~119 y~2206. \"Moments\" x~403 y~2206. \"Copy link\" x~681 y~2206. \"More\" x~937 y~2206. So text baseline. Icon row y~2129. Button extends maybe y 2080-2235. Center y maybe 2157. x center of \"Copy link\" around 680. So action click [680, 2170] or [680, 2160]. Need ensure clicking the option, maybe center includes text/icon. Usually center of cell [680, 2160] is fine. Let's choose y=2160 (between icon and label). bbox perhaps [575, 2070, 210, 175]. Width maybe 220. Need exact element name from request: \"copy link to share\". Role button. bbox [573, 2082, 216, 168]? Hmm.\n\nNeed return only JSON. No markdown. Need exact schema. \"elements\": [{\"name\":\"copy link to share\",\"role\":\"button\",\"bbox\":[575, 2075, 210, 170]}], action type click x 680 y 2160 reason.\n\nNeed consider if \"copy link to share\" could refer chain icon only? But likely option. Bbox must include icon+text. Let's maybe use [580, 2090, 200, 140]? Better to cover icon and label. Icon around y=2127, label around y=2200. So bbox y=2085 height=150. x=575 width=210. Center y=2160, x=680. Fine.\n\nLet's produce JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1287,
+    "completion_tokens": 948,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 883
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1287
+  },
+  "latency_ms": 6019
+}

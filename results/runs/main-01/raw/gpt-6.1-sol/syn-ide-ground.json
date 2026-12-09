@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-ide-ground",
+  "content": "{\"elements\":[{\"name\":\"Debug\",\"role\":\"button\",\"bbox\":[1301,119,110,37]}],\"action\":{\"type\":\"click\",\"x\":1356,\"y\":137,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Start debugging the current file.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1613,
+    "completion_tokens": 59,
+    "total_tokens": 1672,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1611
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3324
+}

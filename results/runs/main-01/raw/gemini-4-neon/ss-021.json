@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-021",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"add a new one\",\n      \"role\": \"button\",\n      \"bbox\": [1772, 16, 84, 64]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1814,\n    \"y\": 48,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the '+' button in the top navigation bar to add a new item.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 1235,
+    "total_tokens": 2713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1096,
+      "text_tokens": 139
+    }
+  },
+  "latency_ms": 22794
+}

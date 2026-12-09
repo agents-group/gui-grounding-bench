@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-02",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"switch on do not disturb mode\",\n      \"role\": \"toggle\",\n      \"bbox\": [972, 108, 268, 124]\n    },\n    {\n      \"name\": \"adjust keyboard brightness\",\n      \"role\": \"button\",\n      \"bbox\": [972, 252, 124, 124]\n    },\n    {\n      \"name\": \"go to music app\",\n      \"role\": \"button\",\n      \"bbox\": [704, 704, 84, 84]\n    },\n    {\n      \"name\": \"bluetooth\",\n      \"role\": \"button\",\n      \"bbox\": [700, 212, 230, 62]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1106,\n    \"y\": 170,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Do Not Disturb tile in Control Center to switch on Do Not Disturb mode.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1519,
+    "completion_tokens": 2196,
+    "total_tokens": 3715,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1905,
+      "text_tokens": 291
+    }
+  },
+  "latency_ms": 60601
+}

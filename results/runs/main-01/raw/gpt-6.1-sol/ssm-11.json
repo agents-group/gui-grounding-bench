@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-11",
+  "content": "{\"elements\":[{\"name\":\"save current settings\",\"role\":\"button\",\"bbox\":[1005,219,128,75]},{\"name\":\"add title\",\"role\":\"textbox\",\"bbox\":[49,365,1072,132]},{\"name\":\"add guests\",\"role\":\"button\",\"bbox\":[126,594,995,115]},{\"name\":\"set no repeats\",\"role\":\"button\",\"bbox\":[125,1251,999,126]},{\"name\":\"add description\",\"role\":\"textbox\",\"bbox\":[126,2144,995,120]}],\"action\":{\"type\":\"click\",\"x\":1069,\"y\":256,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Save to save the current settings.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3333,
+    "completion_tokens": 269,
+    "total_tokens": 3602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3331
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 120
+    }
+  },
+  "latency_ms": 8050
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-047",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view previous images\",\n      \"role\": \"button\",\n      \"bbox\": [94, 378, 52, 96]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 120,\n    \"y\": 426,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"left\",\n    \"reason\": \"Click the left arrow button to view previous images\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 1279,
+    "total_tokens": 2754,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1147,
+      "text_tokens": 132
+    }
+  },
+  "latency_ms": 23826
+}

@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ssm-02",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"switch on do not disturb mode\",\n      \"role\": \"toggle\",\n      \"bbox\": [970, 108, 270, 124]\n    },\n    {\n      \"name\": \"adjust keyboard brightness\",\n      \"role\": \"button\",\n      \"bbox\": [970, 255, 128, 120]\n    },\n    {\n      \"name\": \"go to music app\",\n      \"role\": \"button\",\n      \"bbox\": [703, 688, 545, 118]\n    },\n    {\n      \"name\": \"bluetooth\",\n      \"role\": \"toggle\",\n      \"bbox\": [705, 218, 185, 55]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1100,\n    \"y\": 170,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Do Not Disturb' tile in Control Center to switch on Do Not Disturb mode.\"\n  }\n}",
+  "reasoning": "Let me analyze the screenshot.\n\nThe Control Center is open on macOS. I can see:\n1. \"Do Not Disturb\" toggle button in the top right area - located around [1024, 175], bbox approximately [970, 110, 260, 125]\n2. \"Keyboard Brightness\" button - around [1034, 316], bbox approximately [970, 255, 128, 125]\n3. \"Music\" app entry - around [837, 747], bbox approximately [703, 690, 550, 115]\n4. \"Bluetooth\" entry - around [795, 245], bbox approximately [710, 220, 180, 50]\n\nLet me be more precise:\n\nDo Not Disturb: The tile is at the right, approximately x from 970 to 1240, y from 108 to 232. Center around (1100, 170). The bbox: [970, 108, 270, 124]. Click point [1100, 170].\n\nKeyboard Brightness: tile approximately x 970 to 1098, y 255 to 375. Center (1034, 315). Bbox [970, 255, 128, 120].\n\nMusic: The tile is at bottom, approximately x 703 to 1245, y 688 to 805. Center around (837, 747) for the music label. The whole tile center might be (974, 747). The request \"go to music app\" - clicking on Music text. I'll use [837, 747] with bbox [703, 688, 545, 118].\n\nBluetooth: text \"Bluetooth\" with \"On\" below, approximately x 772 to 882, y 218 to 268. Center (800, 244). Bbox [710, 215, 180, 55]. Actually the bluetooth row - icon at (730, 245), text at (827, 245). Bbox [705, 218, 185, 55].\n\nThe action: click Do Not Disturb to switch on do not disturb mode. Click point [1100, 170].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2127,
+    "completion_tokens": 719,
+    "total_tokens": 2846,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 486
+    }
+  },
+  "latency_ms": 13523
+}

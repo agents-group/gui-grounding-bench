@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-chat-ground",
+  "content": "{\"elements\":[{\"name\":\"Members\",\"role\":\"button\",\"bbox\":[1344,121,26,26]}],\"action\":{\"type\":\"click\",\"x\":1357,\"y\":134,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the top-right Members icon button to view channel members.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Members icon top-right. Screenshot 1440x900. In header right there's circular icon at approx x=1357 y=134? Need identify Members. The icon appears at top-right of content, right of search bar, circular gray with maybe people icon. Center around 1357,135. bbox maybe [1345,122,24,24]. Need exact element name \"Members\", role button/icon. Action click same point. Let's inspect coordinates. Screenshot shows chat window. Top bar app at y 44. Main content header starts y~85. Search messages centered x~911 y134. At far right x~1357 y134 circular icon. Likely Members button. Bbox width ~26 height 26. So element bbox [1344,121,26,26]. Click [1357,134]. Need JSON schema. Ensure exact name. Since target name=\"Members\" — Members, return name \"Members\". role button. Action click x 1357 y134 reason. No markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1134,
+    "completion_tokens": 289,
+    "total_tokens": 1423,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 225
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1134
+  },
+  "latency_ms": 3973
+}

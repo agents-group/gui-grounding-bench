@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-024",
+  "content": "{\"elements\": [{\"name\": \"click the fork icon on the right side of the a11y project row\", \"role\": \"icon\", \"bbox\": [1723, 701, 24, 24]}], \"action\": {\"type\": \"click\", \"x\": 1735, \"y\": 713, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the fork icon on the right side of The A11Y Project / a11yproject.com row\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 3611,
+    "total_tokens": 5125,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3488,
+      "text_tokens": 123
+    }
+  },
+  "latency_ms": 60792
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-mail-ground",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Refresh\", \"role\": \"button\", \"bbox\": [1242, 116, 38, 38]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1261,\n    \"y\": 135,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Refresh button to refresh the inbox.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 875,
+    "total_tokens": 2338,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 753,
+      "text_tokens": 122
+    }
+  },
+  "latency_ms": 14986
+}

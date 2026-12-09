@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-048",
+  "content": "{\"elements\": [{\"name\": \"change the purchase quantity of the product\", \"role\": \"textbox\", \"bbox\": [1523, 698, 115, 114]}], \"action\": {\"type\": \"click\", \"x\": 1580, \"y\": 755, \"text\": \"\", \"key\": \"\", \"direction\": \"\", \"reason\": \"Click the Qty input box to change the purchase quantity of the product.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 1246,
+    "total_tokens": 2733,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1142,
+      "text_tokens": 104
+    }
+  },
+  "latency_ms": 20803
+}

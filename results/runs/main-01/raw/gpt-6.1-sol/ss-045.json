@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-045",
+  "content": "{\"elements\":[{\"name\":\"check the information about the first item\",\"role\":\"link\",\"bbox\":[87,850,350,514]}],\"action\":{\"type\":\"click\",\"x\":262,\"y\":1107,\"reason\":\"Open the first product to view its information.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3923,
+    "completion_tokens": 59,
+    "total_tokens": 3982,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3921
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 7472
+}

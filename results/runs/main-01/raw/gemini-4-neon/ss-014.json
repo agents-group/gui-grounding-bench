@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-014",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"don't show post previews\",\n      \"role\": \"toggle\",\n      \"bbox\": [442, 1139, 34, 34]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 459,\n    \"y\": 1156,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Uncheck the 'Show post previews' checkbox\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 1229,
+    "total_tokens": 2713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1091,
+      "text_tokens": 138
+    }
+  },
+  "latency_ms": 23423
+}

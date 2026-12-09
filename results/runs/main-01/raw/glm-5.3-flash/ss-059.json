@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-059",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"open the menu\", \"role\": \"button\", \"bbox\": [0, 30, 64, 62]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 32,\n    \"y\": 61,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Menu' button with hamburger icon at the top-left to open the menu.\"\n  }\n}",
+  "reasoning": "The menu button is at the top-left, showing a hamburger icon with \"Menu\" text. Its bbox appears to be approximately [0, 30, 64, 62] — the button spans from y=30 to y=92, x from 0 to 64. Click point center would be around [31, 61].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1015,
+    "completion_tokens": 177,
+    "total_tokens": 1192,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "latency_ms": 4591
+}

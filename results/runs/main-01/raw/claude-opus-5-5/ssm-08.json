@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-08",
+  "content": "{\"elements\":[{\"name\":\"read wikipedia in my language\",\"role\":\"button\",\"bbox\":[945,47,670,77]},{\"name\":\"download wikipedia app in google play store\",\"role\":\"link\",\"bbox\":[215,829,268,79]},{\"name\":\"download in apple app store\",\"role\":\"link\",\"bbox\":[497,829,235,79]},{\"name\":\"look into wikidata\",\"role\":\"link\",\"bbox\":[2125,537,125,40]}],\"action\":{\"type\":\"click\",\"x\":1279,\"y\":86,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"open language selector\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 188,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5322,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5318,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5510
+  },
+  "latency_ms": 8956
+}

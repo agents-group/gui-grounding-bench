@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-shop-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search products\", \"role\": \"textbox\", \"bbox\": [480, 109, 420, 43]},\n    {\"name\": \"Size Large\", \"role\": \"button\", \"bbox\": [1040, 504, 71, 41]},\n    {\"name\": \"Add to cart\", \"role\": \"button\", \"bbox\": [900, 584, 281, 57]},\n    {\"name\": \"Reviews\", \"role\": \"button\", \"bbox\": [900, 674, 180, 41]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1076,\n    \"y\": 525,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Size Large button to select size Large.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1515,
+    "completion_tokens": 1058,
+    "total_tokens": 2573,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 823,
+      "text_tokens": 235
+    }
+  },
+  "latency_ms": 17540
+}

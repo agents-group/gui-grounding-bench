@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ssm-09",
+  "content": "{\"elements\":[{\"name\":\"home\",\"role\":\"button\",\"bbox\":[18,61,70,26]},{\"name\":\"\\\"back to previous page\\\" button\",\"role\":\"button\",\"bbox\":[5,5,32,25]},{\"name\":\"fax option\",\"role\":\"button\",\"bbox\":[346,282,79,31]},{\"name\":\"need some help\",\"role\":\"link\",\"bbox\":[934,374,77,21]}],\"action\":{\"type\":\"click\",\"x\":64,\"y\":73,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Switch to the Home settings page.\"}}",
+  "reasoning": "We need answer JSON only. Need identify elements bboxes and action click home. Screenshot 1196x927. Need requested elements: home left sidebar item around x=63 y=73? bbox maybe [36,61,58,24]? Let's inspect. Settings window. Top header back arrow at (21,17). \"Settings\" text (60,17). Left sidebar Home at x=43,y=73 icon and text. Need bbox for home. Likely [36,60,58,26] or include icon. Back to previous page button top-left arrow at [10,7,23,21]. Fax option in list \"Fax\" under Printers & scanners at x=388,y=297 with printer icon. bbox perhaps [346,282,48,32] or row [346,281,100,31]. Need \"need some help\" perhaps not visible? Maybe there is \"Get help\" at right, but exact name \"need some help\" may be some hidden UI? In screenshot no text \"Need some help\". Could be \"Get help\" link. Request name exact \"need some help\". Must return best guess. There is \"Get help\" at x=938 y=384, maybe role link. But name asks \"need some help\" maybe system-level screen? Yet visible content has \"Get help\". Could map to \"Get help\" link? Need element name exactly \"need some help\". Box around Get help [936,375,73,20]. But maybe there is a link at lower? Let's scan. Screenshot only Printers & scanners. Right column: Troubleshoot your printer, Open troubleshoot settings, Related settings Print server properties, Run the troubleshooter, Get help, Give feedback. No \"need some help\". Maybe hidden dialog? Best guess Get help.\n\nTask action switch to home. Click home. Coordinates: Home sidebar at around x=62,y=73. Needs click point [62,73]? Actually bbox: x=35 y=60 w=59 h=26. Center 64,73. Use action type click x=64 y=73.\n\nNeed include all elements with role. Home role button or tab? Sidebar item, maybe button/link. \"home — switch to home\" role button. Back button role button. fax option role button. need some help role link. Bboxes.\n\nLet's carefully estimate pixels from screenshot. Original displayed 1196x927. The left panel width 320. Home icon at x=22,y=73, text x=44. The clickable row from x=12 to 300, y=60-86. Bbox can be [12,60,288,26]? But task expects key element maybe row. Usually bounding box of target \"Home\" sidebar item ≈ [18,61,63,26]. For accuracy, choose [18,61,69,26]? Let's map.\n\nHeader top left: back arrow at (21,17), maybe clickable button dimensions 32x32 centered x=21 y=17. Bbox [5,5,31,25]. Or arrow icon itself [11,8,20,18]. \"Back to previous page\" button. Let's box [5,5,32,25] maybe. Center 21,17.\n\nFax option: Printer list row. The icon printer at x=359,y=297. Text Fax x=389,y=297. Clickable region could [346,282,72,31] or [346,284,90,29]. Use bbox [346,282,79,31]. Center around 385,297.\n\nNeed some help: Get help link has small icon at x=937,y=384 and text x=961,y=384. Bbox [934,374,76,21]. Maybe \"Get help\" link. Could also be \"Need some help?\" in some app, but no. We'll use [934,374,77,21].\n\nNeed maybe ensure no markdown. Final JSON.\n\nNeed action reason short. Fields all required: type, x, y, text, key, direction. For click, text \"\", key \"\", direction maybe \"\"? Schema direction up/down; but for click could set \"\"? Sample schema includes direction. Use direction:\"\"? It says \"direction\": \"up|down|left|right\"; but click doesn't need. We can provide empty string? Prior tasks expect fields included. Use \"direction\": \"\". Or omit? Must match schema, probably can include empty. Return exact JSON. Need not include action element? action is click home [64,73]. Reason \"Switch to Home settings page.\" Good.\n\nLet's final.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1089,
+    "completion_tokens": 1104,
+    "total_tokens": 2193,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 981
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1089
+  },
+  "latency_ms": 6572
+}

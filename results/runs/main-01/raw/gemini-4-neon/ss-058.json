@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-058",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check hourly weather\",\n      \"role\": \"tab\",\n      \"bbox\": [256, 424, 46, 28]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 279,\n    \"y\": 438,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Hourly tab to view the hourly weather forecast\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 887,
+    "total_tokens": 2360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 753,
+      "text_tokens": 134
+    }
+  },
+  "latency_ms": 18167
+}

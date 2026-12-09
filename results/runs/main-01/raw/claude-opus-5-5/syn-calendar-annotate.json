@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-calendar-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search calendar\",\"role\":\"textbox\",\"bbox\":[701,115,260,40]},{\"name\":\"Today\",\"role\":\"button\",\"bbox\":[981,115,100,40]},{\"name\":\"New event\",\"role\":\"button\",\"bbox\":[1161,115,150,40]},{\"name\":\"Week view\",\"role\":\"tab\",\"bbox\":[1001,175,90,34]}],\"action\":{\"type\":\"click\",\"x\":1236,\"y\":135,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click New event button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 173,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2210,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2206,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2383
+  },
+  "latency_ms": 8320
+}

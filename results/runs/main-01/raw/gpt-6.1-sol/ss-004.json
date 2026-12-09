@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-004",
+  "content": "{\"elements\":[{\"name\":\"scan qr code\",\"role\":\"button\",\"bbox\":[79,250,110,159]}],\"action\":{\"type\":\"click\",\"x\":134,\"y\":330,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Scan to scan a QR code.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2861,
+    "completion_tokens": 61,
+    "total_tokens": 2922,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2859
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5871
+}

@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-060",
+  "content": "{\"elements\":[{\"name\":\"restore all items\",\"role\":\"button\",\"bbox\":[133,85,68,47]}],\"action\":{\"type\":\"click\",\"x\":167,\"y\":108,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Restore all items button in the Recycle Bin toolbar.\"}}",
+  "reasoning": "We need answer JSON only. Need locate \"restore all items\" element. Screenshot Windows File Explorer Recycle Bin, toolbar buttons. Target name \"restore all items\" likely button with green restore icon and text \"Restore all items\" under Manage section. Need bbox. Image 853x541. Toolbar top around y=86-131. Buttons: Empty Recycle Bin at x~46 y~96; Recycle Bin properties x~97; Restore all items x~166; Restore the selected items x~228. Need click point center. Let's inspect coordinates: \"Restore all items\" text appears at x ~135-197, y112? Icon green at x154 y88. Bbox likely [133,85,64,46]? Need precise enough. Action click center around x166, y105.\n\nNeed provide element name exact \"restore all items\" probably requested name lowercase. Role button. bbox [134,85,64,45]? Let's examine screenshot. The button region in ribbon row beneath tabs. Restore group label \"Restore\" centered around x195 y133. The \"Restore all items\" command has green circular arrows icon at approx x154 y87-103 and text lines \"Restore\" y110 and \"all items\" y122? Actually screenshot text: at x135 \"Restore\" line, x135 \"all items\" below? Wait in image: button labels: Empty Recycle Bin (two lines) around x15-76; Recycle Bin properties x79-126; Restore all items x133-202; Restore the selected items x209-252. The \"Restore all items\" text at y112 and y124 maybe. Need bbox should encompass icon+text. Top of ribbon y86, bottom maybe 130. Width 64.\n\nClick point center. Could be [166,105]. Let's produce.\n\nNeed ensure JSON schema with action fields all. type click, x166 y105, text \"\", key \"\", direction maybe \"\", reason. They said direction \"up|down|left|right\" but can be empty. Use \"\".\n\nFinal no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 519,
+    "total_tokens": 1143,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 452
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 624
+  },
+  "latency_ms": 3681
+}

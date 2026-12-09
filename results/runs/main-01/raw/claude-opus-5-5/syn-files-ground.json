@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-files-ground",
+  "content": "{\"elements\":[{\"name\":\"Upload\",\"role\":\"button\",\"bbox\":[861,185,120,40]}],\"action\":{\"type\":\"click\",\"x\":921,\"y\":205,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Upload button to upload a file\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 89,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2148,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2144,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2237
+  },
+  "latency_ms": 46591
+}

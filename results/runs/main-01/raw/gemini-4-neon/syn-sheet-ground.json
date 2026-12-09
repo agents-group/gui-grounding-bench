@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-sheet-ground",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Find\", \"role\": \"textbox\", \"bbox\": [1101, 183, 160, 36]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1181,\n    \"y\": 201,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Find search box to find a value in the sheet.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1466,
+    "completion_tokens": 944,
+    "total_tokens": 2410,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 817,
+      "text_tokens": 127
+    }
+  },
+  "latency_ms": 57854
+}

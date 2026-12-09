@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-034",
+  "content": "{\"elements\":[{\"name\":\"view the language & region settings\",\"role\":\"button\",\"bbox\":[1023,371,122,147]}],\"action\":{\"type\":\"click\",\"x\":1084,\"y\":411,\"reason\":\"Open Language & Region settings.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2126,
+    "completion_tokens": 56,
+    "total_tokens": 2182,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2124
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4610
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-054",
+  "content": "{\"elements\":[{\"name\":\"input word to search in wikidata\",\"role\":\"textbox\",\"bbox\":[1938,116,512,72]}],\"action\":{\"type\":\"click\",\"x\":2194,\"y\":152,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Focus the Wikidata search input.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3923,
+    "completion_tokens": 66,
+    "total_tokens": 3989,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3921
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5874
+}

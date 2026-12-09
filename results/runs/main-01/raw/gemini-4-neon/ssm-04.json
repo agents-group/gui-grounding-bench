@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-04",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"turn on earpiece mode\",\n      \"role\": \"toggle\",\n      \"bbox\": [855, 555, 144, 80]\n    },\n    {\n      \"name\": \"turn off mute ringer when recording\",\n      \"role\": \"toggle\",\n      \"bbox\": [855, 1124, 144, 80]\n    },\n    {\n      \"name\": \"change recording format\",\n      \"role\": \"button\",\n      \"bbox\": [78, 1460, 924, 150]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 927,\n    \"y\": 595,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the toggle switch next to Earpiece mode to turn it on.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1507,
+    "completion_tokens": 1464,
+    "total_tokens": 2971,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1223,
+      "text_tokens": 241
+    }
+  },
+  "latency_ms": 28508
+}

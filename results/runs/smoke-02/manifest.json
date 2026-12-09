@@ -1,0 +1,17 @@
+{
+  "run_id": "smoke-02",
+  "started_at": "2026-12-08T09:16:07.045718+00:00",
+  "models": [
+    {
+      "id": "gemini-3.8-flash",
+      "model": "dp/auto/gemini-3.8-flash",
+      "label": "Gemini 3.8 Flash"
+    },
+    {
+      "id": "deepseek-flash",
+      "model": "cm/deepseek-flash",
+      "label": "DeepSeek V4.1 Flash"
+    }
+  ],
+  "case_count": 2
+}

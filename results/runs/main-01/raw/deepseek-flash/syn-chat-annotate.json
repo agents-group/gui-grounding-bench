@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-chat-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search messages\",\"role\":\"textbox\",\"bbox\":[702,117,422,40]},{\"name\":\"Channel list\",\"role\":\"other\",\"bbox\":[39,112,201,260]},{\"name\":\"Attach file\",\"role\":\"button\",\"bbox\":[1181,821,34,34]},{\"name\":\"Send\",\"role\":\"button\",\"bbox\":[1288,815,110,46]}],\"action\":{\"type\":\"click\",\"x\":1344,\"y\":838,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Send button to send the current message.\"}}",
+  "reasoning": "We need answer JSON only. Need identify elements bboxes: Search messages field near top center [702,117? width 422 height 40], channel list likely left sidebar area [39,112? maybe full channels panel]. Attach file icon bottom near [1181,828] maybe 34x34. Send button bottom right [1288,815 width110 height45]. Action send current message: click Send button center ~1344,838.\n\nNeed exact JSON. Elements role: Search messages textbox, channel list other/ maybe list. Bbox coordinates precise enough. Attach file button perhaps icon [1196,838] center. Send button [1287,815,111,46]. Ensure one per requested.\n\nNeed no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1178,
+    "completion_tokens": 279,
+    "total_tokens": 1457,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 154
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1178
+  },
+  "latency_ms": 2362
+}

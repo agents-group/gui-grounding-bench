@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-01",
+  "content": "{\"elements\":[{\"name\":\"insert 3d shapes item\",\"role\":\"tab\",\"bbox\":[341,40,59,40]},{\"name\":\"undo\",\"role\":\"button\",\"bbox\":[955,40,49,40]},{\"name\":\"\\\"select all\\\"\",\"role\":\"button\",\"bbox\":[958,234,103,65]},{\"name\":\"rotate left\",\"role\":\"button\",\"bbox\":[958,541,48,47]}],\"action\":{\"type\":\"click\",\"x\":370,\"y\":60,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"open 3D shapes\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 179,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1974,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1970,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2153
+  },
+  "latency_ms": 10198
+}

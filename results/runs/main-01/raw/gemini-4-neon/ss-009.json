@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-009",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check the books on true crime\",\n      \"role\": \"link\",\n      \"bbox\": [920, 142, 178, 36]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1009,\n    \"y\": 160,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the TRUE CRIME navigation link to view books on true crime.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 1449,
+    "total_tokens": 2933,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1308,
+      "text_tokens": 141
+    }
+  },
+  "latency_ms": 23565
+}

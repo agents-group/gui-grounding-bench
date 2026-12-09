@@ -1,0 +1,555 @@
+{
+  "run_id": "smoke-01",
+  "started_at": "2026-12-08T09:12:22.738431+00:00",
+  "finished_at": "2026-12-08T09:14:36.485965+00:00",
+  "models": [
+    {
+      "model_id": "gemini-3.8-flash",
+      "label": "Gemini 3.8 Flash",
+      "vendor": "Google · agy-cli",
+      "color": "#4285F4",
+      "cases": 2,
+      "avg_overall": 0.0,
+      "median_overall": 0.0,
+      "element_score": 0.0,
+      "action_score": 0.0,
+      "validity": 0.0,
+      "element_f1": 0.0,
+      "element_iou": 0.0,
+      "center_hit_rate": 0.0,
+      "label_accuracy": 0.0,
+      "action_type_accuracy": 0.0,
+      "click_hit_rate": 0.0,
+      "json_rate": 0.0,
+      "pass_rate": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_p50_ms": 0,
+      "latency_p95_ms": 0,
+      "by_kind": {
+        "real_single": {
+          "cases": 1,
+          "avg_overall": 0.0
+        },
+        "synthetic_annotate": {
+          "cases": 1,
+          "avg_overall": 0.0
+        }
+      },
+      "by_source": {
+        "android": {
+          "cases": 1,
+          "avg_overall": 0.0
+        },
+        "synthetic": {
+          "cases": 1,
+          "avg_overall": 0.0
+        }
+      },
+      "by_task": {
+        "annotate": {
+          "cases": 1,
+          "avg_overall": 0.0
+        },
+        "ground": {
+          "cases": 1,
+          "avg_overall": 0.0
+        }
+      }
+    },
+    {
+      "model_id": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek · CM",
+      "color": "#5B6CFF",
+      "cases": 2,
+      "avg_overall": 72.56,
+      "median_overall": 72.56,
+      "element_score": 46.2,
+      "action_score": 92.81,
+      "validity": 100.0,
+      "element_f1": 0.5,
+      "element_iou": 0.3734,
+      "center_hit_rate": 0.5,
+      "label_accuracy": 0.5,
+      "action_type_accuracy": 1.0,
+      "click_hit_rate": 1.0,
+      "json_rate": 1.0,
+      "pass_rate": 0.5,
+      "prompt_tokens": 2487,
+      "completion_tokens": 3240,
+      "cost_usd": 0.0023,
+      "latency_p50_ms": 15176,
+      "latency_p95_ms": 15176,
+      "by_kind": {
+        "real_single": {
+          "cases": 1,
+          "avg_overall": 96.58
+        },
+        "synthetic_annotate": {
+          "cases": 1,
+          "avg_overall": 48.53
+        }
+      },
+      "by_source": {
+        "android": {
+          "cases": 1,
+          "avg_overall": 96.58
+        },
+        "synthetic": {
+          "cases": 1,
+          "avg_overall": 48.53
+        }
+      },
+      "by_task": {
+        "annotate": {
+          "cases": 1,
+          "avg_overall": 48.53
+        },
+        "ground": {
+          "cases": 1,
+          "avg_overall": 96.58
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "ss-001",
+      "kind": "real_single",
+      "task": "ground",
+      "image": "data/cases/real/ss-001.png",
+      "width": 1080,
+      "height": 2400,
+      "source": "android",
+      "element_type": "text",
+      "title": "change the language to be translated into",
+      "instruction": "change the language to be translated into",
+      "targets": [
+        {
+          "id": "target",
+          "name": "change the language to be translated into",
+          "role": "text",
+          "bbox": [
+            9.0,
+            1382.0,
+            1047.0,
+            170.0
+          ],
+          "description": "change the language to be translated into"
+        }
+      ],
+      "action": {
+        "instruction": "change the language to be translated into",
+        "type": "click",
+        "target_id": "target",
+        "bbox": [
+          9.0,
+          1382.0,
+          1047.0,
+          170.0
+        ],
+        "text": null,
+        "key": null,
+        "direction": null
+      },
+      "results": {
+        "gemini-3.8-flash": {
+          "overall": 0,
+          "element_score": 0,
+          "action_score": 0,
+          "validity": 0,
+          "parse_ok": false,
+          "pass": false,
+          "element_metrics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "mean_iou": 0,
+            "center_hit_rate": 0,
+            "label_accuracy": 0,
+            "matched": 0,
+            "gt_count": 1,
+            "pred_count": 0,
+            "extra_boxes": 0
+          },
+          "action_metrics": {
+            "score": 0,
+            "type_score": 0,
+            "point_score": 0,
+            "parameter_score": 0,
+            "type_correct": false,
+            "click_hit": false
+          },
+          "prediction": {
+            "elements": [],
+            "action": {
+              "type": "none"
+            }
+          },
+          "matches": [],
+          "unmatched_gt": [
+            0
+          ],
+          "extra_pred": [],
+          "error": "HTTP 503: {\"error\":{\"code\":\"model_not_found\",\"message\":\"DP: No available channel for model agy-cli/gemini-3.8-flash under group default (distributor) (request id: 202612080914212786228998268d9d6E2DUY0sk) (HTTP 503, model_not_found)\",\"type\":\"new_api_error\"}}",
+          "response": {
+            "finish_reason": "error",
+            "latency_ms": null,
+            "usage": {}
+          }
+        },
+        "deepseek-flash": {
+          "overall": 96.58,
+          "element_score": 92.4,
+          "action_score": 100.0,
+          "validity": 100.0,
+          "parse_ok": true,
+          "pass": true,
+          "element_metrics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "mean_iou": 0.7467,
+            "center_hit_rate": 1.0,
+            "label_accuracy": 1.0,
+            "matched": 1,
+            "gt_count": 1,
+            "pred_count": 1,
+            "extra_boxes": 0
+          },
+          "action_metrics": {
+            "score": 100.0,
+            "type_score": 1.0,
+            "point_score": 1.0,
+            "parameter_score": 1.0,
+            "type_correct": true,
+            "click_hit": true
+          },
+          "prediction": {
+            "elements": [
+              {
+                "name": "change the language to be translated into",
+                "role": "button",
+                "bbox": [
+                  0.0,
+                  1398.0,
+                  1080.0,
+                  130.0
+                ]
+              }
+            ],
+            "action": {
+              "type": "click",
+              "x": 540.0,
+              "y": 1463.0,
+              "text": "",
+              "key": "",
+              "direction": "",
+              "reason": "Open the translation language setting"
+            }
+          },
+          "matches": [
+            {
+              "gt_index": 0,
+              "pred_index": 0,
+              "iou": 0.7467,
+              "label_similarity": 1.0,
+              "center_hit": true,
+              "combined": 0.8328
+            }
+          ],
+          "unmatched_gt": [],
+          "extra_pred": [],
+          "error": null,
+          "response": {
+            "finish_reason": "stop",
+            "latency_ms": 5263,
+            "usage": {
+              "prompt_tokens": 1296,
+              "completion_tokens": 564,
+              "total_tokens": 1860,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 499
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 1296
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "syn-mail-annotate",
+      "kind": "synthetic_annotate",
+      "task": "annotate",
+      "image": "data/cases/synthetic/mail.png",
+      "width": 1440,
+      "height": 900,
+      "source": "synthetic",
+      "element_type": "mixed",
+      "title": "mail: mark 4 elements",
+      "instruction": "Type 'quarterly report' into the search box.",
+      "targets": [
+        {
+          "id": "search",
+          "name": "Search mail",
+          "role": "input",
+          "bbox": [
+            676,
+            50,
+            420,
+            40
+          ],
+          "description": "Search mail"
+        },
+        {
+          "id": "compose",
+          "name": "Compose",
+          "role": "button",
+          "bbox": [
+            1016,
+            120,
+            160,
+            42
+          ],
+          "description": "Compose"
+        },
+        {
+          "id": "settings",
+          "name": "Settings",
+          "role": "icon",
+          "bbox": [
+            1316,
+            120,
+            40,
+            40
+          ],
+          "description": "Settings"
+        },
+        {
+          "id": "inbox",
+          "name": "Inbox",
+          "role": "button",
+          "bbox": [
+            16,
+            80,
+            198,
+            36
+          ],
+          "description": "Inbox"
+        }
+      ],
+      "action": {
+        "instruction": "Type 'quarterly report' into the search box.",
+        "type": "type",
+        "target_id": "search",
+        "bbox": [
+          676,
+          50,
+          420,
+          40
+        ],
+        "text": "quarterly report",
+        "key": null,
+        "direction": null
+      },
+      "results": {
+        "gemini-3.8-flash": {
+          "overall": 0,
+          "element_score": 0,
+          "action_score": 0,
+          "validity": 0,
+          "parse_ok": false,
+          "pass": false,
+          "element_metrics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "mean_iou": 0,
+            "center_hit_rate": 0,
+            "label_accuracy": 0,
+            "matched": 0,
+            "gt_count": 4,
+            "pred_count": 0,
+            "extra_boxes": 0
+          },
+          "action_metrics": {
+            "score": 0,
+            "type_score": 0,
+            "point_score": 0,
+            "parameter_score": 0,
+            "type_correct": false,
+            "click_hit": false
+          },
+          "prediction": {
+            "elements": [],
+            "action": {
+              "type": "none"
+            }
+          },
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extra_pred": [],
+          "error": "HTTP 503: {\"error\":{\"code\":\"model_not_found\",\"message\":\"DP: No available channel for model agy-cli/gemini-3.8-flash under group default (distributor) (request id: 202612080914207085543208268d9d6pThU8LrK) (HTTP 503, model_not_found)\",\"type\":\"new_api_error\"}}",
+          "response": {
+            "finish_reason": "error",
+            "latency_ms": null,
+            "usage": {}
+          }
+        },
+        "deepseek-flash": {
+          "overall": 48.53,
+          "element_score": 0.0,
+          "action_score": 85.63,
+          "validity": 100.0,
+          "parse_ok": true,
+          "pass": false,
+          "element_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_iou": 0.0,
+            "center_hit_rate": 0.0,
+            "label_accuracy": 0.0,
+            "matched": 0,
+            "gt_count": 4,
+            "pred_count": 4,
+            "extra_boxes": 4
+          },
+          "action_metrics": {
+            "score": 85.63,
+            "type_score": 1.0,
+            "point_score": 0.6807,
+            "parameter_score": 1.0,
+            "type_correct": true,
+            "click_hit": null
+          },
+          "prediction": {
+            "elements": [
+              {
+                "name": "Search mail",
+                "role": "textbox",
+                "bbox": [
+                  933.0,
+                  119.0,
+                  417.0,
+                  36.0
+                ]
+              },
+              {
+                "name": "Compose",
+                "role": "button",
+                "bbox": [
+                  1273.0,
+                  189.0,
+                  142.0,
+                  36.0
+                ]
+              },
+              {
+                "name": "Settings",
+                "role": "button",
+                "bbox": [
+                  56.0,
+                  814.0,
+                  120.0,
+                  28.0
+                ]
+              },
+              {
+                "name": "Inbox",
+                "role": "tab",
+                "bbox": [
+                  42.0,
+                  144.0,
+                  214.0,
+                  32.0
+                ]
+              }
+            ],
+            "action": {
+              "type": "type",
+              "x": 1141.0,
+              "y": 137.0,
+              "text": "quarterly report",
+              "key": "",
+              "direction": "",
+              "reason": "Type the requested text into the visible Search mail field."
+            }
+          },
+          "matches": [],
+          "unmatched_gt": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extra_pred": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "error": null,
+          "response": {
+            "finish_reason": "stop",
+            "latency_ms": 15176,
+            "usage": {
+              "prompt_tokens": 1191,
+              "completion_tokens": 2676,
+              "total_tokens": 3867,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 2549
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 1191
+            }
+          }
+        }
+      }
+    }
+  ],
+  "dataset": {
+    "total": 96,
+    "by_kind": {
+      "real_multi": 12,
+      "real_single": 64,
+      "synthetic_annotate": 10,
+      "synthetic_ground": 10
+    },
+    "by_task": {
+      "annotate": 22,
+      "ground": 74
+    },
+    "by_source": {
+      "windows": 10,
+      "macos": 10,
+      "ios": 10,
+      "android": 10,
+      "shop": 9,
+      "forum": 9,
+      "gitlab": 9,
+      "tool": 9,
+      "synthetic": 20
+    },
+    "targets": 162
+  },
+  "methodology": {
+    "element_score": "40% F1 + 30% mean IoU + 15% center hit + 15% label accuracy",
+    "action_score": "40% type + 45% point accuracy + 15% parameter accuracy",
+    "overall": "45% element + 45% action + 10% JSON/schema validity"
+  }
+}

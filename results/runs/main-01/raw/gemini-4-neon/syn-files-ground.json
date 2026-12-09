@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-files-ground",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Upload\",\n      \"role\": \"button\",\n      \"bbox\": [861, 185, 120, 40]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 921,\n    \"y\": 205,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Upload button to upload a file.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 1416,
+    "total_tokens": 2879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1285,
+      "text_tokens": 131
+    }
+  },
+  "latency_ms": 19733
+}

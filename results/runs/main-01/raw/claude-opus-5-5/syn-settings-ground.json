@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-settings-ground",
+  "content": "{\"elements\":[{\"name\":\"Add device\",\"role\":\"button\",\"bbox\":[1001,385,180,40]}],\"action\":{\"type\":\"click\",\"x\":1091,\"y\":405,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Add device button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 86,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2148,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2144,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2234
+  },
+  "latency_ms": 8227
+}

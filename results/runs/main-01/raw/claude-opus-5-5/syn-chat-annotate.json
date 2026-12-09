@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-chat-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search messages\",\"role\":\"textbox\",\"bbox\":[701,115,420,40]},{\"name\":\"Channel list\",\"role\":\"other\",\"bbox\":[41,145,198,215]},{\"name\":\"Attach file\",\"role\":\"button\",\"bbox\":[1181,816,40,40]},{\"name\":\"Send\",\"role\":\"button\",\"bbox\":[1291,815,110,40]}],\"action\":{\"type\":\"click\",\"x\":1346,\"y\":835,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Send to send message\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 176,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2214,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2210,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2390
+  },
+  "latency_ms": 36075
+}

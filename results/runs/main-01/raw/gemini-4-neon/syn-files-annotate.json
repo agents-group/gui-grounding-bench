@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-files-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search files\", \"role\": \"textbox\", \"bbox\": [701, 115, 360, 40]},\n    {\"name\": \"New folder\", \"role\": \"button\", \"bbox\": [1001, 185, 140, 40]},\n    {\"name\": \"Sort\", \"role\": \"button\", \"bbox\": [1151, 185, 120, 40]},\n    {\"name\": \"Details\", \"role\": \"button\", \"bbox\": [1281, 185, 120, 40]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 120,\n    \"y\": 252,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Downloads item in the left sidebar to open the Downloads folder.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 1906,
+    "total_tokens": 3418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1667,
+      "text_tokens": 239
+    }
+  },
+  "latency_ms": 27376
+}

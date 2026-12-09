@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-012",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view formatting help\",\n      \"role\": \"link\",\n      \"bbox\": [334, 1362, 208, 30]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 438,\n    \"y\": 1377,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 'Formatting help +' link to view formatting help.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 2584,
+    "total_tokens": 4059,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2446,
+      "text_tokens": 138
+    }
+  },
+  "latency_ms": 32248
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-050",
+  "content": "{\"elements\": [{\"name\": \"log in\", \"role\": \"button\", \"bbox\": [110, 890, 725, 79]}], \"action\": {\"type\": \"click\", \"x\": 472, \"y\": 930, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the Log in button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1472,
+    "completion_tokens": 994,
+    "total_tokens": 2466,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 905,
+      "text_tokens": 89
+    }
+  },
+  "latency_ms": 19322
+}

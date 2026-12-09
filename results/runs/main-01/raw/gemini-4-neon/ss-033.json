@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-033",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view the always allowed apps\",\n      \"role\": \"tab\",\n      \"bbox\": [32, 904, 250, 48]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 157,\n    \"y\": 928,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click on Always Allowed in the Screen Time sidebar to view the always allowed apps\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1469,
+    "completion_tokens": 1136,
+    "total_tokens": 2605,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 995,
+      "text_tokens": 141
+    }
+  },
+  "latency_ms": 65010
+}

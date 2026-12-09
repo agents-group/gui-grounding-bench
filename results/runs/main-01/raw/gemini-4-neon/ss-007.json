@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-007",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"search in this page\",\n      \"role\": \"icon\",\n      \"bbox\": [660, 144, 56, 54]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 688,\n    \"y\": 171,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the search magnifying glass icon at the top right to search in this page.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1456,
+    "completion_tokens": 1745,
+    "total_tokens": 3201,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1605,
+      "text_tokens": 140
+    }
+  },
+  "latency_ms": 26750
+}

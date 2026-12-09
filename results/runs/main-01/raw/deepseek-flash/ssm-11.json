@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ssm-11",
+  "content": "{\"elements\":[{\"name\":\"save current settings\",\"role\":\"button\",\"bbox\":[1014,214,100,56]},{\"name\":\"add title\",\"role\":\"textbox\",\"bbox\":[58,370,250,70]},{\"name\":\"add guests\",\"role\":\"button\",\"bbox\":[44,618,380,70]},{\"name\":\"set no repeats\",\"role\":\"button\",\"bbox\":[44,1284,1048,80]},{\"name\":\"add description\",\"role\":\"button\",\"bbox\":[44,2164,470,80]}],\"action\":{\"type\":\"click\",\"x\":1064,\"y\":242,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Save in the top-right to save current settings.\"}}",
+  "reasoning": "We need answer JSON only. Need mark elements with bboxes. Need infer coordinates from screenshot 1170x2532. Elements:\nsave current settings = \"Save\" top right. bbox approximate x 1015? y 220? text. Need map. Screenshot displayed 1170x2532. Top status bar ~0-120. Modal begins y~150. Save at x~1016-1114, y~222-268? Let's estimate.\n\nNeed identify exact element names and roles. Requested:\n1 name=\"save current settings\" — save current settings. Visible \"Save\" button top right. bbox [1013, 218, 103, 50] maybe.\n2 name=\"add title\" — Add title field at y~380-453. bbox [60, 372, 260, 56]? Role textbox/button. It is placeholder text field. bbox maybe [55, 375, 235, 55].\n3 add guests — row at y 620-690, includes icon + Add Guests. bbox [46, 621, 345, 58] or [140, 630, 260, 45]. Requested key element name \"add guests\". Could bbox entire row [46,618,390,65].\n4 set no repeats — row \"No repeats\" at y 1295-1355. bbox [45,1290,1040,70] entire row? Element name set no repeats. bbox [48,1292,1050,70].\n5 add description — row at y 2178-2235? bbox [44,2173,440,62] maybe.\n\nNeed action save current settings: click Save. action x ~1064, y~244.\n\nNeed produce elements one per requested. Keep names exact. Need role: save button button; add title textbox; add guests button; no repeats button/toggle? It's a row navigational setting, role button maybe. add description button.\n\nLet's get precise-ish based on image. Need coordinates pixels. Let's inspect visually image dimensions 1170x2532. UI scale likely iPhone. We can estimate from image.\n\nCoordinates:\nStatus bar height 120. Modal sheet top y ~149, rounded. Cancel at x 52 y 226, Save at x 1017 y 226. The text baseline y 260? Bounding \"Save\" width ~87 height 44. Top-left maybe [1016, 214], width 86, height 50. Center x 1059 y 239.\n\nAdd title placeholder: x 64 to ~285, y ~380-440. Bbox [60, 374, 240, 65]. Center if click not needed. Role textbox.\n\nAdd Guests: icon x 48-91 y 631-670, text x 136-389 y 632-675. Row bbox [46, 619, 360, 62]. Center 226,650. Role button.\n\nNo repeats: icon x 48-90 y 1305-1344; text x 136-378 y 1305-1348; chevron at 1096. Row bbox [46,1284,1048,74]? Top row baseline. It spans full width. But bounding requested element could text+icon. \"set no repeats\" maybe tap row. bbox [46,1282,1050,78]. Center 585,1320.\n\nAdd description: icon x 48-92 y 2180-2218; text x 137-483 y 2182-2226. bbox [45,2165,460,72]. Center 280,2200.\n\nNeed ensure all elements visible. \"Save current settings\" maybe Save button bbox [1020,210,90,55]. action click at [1064,238].\n\nNeed JSON only. No markdown.\n\nPotential issue bbox center? They just need bbox. We'll give plausible.\n\nLet's formulate.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1391,
+    "completion_tokens": 1001,
+    "total_tokens": 2392,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 850
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1391
+  },
+  "latency_ms": 6095
+}

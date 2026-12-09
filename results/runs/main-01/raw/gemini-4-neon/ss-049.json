@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-049",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"open page about arsene wenger\",\n      \"role\": \"link\",\n      \"bbox\": [786, 1098, 864, 154]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1218,\n    \"y\": 1175,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Arsène Wenger search suggestion to open his Wikipedia page.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 931,
+    "total_tokens": 2418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 786,
+      "text_tokens": 145
+    }
+  },
+  "latency_ms": 18197
+}

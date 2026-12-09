@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-059",
+  "content": "{\"elements\":[{\"name\":\"open the menu\",\"role\":\"button\",\"bbox\":[5,32,56,47]}],\"action\":{\"type\":\"click\",\"x\":33,\"y\":55,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the menu button to open the navigation menu.\"}}",
+  "reasoning": "We need answer exact JSON no markdown. Need locate open menu. Screenshot 960x540. Hamburger menu top-left under title bar, bbox about x5 y32 width56 height49? Let's inspect. Top app title bar y0-24 maybe. Then dark blue header y25-78. Menu button at x5 y32 to 61 y78? Actually visible black/dark rounded square with hamburger and text \"Menu\", bbox approximately [5,33,56,46]? Need include exact element name \"open the menu\" perhaps name. Role button. Click center approx x33 y55. We should output elements one with name exact element name from request? The request target name=\"open the menu\" — open the menu. Usually exact element name from request means \"open the menu\". Could put name \"open the menu\". bbox [5,32,56,47]. action click x33 y56.\n\nNeed ensure JSON valid. No markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 267,
+    "total_tokens": 916,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 205
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 649
+  },
+  "latency_ms": 3567
+}

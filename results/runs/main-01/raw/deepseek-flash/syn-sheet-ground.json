@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-sheet-ground",
+  "content": "{\"elements\":[{\"name\":\"Find\",\"role\":\"textbox\",\"bbox\":[1106,187,151,34]}],\"action\":{\"type\":\"click\",\"x\":1182,\"y\":204,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Find field to search for a value in the sheet.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Find element. Screenshot 1440x900. Find search box top right near x1106-1258 y187-221? Target name=\"Find\". Role likely textbox/button? It's a search input with magnifier and placeholder Find. Need bbox [x,y,w,h]. Approx x1105 y187 width153 height34. Click point center around 1181,204. Action click to find a value in sheet. Use type click x/y. Need exact one object. Need ensure valid JSON no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 186,
+    "total_tokens": 1315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 120
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1129
+  },
+  "latency_ms": 3129
+}

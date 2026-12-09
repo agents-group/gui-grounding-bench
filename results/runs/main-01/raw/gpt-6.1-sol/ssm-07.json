@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-07",
+  "content": "{\"elements\":[{\"name\":\"type of issue\",\"role\":\"button\",\"bbox\":[544,609,500,70]},{\"name\":\"bold lettering\",\"role\":\"button\",\"bbox\":[1578,786,49,49]},{\"name\":\"full screen display\",\"role\":\"button\",\"bbox\":[2438,786,49,49]},{\"name\":\"insert tables\",\"role\":\"button\",\"bbox\":[2294,786,49,49]},{\"name\":\"write a description\",\"role\":\"textbox\",\"bbox\":[578,853,1916,280]}],\"action\":{\"type\":\"click\",\"x\":794,\"y\":644,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the issue type selector.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3977,
+    "completion_tokens": 145,
+    "total_tokens": 4122,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5893
+}

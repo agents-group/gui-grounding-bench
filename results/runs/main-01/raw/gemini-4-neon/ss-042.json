@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-042",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"search in this folder\", \"role\": \"textbox\", \"bbox\": [2200, 74, 656, 56]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2528,\n    \"y\": 102,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Finder search bar to search in this folder\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1470,
+    "completion_tokens": 830,
+    "total_tokens": 2300,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 703,
+      "text_tokens": 127
+    }
+  },
+  "latency_ms": 24578
+}

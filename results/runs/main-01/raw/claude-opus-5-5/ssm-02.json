@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-02",
+  "content": "{\"elements\":[{\"name\":\"switch on do not disturb mode\",\"role\":\"button\",\"bbox\":[990,145,56,56]},{\"name\":\"adjust keyboard brightness\",\"role\":\"button\",\"bbox\":[972,253,124,123]},{\"name\":\"go to music app\",\"role\":\"button\",\"bbox\":[704,704,84,84]},{\"name\":\"bluetooth\",\"role\":\"button\",\"bbox\":[703,215,54,54]}],\"action\":{\"type\":\"click\",\"x\":1018,\"y\":171,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"click Do Not Disturb icon\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 191,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2282,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2278,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2473
+  },
+  "latency_ms": 44169
+}

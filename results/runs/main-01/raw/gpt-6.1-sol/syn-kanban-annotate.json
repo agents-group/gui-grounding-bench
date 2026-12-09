@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-kanban-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search board\",\"role\":\"textbox\",\"bbox\":[701,119,340,40]},{\"name\":\"New task\",\"role\":\"button\",\"bbox\":[1161,119,150,40]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1321,119,90,40]},{\"name\":\"Assignee\",\"role\":\"button\",\"bbox\":[1241,253,40,41]}],\"action\":{\"type\":\"type\",\"x\":871,\"y\":139,\"text\":\"login bug\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Search the board for 'login bug'.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1673,
+    "completion_tokens": 160,
+    "total_tokens": 1833,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1671
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  },
+  "latency_ms": 4213
+}

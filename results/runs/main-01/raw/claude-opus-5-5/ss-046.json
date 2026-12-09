@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-046",
+  "content": "{\"elements\":[{\"name\":\"Switch the language that needs to be translated to Chinese\",\"role\":\"tab\",\"bbox\":[446,138,94,42]}],\"action\":{\"type\":\"click\",\"x\":493,\"y\":155,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Select Chinese as source language\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 102,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3163,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3159,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3265
+  },
+  "latency_ms": 41495
+}

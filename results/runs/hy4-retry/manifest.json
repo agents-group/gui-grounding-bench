@@ -1,0 +1,12 @@
+{
+  "run_id": "hy4-retry",
+  "started_at": "2026-12-08T09:57:03.799746+00:00",
+  "models": [
+    {
+      "id": "hy4flash-free",
+      "model": "workbuddy/hy4flash-free",
+      "label": "HY4 Flash Free"
+    }
+  ],
+  "case_count": 96
+}

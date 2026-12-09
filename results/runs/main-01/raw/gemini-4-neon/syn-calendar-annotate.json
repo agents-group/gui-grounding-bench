@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-calendar-annotate",
+  "content": "{\"elements\": [{\"name\": \"Search calendar\", \"role\": \"textbox\", \"bbox\": [700, 115, 260, 40]}, {\"name\": \"Today\", \"role\": \"button\", \"bbox\": [980, 115, 100, 40]}, {\"name\": \"New event\", \"role\": \"button\", \"bbox\": [1160, 115, 150, 40]}, {\"name\": \"Week view\", \"role\": \"tab\", \"bbox\": [1000, 175, 88, 34]}], \"action\": {\"type\": \"click\", \"x\": 1235, \"y\": 135, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the New event button to create a new event.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 2311,
+    "total_tokens": 3825,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2111,
+      "text_tokens": 200
+    }
+  },
+  "latency_ms": 34459
+}

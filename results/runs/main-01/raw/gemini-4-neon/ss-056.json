@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-056",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"click a hyperlink in main menu to show helps for how to edit wikipedia page information\",\n      \"role\": \"link\",\n      \"bbox\": [132, 1036, 216, 38]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 240,\n    \"y\": 1055,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 'Learn to edit' hyperlink in the main menu to view help on how to edit Wikipedia pages.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 1070,
+    "total_tokens": 2584,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 909,
+      "text_tokens": 161
+    }
+  },
+  "latency_ms": 23833
+}

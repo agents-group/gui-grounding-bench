@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-settings-ground",
+  "content": "{\"elements\": [{\"name\": \"Add device\", \"role\": \"button\", \"bbox\": [1001, 385, 180, 42]}], \"action\": {\"type\": \"click\", \"x\": 1091, \"y\": 406, \"text\": \"\", \"key\": \"\", \"direction\": \"\", \"reason\": \"Click the 'Add device' button to begin adding a new device.\"}}",
+  "reasoning": "The user wants me to locate the \"Add device\" button in the screenshot and return a click action on it.\n\nLooking at the screenshot, I can see a \"+ Add device\" button at approximately x=1000-1181, y=385-425. The button appears to be centered around (1091, 406).\n\nThe button bounding box: it looks like it starts around x=1001, y=385, with width about 180 and height about 42. Let me estimate: the button spans from roughly x=1001 to x=1181, so width ~180. Height from y=385 to y=426, so ~41.\n\nClick point at center: (1091, 406).",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2029,
+    "completion_tokens": 245,
+    "total_tokens": 2274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 156
+    }
+  },
+  "latency_ms": 4860
+}

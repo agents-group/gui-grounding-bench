@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-042",
+  "content": "{\"elements\":[{\"name\":\"search in this folder\",\"role\":\"textbox\",\"bbox\":[1854,63,544,46]}],\"action\":{\"type\":\"click\",\"x\":2126,\"y\":86,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Finder search field\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 91,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5134,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5130,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5225
+  },
+  "latency_ms": 16572
+}

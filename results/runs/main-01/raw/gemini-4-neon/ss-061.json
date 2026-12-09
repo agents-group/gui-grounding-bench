@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-061",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"refresh the page\", \"role\": \"button\", \"bbox\": [28, 24, 22, 22]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 39,\n    \"y\": 35,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the browser refresh button to reload the page.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 524,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 405,
+      "text_tokens": 119
+    }
+  },
+  "latency_ms": 45447
+}

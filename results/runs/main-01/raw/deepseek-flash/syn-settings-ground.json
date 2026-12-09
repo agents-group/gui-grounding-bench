@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-settings-ground",
+  "content": "{\"elements\":[{\"name\":\"Add device\",\"role\":\"button\",\"bbox\":[999,388,181,39]}],\"action\":{\"type\":\"click\",\"x\":1090,\"y\":407,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Add device button to add a new device.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Add device bounding box. Screenshot 1440x900. Button around x=999 to1180, y=388 to427? Need precise. Target name exact \"Add device\" from request? It says name=\"Add device\" — Add device. Element name likely \"Add device\". Role button. bbox [999,388,181,39] perhaps. Need click center x approx 1089.5 y407. Let's inspect image dimensions and positions. Button shown center right, purple rounded rectangle. Left edge maybe 999, right 1181, top 387, bottom 427. Center ~1090,407. Return. Ensure JSON valid, no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 213,
+    "total_tokens": 1342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 150
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1129
+  },
+  "latency_ms": 2363
+}

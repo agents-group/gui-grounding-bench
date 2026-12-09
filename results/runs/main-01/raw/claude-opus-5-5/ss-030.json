@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-030",
+  "content": "{\"elements\":[{\"name\":\"click the top-left sidebar menu icon\",\"role\":\"icon\",\"bbox\":[52,74,52,40]}],\"action\":{\"type\":\"click\",\"x\":78,\"y\":94,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"sidebar toggle icon at top-left\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 102,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5191,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5187,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5293
+  },
+  "latency_ms": 89512
+}

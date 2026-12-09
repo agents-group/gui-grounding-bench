@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-ide-ground",
+  "content": "{\"elements\":[{\"name\":\"Debug\",\"role\":\"button\",\"bbox\":[1302,116,96,40]}],\"action\":{\"type\":\"click\",\"x\":1350,\"y\":136,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Debug button to start debugging the current file.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Debug button. Screenshot 1440x900. Debug visible top right around x=1303-1398? Need bbox exact [x,y,w,h]. Button \"Debug\" top right, likely x=1302, y=116, width=96, height=40. Let's inspect coordinates. Top app header y=0-60. File header starts y~76. Run button x~1178-1292 y=116-156. Debug x=1302-1398 y=116-156. Click point center ~1350,136. Need elements one exact name \"Debug\", role button, bbox. Action click start debugging current file. Click Debug button at center 1350,136. Need ensure coordinates maybe bbox [1302,116,96,40]. Let's produce.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1128,
+    "completion_tokens": 242,
+    "total_tokens": 1370,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 179
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1128
+  },
+  "latency_ms": 2416
+}

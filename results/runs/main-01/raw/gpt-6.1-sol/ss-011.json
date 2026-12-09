@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-011",
+  "content": "{\"elements\":[{\"name\":\"follow sadie gurman\",\"role\":\"button\",\"bbox\":[386,1265,122,50]}],\"action\":{\"type\":\"click\",\"x\":447,\"y\":1290,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Follow beside Sadie Gurman.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3917,
+    "completion_tokens": 65,
+    "total_tokens": 3982,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3915
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5258
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-sheet-annotate",
+  "content": "{\"elements\":[{\"name\":\"Share\",\"role\":\"button\",\"bbox\":[1211,118,130,38]},{\"name\":\"Formula bar\",\"role\":\"textbox\",\"bbox\":[301,189,760,37]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1091,250,110,38]},{\"name\":\"Insert chart\",\"role\":\"button\",\"bbox\":[1211,250,130,38]}],\"action\":{\"type\":\"scroll\",\"x\":851,\"y\":603,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Scroll the spreadsheet down to see more rows.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1668,
+    "completion_tokens": 122,
+    "total_tokens": 1790,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1666
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3558
+}

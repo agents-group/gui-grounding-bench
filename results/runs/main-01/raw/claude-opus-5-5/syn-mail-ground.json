@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-mail-ground",
+  "content": "{\"elements\":[{\"name\":\"Refresh\",\"role\":\"button\",\"bbox\":[1241,116,40,39]}],\"action\":{\"type\":\"click\",\"x\":1261,\"y\":136,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click refresh button to refresh inbox\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 94,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2153,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2149,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2247
+  },
+  "latency_ms": 11595
+}

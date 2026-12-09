@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-059",
+  "content": "{\"elements\":[{\"name\":\"open the menu\",\"role\":\"button\",\"bbox\":[2,28,61,61]}],\"action\":{\"type\":\"click\",\"x\":32,\"y\":59,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Menu button opens the menu\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 88,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1131,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1127,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1219
+  },
+  "latency_ms": 14837
+}

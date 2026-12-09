@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-files-ground",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Upload\", \"role\": \"button\", \"bbox\": [863, 186, 117, 39]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 928,\n    \"y\": 205,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Upload button to initiate uploading a file.\"\n  }\n}",
+  "reasoning": "The Upload button is visible at approximately x=928, y=205. The button spans roughly from x=863 to x=980, y=186 to y=225. Center around [928, 205].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 147,
+    "total_tokens": 2173,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 49
+    }
+  },
+  "latency_ms": 3663
+}

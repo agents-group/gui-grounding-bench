@@ -1,0 +1,5 @@
+{
+  "error": "HTTP 503: {\"error\":{\"code\":\"model_not_found\",\"message\":\"DP: No available channel for model auto/gemini-3.8-flash under group default (distributor) (request id: 202612080918055418273898268d9d6Un87JjoI) (HTTP 503, model_not_found)\",\"type\":\"new_api_error\"}}",
+  "model": "dp/auto/gemini-3.8-flash",
+  "case": "ss-001"
+}

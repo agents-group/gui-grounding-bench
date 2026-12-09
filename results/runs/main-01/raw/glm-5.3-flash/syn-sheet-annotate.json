@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-sheet-annotate",
+  "content": "```json\n{\n  \"elements\": [\n    {\"name\": \"Share\", \"role\": \"button\", \"bbox\": [1211, 114, 130, 38]},\n    {\"name\": \"Formula bar\", \"role\": \"textbox\", \"bbox\": [303, 184, 757, 34]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1091, 244, 108, 34]},\n    {\"name\": \"Insert chart\", \"role\": \"button\", \"bbox\": [1213, 244, 127, 34]}\n  ],\n  \"action\": {\n    \"type\": \"scroll\",\n    \"x\": 850,\n    \"y\": 580,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Scroll down within the spreadsheet grid to reveal more rows below row 14.\"\n  }\n}\n```",
+  "reasoning": "Let me identify the elements:\n\n1. Share button - top right, purple button at approximately [1211, 114] to [1341, 152]. Center around [1276, 133]. Bbox: [1211, 114, 130, 38].\n\n2. Formula bar - the text field with \"fx Formula bar\" at approximately [303, 184] to [1060, 218]. Bbox: [303, 184, 757, 34]. Center: [681, 201].\n\n3. Filter button - at approximately [1091, 244] to [1199, 278]. Center: [1145, 261]. Bbox: [1091, 244, 108, 34].\n\n4. Insert chart button - at approximately [1213, 244] to [1340, 278]. Center: [1276, 261]. Bbox: [1213, 244, 127, 34].\n\nTask 2: Scroll down to see more rows. The scrollable area is the spreadsheet area. Center around [848, 500] or so. Use direction \"down\".\n\nThe scrollable area center: the grid spans from x≈290 to x≈1410, y≈290 to y≈875. Center around [850, 580].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2082,
+    "completion_tokens": 491,
+    "total_tokens": 2573,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 291
+    }
+  },
+  "latency_ms": 8368
+}

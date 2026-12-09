@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-025",
+  "content": "{\"elements\":[{\"name\":\"add this song to library\",\"role\":\"button\",\"bbox\":[396,141,750,132]}],\"action\":{\"type\":\"click\",\"x\":771,\"y\":207,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Add to Library to add this song.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3277,
+    "completion_tokens": 149,
+    "total_tokens": 3426,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 83
+    }
+  },
+  "latency_ms": 8036
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "ss-030",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"click the top-left sidebar menu icon\",\n      \"role\": \"icon\",\n      \"bbox\": [53, 75, 50, 42]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 78,\n    \"y\": 96,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the top-left sidebar menu icon\"\n  }\n}",
+  "reasoning": "**Locating Sidebar Icon**\n\nI'm examining the screenshot, specifically the top-left quadrant. My current focus is identifying that sidebar menu icon, the one with the distinct vertical split and left-side lines, just below the status bar.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1470,
+    "completion_tokens": 617,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "text_tokens": 390
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 484,
+      "text_tokens": 133
+    }
+  },
+  "latency_ms": 5501
+}

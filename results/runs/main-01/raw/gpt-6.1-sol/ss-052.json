@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-052",
+  "content": "{\"elements\":[{\"name\":\"enter page of machine learning translation\",\"role\":\"link\",\"bbox\":[1073,935,463,42]}],\"action\":{\"type\":\"click\",\"x\":1305,\"y\":956,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the machine learning translation link.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3920,
+    "completion_tokens": 65,
+    "total_tokens": 3985,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3918
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 6150
+}

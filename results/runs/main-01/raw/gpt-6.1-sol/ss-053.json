@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-053",
+  "content": "{\"elements\":[{\"name\":\"share the map with someone\",\"role\":\"button\",\"bbox\":[2478,550,80,80]}],\"action\":{\"type\":\"click\",\"x\":2518,\"y\":590,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open the map sharing options.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3917,
+    "completion_tokens": 63,
+    "total_tokens": 3980,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3915
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 8135
+}

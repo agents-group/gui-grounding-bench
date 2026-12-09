@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interface Bench — Computer-use 评测台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+          <path d="M8 21h8M12 18v3"></path>
+          <path d="M7 9h4M7 13h7"></path>
+        </svg>
+      </div>
+      <div>
+        <h1>Interface Bench</h1>
+        <p>Computer-use 评测台</p>
+      </div>
+    </div>
+    <div class="run-meta" id="runMeta">
+      <span class="pulse"></span>
+      <span>正在加载评测结果…</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Computer-use benchmark</span>
+        <h2>看得懂屏幕，<br><em>才点得准。</em></h2>
+        <p class="hero-lead">
+          同一批真实桌面、移动端与合成界面截图，统一评测两件事：
+          能不能框出关键元素，能不能给出正确的下一步动作。
+        </p>
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+      <aside class="hero-side">
+        <div class="hero-score" id="heroScore">
+          <span class="hero-score-label">本次最佳</span>
+          <strong>—</strong>
+          <span class="hero-score-model">等待结果</span>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><span>评测任务</span><b>元素定位 + 下一步动作</b></div>
+          <div class="fact"><span>评测时间</span><b id="runTime">—</b></div>
+          <div class="fact"><span>数据构成</span><b>真实截图 + 合成界面</b></div>
+          <div class="fact"><span>输出格式</span><b>bbox / click / JSON</b></div>
+        </div>
+      </aside>
+    </section>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="overview">总览</button>
+      <button class="tab" data-tab="explorer">用例浏览</button>
+      <button class="tab" data-tab="compare">并排对比</button>
+      <button class="tab" data-tab="method">评测说明</button>
+    </nav>
+    <div class="run-alert" id="runAlert" hidden></div>
+
+    <section class="panel tab-panel active" id="panel-overview">
+      <div class="panel-head">
+        <div>
+          <span class="eyebrow">排行榜</span>
+          <h3>模型总榜</h3>
+        </div>
+        <p class="panel-note">点击表头排序 · 分数为 96 个用例的算术平均</p>
+      </div>
+      <div class="leaderboard-wrap">
+        <table class="leaderboard" id="leaderboard">
+          <thead>
+            <tr>
+              <th class="rank-col">#</th>
+              <th>模型</th>
+              <th data-sort="avg_overall" class="sorted">总分</th>
+              <th data-sort="element_score">元素标注</th>
+              <th data-sort="action_score">动作返回</th>
+              <th data-sort="pass_rate">通过率</th>
+              <th data-sort="latency_p50_ms">P50 延迟</th>
+              <th data-sort="cost_usd">成本</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody"></tbody>
+        </table>
+      </div>
+      <div class="chart-grid">
+        <article class="card">
+          <div class="card-head">
+            <div><span class="eyebrow">指标对比</span><h4>元素分 vs 动作分</h4></div>
+            <span class="legend"><i class="dot element"></i>元素 <i class="dot action"></i>动作</span>
+          </div>
+          <div class="bars" id="metricBars"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div><span class="eyebrow">场景稳定性</span><h4>按来源拆分</h4></div>
+            <span class="panel-note">平均总分</span>
+          </div>
+          <div class="heatmap-wrap" id="sourceHeatmap"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div><span class="eyebrow">数据集</span><h4>用例构成</h4></div>
+          </div>
+          <div class="donut-layout">
+            <div class="donut" id="kindDonut"></div>
+            <div class="donut-legend" id="kindLegend"></div>
+          </div>
+        </article>
+      </div>
+      <article class="card spread-card">
+        <div class="card-head">
+          <div><span class="eyebrow">模型分歧</span><h4>显著分差用例</h4></div>
+          <button class="link-button" id="spreadViewAll">查看全部 →</button>
+        </div>
+        <p class="panel-note spread-note" id="spreadNote">分差按当前选中的模型计算；点击任意一行可直接查看。</p>
+        <div class="spread-list" id="spreadList"></div>
+      </article>
+    </section>
+
+    <section class="panel tab-panel" id="panel-explorer">
+      <div class="explorer-layout">
+        <aside class="case-sidebar">
+          <div class="case-tools">
+            <input class="search" id="caseSearch" placeholder="搜索用例 / 中文指令 / 元素名…">
+            <div class="filter-row">
+              <select id="taskFilter">
+                <option value="">全部任务</option>
+                <option value="ground">单目标定位</option>
+                <option value="annotate">多元素标注</option>
+              </select>
+              <select id="sourceFilter">
+                <option value="">全部来源</option>
+              </select>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" id="spreadOnly">
+              <span id="spreadOnlyLabel">只看显著分差</span>
+            </label>
+          </div>
+          <div class="case-count" id="caseCount"></div>
+          <div class="case-list" id="caseList"></div>
+        </aside>
+        <div class="case-main" id="caseMain">
+          <div class="empty-state">
+            <div class="empty-icon">⌖</div>
+            <h3>选择一个用例</h3>
+            <p>查看 GT 框、模型预测框与下一步动作落点。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel tab-panel" id="panel-compare">
+      <div class="compare-toolbar">
+        <div class="case-combobox" id="compareCaseCombobox">
+          <button class="case-combobox-trigger" id="compareCaseTrigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="case-combobox-value" id="compareCaseValue"></span>
+            <span class="case-combobox-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <div class="case-combobox-popover" id="compareCasePopover" hidden>
+            <div class="case-combobox-search-wrap">
+              <input class="case-combobox-search" id="compareCaseSearch" type="search" placeholder="搜索用例 / 中文指令…" autocomplete="off">
+            </div>
+            <div class="case-combobox-list" id="compareCaseList" role="listbox" aria-label="对比用例"></div>
+          </div>
+        </div>
+        <span class="spread-badge compare-spread-badge" id="compareSpreadBadge" hidden></span>
+        <span class="compare-hint" id="compareHint">★ 显著分差按当前选中模型计算</span>
+        <span class="model-picker-label">选择模型</span>
+        <div class="compare-models" id="compareModels"></div>
+      </div>
+      <div class="compare-note" id="compareNote"></div>
+      <div class="compare-grid" id="compareGrid"></div>
+    </section>
+
+    <section class="panel tab-panel" id="panel-method">
+      <div class="method-grid">
+        <article class="method-copy">
+          <span class="eyebrow">评测说明</span>
+          <h2>把“看得懂”拆成可复算的分数</h2>
+          <p>
+            数据集由两部分组成：<strong>76 个真实 ScreenSpot-v2 截图用例</strong>（64 个单目标、
+            12 个多元素）与 <strong>20 个合成桌面任务</strong>（10 个多元素标注、10 个单目标）。
+            真实样本覆盖 Windows、macOS、iOS、Android、电商、论坛、GitLab 与工具站。
+          </p>
+          <p class="muted" id="methodTime">评测时间加载中…</p>
+          <div class="formula-grid">
+            <div><span>元素分</span><code>40% F1 + 30% IoU + 15% 中心命中 + 15% 标签</code></div>
+            <div><span>动作分</span><code>40% 类型 + 45% 落点 + 15% 参数</code></div>
+            <div><span>总分</span><code>45% 元素 + 45% 动作 + 10% JSON 有效性</code></div>
+          </div>
+          <p class="muted">
+            Gemini 3.8 Flash 的 CM 通道返回 1024×1024 方形坐标；评分时按比例映射回原始截图，
+            并在总榜悬浮提示中保留未映射的原始坐标分。其它模型直接使用原图像素坐标。
+          </p>
+          <p class="muted">
+            坐标统一为像素，原点在左上角，bbox = [x, y, width, height]。点击点落在 GT 框内得满分，
+            框外按到框边距离线性衰减；输入文字与按键按参数匹配计分。
+          </p>
+
+          <h3 class="section-title">测试场景</h3>
+          <div class="scenario-grid">
+            <div class="scenario-card">
+              <div class="scenario-head"><h4>真实 · 单目标</h4><span class="badge">64 个</span></div>
+              <p>在一张真实截图中定位指定元素，并给出下一步点击落点。主要考察图标语义、文字定位与坐标换算。</p>
+            </div>
+            <div class="scenario-card">
+              <div class="scenario-head"><h4>真实 · 多元素</h4><span class="badge">12 个</span></div>
+              <p>同一张截图聚合 3–5 条人工标注，要求一次标出全部关键元素，考察多框输出与去重能力。</p>
+            </div>
+            <div class="scenario-card">
+              <div class="scenario-head"><h4>合成 · 多元素</h4><span class="badge">10 个</span></div>
+              <p>在受控桌面界面中标注 4 个关键元素，GT 来自布局常量，坐标与截图逐像素对齐。</p>
+            </div>
+            <div class="scenario-card">
+              <div class="scenario-head"><h4>合成 · 单目标</h4><span class="badge">10 个</span></div>
+              <p>定位单个元素并返回 click / type / scroll / press_key 动作，验证动作类型与参数格式。</p>
+            </div>
+          </div>
+          <p class="muted">多元素用例中的元素名保留截图原文，便于与界面标签逐字对照；场景标题与指令已全部中文化。</p>
+
+          <h3 class="section-title">场景来源</h3>
+          <div class="source-grid">
+            <div class="source-item"><b>Windows</b><span>系统设置、邮件、浏览器与菜单。</span></div>
+            <div class="source-item"><b>macOS</b><span>系统设置、文档、附件与 Wi-Fi。</span></div>
+            <div class="source-item"><b>iOS</b><span>设置、照片、音乐与个人资料。</span></div>
+            <div class="source-item"><b>Android</b><span>翻译、日历、计算器与电池。</span></div>
+            <div class="source-item"><b>电商</b><span>商品详情、购买数量、支付与隐私政策。</span></div>
+            <div class="source-item"><b>论坛</b><span>帖子操作、广告关闭、格式帮助与阅读设置。</span></div>
+            <div class="source-item"><b>GitLab</b><span>issue、项目、安全测试与 fork。</span></div>
+            <div class="source-item"><b>工具站</b><span>Wikipedia、Wikidata 与地图分享。</span></div>
+            <div class="source-item"><b>合成界面</b><span>10 类受控桌面应用，覆盖多元素与单目标。</span></div>
+          </div>
+
+          <h3 class="section-title">数据存储</h3>
+          <div class="storage-card">
+            <p><strong>当前不是数据库，而是文件型 JSON 存储。</strong>整个评测不依赖 SQLite、MySQL 或任何服务端数据库。</p>
+            <ul>
+              <li><code>data/cases.json</code>：96 个用例、162 个 GT 目标，静态数据集。</li>
+              <li><code>results/runs/main-01/raw/&lt;模型&gt;/&lt;用例&gt;.json</code>：每个模型的原始响应与错误。</li>
+              <li><code>results/latest.json</code>：聚合后的总榜、逐用例分数与匹配明细。</li>
+              <li><code>web/results.json</code>：Dashboard 读取的结果镜像。</li>
+            </ul>
+            <p class="muted">文件存储的优点是零依赖、可审计、可 diff；如果后续需要并发写入、按模型查询或历史趋势，再迁移到 SQLite 即可。</p>
+          </div>
+
+          <div class="method-notes">
+            <div><h4>真实数据</h4><p>ScreenSpot-v2（Apache-2.0），保留原始分辨率与人工标注，不做重绘。</p></div>
+            <div><h4>合成数据</h4><p>由 HTML 渲染，GT 坐标来自布局常量，截图与坐标逐像素对齐。</p></div>
+            <div><h4>可复现</h4><p><code>python run_benchmark.py --models …</code>，原始返回与逐用例分数全部落盘。</p></div>
+          </div>
+        </article>
+        <aside class="method-media">
+          <figure>
+            <img src="docs/gt_check.png" alt="ScreenSpot GT 校验">
+            <figcaption>真实样本 GT 框校验</figcaption>
+          </figure>
+          <figure>
+            <img src="docs/syn_all_gt.png" alt="合成场景 GT 校验">
+            <figcaption>合成场景 GT 对齐校验</figcaption>
+          </figure>
+          <div class="availability" id="availability"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Interface Bench · 本地评测</span>
+    <span id="footerMeta"></span>
+  </footer>
+
+  <div class="tooltip" id="tooltip"></div>
+  <script src="i18n_zh.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

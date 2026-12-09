@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-sheet-ground",
+  "content": "{\"elements\":[{\"name\":\"Find\",\"role\":\"textbox\",\"bbox\":[1101,189,160,37]}],\"action\":{\"type\":\"click\",\"x\":1181,\"y\":207,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Find to search for a value in the sheet.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 64,
+    "total_tokens": 1678,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1612
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3203
+}

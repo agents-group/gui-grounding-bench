@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-038",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view attachment\",\n      \"role\": \"button\",\n      \"bbox\": [565, 697, 83, 48]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 606,\n    \"y\": 721,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the attachment dropdown button to view the email attachment\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 1301,
+    "total_tokens": 2764,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1168,
+      "text_tokens": 133
+    }
+  },
+  "latency_ms": 27017
+}

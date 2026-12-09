@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-016",
+  "content": "{\"elements\":[{\"name\":\"support the second book\",\"role\":\"button\",\"bbox\":[135,604,30,31]}],\"action\":{\"type\":\"click\",\"x\":150,\"y\":620,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Upvote the second book submission.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3914,
+    "completion_tokens": 61,
+    "total_tokens": 3975,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5375
+}

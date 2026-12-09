@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-014",
+  "content": "{\"elements\":[{\"name\":\"don't show post previews\",\"role\":\"toggle\",\"bbox\":[442,1137,35,36]}],\"action\":{\"type\":\"click\",\"x\":459,\"y\":1155,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Uncheck Show post previews to disable post previews.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3914,
+    "completion_tokens": 66,
+    "total_tokens": 3980,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4914
+}

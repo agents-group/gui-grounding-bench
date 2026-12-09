@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-035",
+  "content": "{\"elements\":[{\"name\":\"Blank Document\",\"role\":\"button\",\"bbox\":[315,210,205,279]}],\"action\":{\"type\":\"click\",\"x\":417,\"y\":350,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Blank Document template card to start a new blank document.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Blank Document template card. Coordinates screenshot 2154x1514. The card is first template at approx x=315-520 y=210-489, label Blank Document at y~509. Need bbox and click center. Need role maybe button. Target name exact \"select the Blank document template card\" maybe requested UI element description, name exact from request? Schema says exact element name from request. They gave name=\"select the Blank document template card\" — select the Blank document template card. We should use perhaps \"Blank Document\". But exact element name from request? They request target name string includes \"select the Blank document template card\". Hm likely should name exact element name from request: \"Blank Document\" maybe. But instruction: Target: name=\"select the Blank document template card\" — select the Blank document template card. That might be generated name. We need output one element. Use name \"Blank Document\". Role button. bbox around card [315,211,205,279]? Let's inspect. Image width 2154. Blank card outlined blue: left ~315 right ~520, top ~210 bottom ~489. Width 205, height 279. The tab label under is part? The card + label? Bounding box likely [314,210,207,298] including label. But UI element card could be [315,210,205,279]. Click center [417,350]. Actual click anywhere card. We need next action click. Should click center of template card (not label? either). Center at x=417 y=350. Could include label center but card. Use x=417,y=350.\n\nNeed ensure action coordinates on card. Let's provide.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 421,
+    "total_tokens": 1757,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 357
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1336
+  },
+  "latency_ms": 5053
+}

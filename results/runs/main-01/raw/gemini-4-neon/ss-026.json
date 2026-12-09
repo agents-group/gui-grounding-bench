@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-026",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"adjust accessibility settings\",\n      \"role\": \"button\",\n      \"bbox\": [48, 635, 1074, 145]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 585,\n    \"y\": 708,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Accessibility row in Settings to adjust accessibility settings.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 836,
+    "total_tokens": 2289,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 700,
+      "text_tokens": 136
+    }
+  },
+  "latency_ms": 15538
+}

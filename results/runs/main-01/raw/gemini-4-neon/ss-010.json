@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-010",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check the index\",\n      \"role\": \"link\",\n      \"bbox\": [1315, 950, 1025, 70]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1400,\n    \"y\": 985,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Index link to check the index\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 1289,
+    "total_tokens": 2764,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1153,
+      "text_tokens": 136
+    }
+  },
+  "latency_ms": 25841
+}

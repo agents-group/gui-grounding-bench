@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-11",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"save current settings\", \"role\": \"button\", \"bbox\": [1005, 225, 125, 65]},\n    {\"name\": \"add title\", \"role\": \"textbox\", \"bbox\": [48, 365, 1074, 105]},\n    {\"name\": \"add guests\", \"role\": \"button\", \"bbox\": [35, 600, 1100, 105]},\n    {\"name\": \"set no repeats\", \"role\": \"button\", \"bbox\": [35, 1255, 1100, 115]},\n    {\"name\": \"add description\", \"role\": \"textbox\", \"bbox\": [35, 2145, 1100, 110]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1067,\n    \"y\": 258,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Save button at the top right to save current settings.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1516,
+    "completion_tokens": 1556,
+    "total_tokens": 3072,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1272,
+      "text_tokens": 284
+    }
+  },
+  "latency_ms": 27712
+}

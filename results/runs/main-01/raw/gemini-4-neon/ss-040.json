@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-040",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"input the email address\",\n      \"role\": \"textbox\",\n      \"bbox\": [192, 275, 780, 62]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 582,\n    \"y\": 306,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the email address input field to focus it\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 684,
+    "total_tokens": 2142,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 549,
+      "text_tokens": 135
+    }
+  },
+  "latency_ms": 15583
+}

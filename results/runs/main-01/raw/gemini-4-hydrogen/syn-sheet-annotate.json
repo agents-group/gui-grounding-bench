@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "syn-sheet-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Share\", \"role\": \"button\", \"bbox\": [1211, 115, 130, 36]},\n    {\"name\": \"Formula bar\", \"role\": \"textbox\", \"bbox\": [300, 184, 761, 35]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1091, 244, 108, 36]},\n    {\"name\": \"Insert chart\", \"role\": \"button\", \"bbox\": [1211, 244, 130, 36]}\n  ],\n  \"action\": {\n    \"type\": \"scroll\",\n    \"x\": 835,\n    \"y\": 584,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Scroll down on the spreadsheet table to see more rows.\"\n  }\n}",
+  "reasoning": "**Finding Interactive Elements**\n\nI'm currently pinpointing interactive elements within the screenshot. The \"Share\" button, a purple element in the top-right, has been identified with approximate coordinates. I'm now examining its precise boundaries.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1519,
+    "completion_tokens": 827,
+    "total_tokens": 2346,
+    "prompt_tokens_details": {
+      "text_tokens": 427
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 591,
+      "text_tokens": 236
+    }
+  },
+  "latency_ms": 6844
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-03",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"my account\", \"role\": \"button\", \"bbox\": [1008, 295, 98, 98]},\n    {\"name\": \"search bar\", \"role\": \"textbox\", \"bbox\": [60, 431, 1050, 109]},\n    {\"name\": \"cancel the ads\", \"role\": \"button\", \"bbox\": [1037, 653, 47, 47]},\n    {\"name\": \"\\\"try it free\\\"\", \"role\": \"button\", \"bbox\": [256, 1543, 658, 105]},\n    {\"name\": \"library\", \"role\": \"tab\", \"bbox\": [675, 2298, 112, 132]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1057,\n    \"y\": 344,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the red profile icon in the top-right corner to check my account.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1521,
+    "completion_tokens": 1577,
+    "total_tokens": 3098,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1293,
+      "text_tokens": 284
+    }
+  },
+  "latency_ms": 29205
+}

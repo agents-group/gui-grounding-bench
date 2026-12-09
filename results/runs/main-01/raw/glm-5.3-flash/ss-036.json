@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-036",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"check battery usage history\\\" — check battery usage history\", \"role\": \"button\", \"bbox\": [20, 543, 266, 49]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 155,\n    \"y\": 567,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Usage History' item in the Battery settings sidebar to view the battery usage history.\"\n  }\n}",
+  "reasoning": "The task is to check battery usage history. In the macOS Battery settings, there's a sidebar item \"Usage History\" which shows the battery usage history. The element is at around x=155, y=567 (center of \"Usage History\" item). The sidebar row spans from about x=20 to x=286, y=543 to y=592. The icon is at ~x=56, y=567, and text \"Usage History\" at ~x=176.\n\nBounding box: [20, 543, 266, 49] roughly. Let me estimate: the row appears to span from x≈20 to x≈286 (width ~266), y from ~543 to ~592 (height ~49). Center: (155, 567).\n\nAction: click on \"Usage History\".",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2094,
+    "completion_tokens": 298,
+    "total_tokens": 2392,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 179
+    }
+  },
+  "latency_ms": 6464
+}

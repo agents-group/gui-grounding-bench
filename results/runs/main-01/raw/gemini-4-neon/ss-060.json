@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-060",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"restore all items\", \"role\": \"button\", \"bbox\": [140, 58, 46, 70]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 163,\n    \"y\": 93,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the 'Restore all items' button in the Recycle Bin ribbon to restore all items.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 1765,
+    "total_tokens": 3230,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1636,
+      "text_tokens": 129
+    }
+  },
+  "latency_ms": 20605
+}

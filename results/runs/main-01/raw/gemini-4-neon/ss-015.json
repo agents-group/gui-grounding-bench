@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-015",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"adjust reading speed\",\n      \"role\": \"button\",\n      \"bbox\": [1504, 817, 108, 63]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1558,\n    \"y\": 849,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 1x playback speed button to adjust reading speed\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 1059,
+    "total_tokens": 2534,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 920,
+      "text_tokens": 139
+    }
+  },
+  "latency_ms": 16787
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-11",
+  "content": "{\"elements\":[{\"name\":\"save current settings\",\"role\":\"button\",\"bbox\":[1000,220,135,72]},{\"name\":\"add title\",\"role\":\"textbox\",\"bbox\":[48,370,1100,100]},{\"name\":\"add guests\",\"role\":\"textbox\",\"bbox\":[48,610,1100,90]},{\"name\":\"set no repeats\",\"role\":\"button\",\"bbox\":[48,1270,1100,90]},{\"name\":\"add description\",\"role\":\"textbox\",\"bbox\":[48,2160,1100,90]}],\"action\":{\"type\":\"click\",\"x\":1067,\"y\":256,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Save\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 210,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4330,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4326,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4540
+  },
+  "latency_ms": 10626
+}

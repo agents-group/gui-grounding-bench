@@ -1,0 +1,25 @@
+{
+  "total": 96,
+  "by_kind": {
+    "real_multi": 12,
+    "real_single": 64,
+    "synthetic_annotate": 10,
+    "synthetic_ground": 10
+  },
+  "by_task": {
+    "annotate": 22,
+    "ground": 74
+  },
+  "by_source": {
+    "windows": 10,
+    "macos": 10,
+    "ios": 10,
+    "android": 10,
+    "shop": 9,
+    "forum": 9,
+    "gitlab": 9,
+    "tool": 9,
+    "synthetic": 20
+  },
+  "targets": 162
+}

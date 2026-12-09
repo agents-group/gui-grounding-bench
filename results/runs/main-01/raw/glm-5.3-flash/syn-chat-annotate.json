@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-chat-annotate",
+  "content": "```json\n{\n  \"elements\": [\n    {\"name\": \"Search messages\", \"role\": \"textbox\", \"bbox\": [701, 118, 419, 34]},\n    {\"name\": \"Channel list\", \"role\": \"other\", \"bbox\": [27, 145, 213, 210]},\n    {\"name\": \"Attach file\", \"role\": \"button\", \"bbox\": [1183, 818, 34, 34]},\n    {\"name\": \"Send\", \"role\": \"button\", \"bbox\": [1292, 818, 106, 36]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1345,\n    \"y\": 836,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Send button to send the current message.\"\n  }\n}\n```",
+  "reasoning": "Let me analyze the screenshot.\n\nElements requested:\n1. \"Search messages\" — search box at top, around x=701-1120, y=118-152. Center around (910, 136). Bbox [701, 118, 419, 34].\n2. \"Channel list\" — the sidebar list of channels. It's the left sidebar area containing General, Design, Engineering, Research, Random. Probably bbox [27, 140, 240, 360] roughly. Center maybe (140, 220). Role \"other\".\n3. \"Attach file\" — the paperclip icon at bottom left of composer, around [1183, 818, 34, 34]. Center (1200, 835).\n4. \"Send\" — the Send button at bottom right, purple, around [1292, 818, 106, 36]. Center (1345, 836).\n\nAction: click Send at (1345, 836).\n\nNote: There's a text input area presumably, but the message composer appears empty — but the task says \"Send the current message\", so click Send.\n\nLet me refine bboxes:\n- Search messages: box spans roughly x 701 to 1120, y 118 to 152. So [701, 118, 419, 34].\n- Channel list: sidebar channels region from ~27 to ~240 horizontally, from ~145 to ~355 vertically. [27, 145, 213, 210]. Center (133, 250). Role \"other\".\n- Attach file: icon button [1183, 818, 34, 34]. Center (1200, 835). Role \"button\" or \"icon\". I'll use \"button\".\n- Send: [1292, 818, 106, 36]. Center (1345, 836). Role \"button\".",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 605,
+    "total_tokens": 2681,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 408
+    }
+  },
+  "latency_ms": 12038
+}

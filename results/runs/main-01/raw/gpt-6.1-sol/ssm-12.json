@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-12",
+  "content": "{\"elements\":[{\"name\":\"user profile\",\"role\":\"button\",\"bbox\":[66,640,944,219]},{\"name\":\"search setttings\",\"role\":\"textbox\",\"bbox\":[67,440,947,124]},{\"name\":\"turn off bluetooth\",\"role\":\"button\",\"bbox\":[78,1620,929,165]}],\"action\":{\"type\":\"click\",\"x\":538,\"y\":750,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open the user profile by clicking the account row.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2904,
+    "completion_tokens": 203,
+    "total_tokens": 3107,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2902
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    }
+  },
+  "latency_ms": 7646
+}

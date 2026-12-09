@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-041",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check the privacy and cookie policy\",\n      \"role\": \"link\",\n      \"bbox\": [40, 1166, 362, 32]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 221,\n    \"y\": 1182,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the 'Privacy and Cookie Policy' link in the footer\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 985,
+    "total_tokens": 2469,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 844,
+      "text_tokens": 141
+    }
+  },
+  "latency_ms": 56012
+}

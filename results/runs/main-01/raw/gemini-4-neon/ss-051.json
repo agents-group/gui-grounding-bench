@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-051",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view the result of erie country\",\n      \"role\": \"link\",\n      \"bbox\": [30, 764, 582, 72]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 350,\n    \"y\": 780,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the search result for Town of Boston, Erie County, New York\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 1789,
+    "total_tokens": 3276,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1649,
+      "text_tokens": 140
+    }
+  },
+  "latency_ms": 77323
+}

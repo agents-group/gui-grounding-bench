@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-mail-ground",
+  "content": "{\"elements\":[{\"name\":\"Refresh\",\"role\":\"button\",\"bbox\":[1245,119,31,31]}],\"action\":{\"type\":\"click\",\"x\":1260,\"y\":134,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Refresh button to reload the inbox.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Refresh element. Screenshot Nimbus Mail. Refresh icon likely circular arrow near top right, at around x1260 y134? Need bbox. Let's inspect. Top toolbar: search box x704-1124 y119-151. Then circular refresh button at x1245-1277 y119-151? Icon circular arrow. Ellipsis at x1290-1322. Avatar M at x1335-1367. Need bbox [1245,119,32,32] maybe. Click center ~1260,134. Need elements one object name exact \"Refresh\", role button, bbox. Action click x y center. Need be precise. Screenshot 1440x900. Button appears 32x32. Let's derive from visible: refresh circle centered x1260, y134. It has grey border, bbox maybe x1245 y119 w31 h31. So [1245,119,31,31]. But likely CSS button 32. Return. JSON no markdown. Ensure action fields include text empty key empty direction? Schema says include. For click direction maybe \"\"? Allowed direction up/down... but can use \"\". They require type click and x/y. Include reason. Could omit unused? Schema listed. Better full object with direction \"\". But \"direction\": \"up|down|left|right\" invalid empty maybe. Maybe don't include extra? They said schema includes fields. We can set direction \"down\" irrelevant? Hmm.\n\nNeed exactly one object in elements. Action click. Reason short. JSON only.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1126,
+    "completion_tokens": 398,
+    "total_tokens": 1524,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 337
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1126
+  },
+  "latency_ms": 3111
+}

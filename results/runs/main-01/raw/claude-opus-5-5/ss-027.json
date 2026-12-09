@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-027",
+  "content": "{\"elements\":[{\"name\":\"launch the photos app\",\"role\":\"icon\",\"bbox\":[630,232,180,180]}],\"action\":{\"type\":\"click\",\"x\":720,\"y\":322,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Photos app icon\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 91,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4261,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4257,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4352
+  },
+  "latency_ms": 42866
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-020",
+  "content": "{\"elements\":[{\"name\":\"contact gitlab\",\"role\":\"link\",\"bbox\":[1407,184,166,44]}],\"action\":{\"type\":\"click\",\"x\":1490,\"y\":206,\"reason\":\"Click Contact us to contact GitLab.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3911,
+    "completion_tokens": 55,
+    "total_tokens": 3966,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3909
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5603
+}

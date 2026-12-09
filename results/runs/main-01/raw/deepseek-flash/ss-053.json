@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-053",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"share the map with someone\",\n      \"role\": \"button\",\n      \"bbox\": [2488, 562, 44, 44]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2510,\n    \"y\": 584,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Share control in the right sidebar to share the map.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need locate share map with someone. OpenStreetMap UI. There is share icon on right sidebar, likely square with arrow? Need identify coordinates. Screenshot 2560x1440. Right toolbar icons at x~2510. Share icon is third? Let's inspect: right vertical column:\n+ at y154\n- y223\ncompass? y294\nlayers y437\ninfo (i) y510\nshare? icon at y585 looks box with arrow pointing right/out — that's \"Share\" maybe.\nThen route? icon at y659 with plus? Actually OSM controls: zoom in/out, \"Show my location\" (arrow), \"Layers\", \"Map Data\", \"Share\", \"Export\"? Let's recall OSM website side buttons: Top right controls: zoom in, zoom out, \"Show my location\" geolocate, then layers, map key (legend), share, print? There's a share button icon looks arrow out of box. In screenshot y585 is an icon resembling external link (box with arrow), likely Share. The target \"share the map with someone\" likely this button.\n\nNeed bbox for element. Maybe button around x2488-2530, y563-611. Click point center x2510, y586. Need exact name from request \"share the map with someone\" but element actual maybe \"Share\". They ask name exact element name from request. Use name \"share the map with someone\". Role button.\n\nAction click at [2510, 586].\n\nNeed ensure coordinates relative screenshot. Let's estimate: right toolbar x2490-2532? icons centered x2511. Share icon bounding box maybe [2488,562,45,45]. Wait screenshot full width 2560. The toolbar narrow, at x2487 to 2534. The share icon at y562-610. I can set bbox [2488, 562, 44, 44]; center [2510,584]. Need maybe y585. Action x=2510 y=585.\n\nReturn only JSON no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1311,
+    "completion_tokens": 551,
+    "total_tokens": 1862,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 438
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1311
+  },
+  "latency_ms": 7600
+}

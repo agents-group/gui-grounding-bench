@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-064",
+  "content": "{\"elements\":[{\"name\":\"insert an image\",\"role\":\"button\",\"bbox\":[217,281,26,24]}],\"action\":{\"type\":\"click\",\"x\":230,\"y\":293,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"click image insert button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 84,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 587,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 583,
+      "cached_tokens": 0
+    },
+    "total_tokens": 671
+  },
+  "latency_ms": 13294
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-030",
+  "content": "{\"elements\": [{\"name\": \"click the top-left sidebar menu icon\", \"role\": \"icon\", \"bbox\": [54, 75, 50, 41]}], \"action\": {\"type\": \"click\", \"x\": 79, \"y\": 96, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click the top-left sidebar menu icon\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1470,
+    "completion_tokens": 665,
+    "total_tokens": 2135,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 573,
+      "text_tokens": 92
+    }
+  },
+  "latency_ms": 46707
+}

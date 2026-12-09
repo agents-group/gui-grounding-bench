@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-046",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"Switch the language that needs to be translated to Chinese\\\" — Switch the language that needs to be translated to Chinese\", \"role\": \"button\", \"bbox\": [1046, 143, 106, 24]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1084,\n    \"y\": 155,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the '中文（简体）' option in the target language bar to set Chinese as the translation output language.\"\n  }\n}",
+  "reasoning": "The task is on Google Translate. We need to switch the target language (the language that needs to be translated to) to Chinese. The target language selector is on the right side, showing \"英语\" (English), \"中文（简体）\" (Chinese Simplified), \"日语\" (Japanese), and a dropdown arrow.\n\nThe target language \"中文（简体）\" is at around x=1084, y=155. Clicking that would switch the target language to Chinese.\n\nSo the element is the \"中文（简体）\" tab on the right side (target language selector). Bounding box: approximately [1046, 145, 106, 24]. Center: [1084, 155].\n\nClick at [1084, 155].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3027,
+    "completion_tokens": 294,
+    "total_tokens": 3321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 159
+    }
+  },
+  "latency_ms": 6324
+}

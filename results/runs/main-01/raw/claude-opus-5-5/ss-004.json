@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-004",
+  "content": "{\"elements\":[{\"name\":\"scan qr code\",\"role\":\"button\",\"bbox\":[60,245,150,170]}],\"action\":{\"type\":\"click\",\"x\":135,\"y\":330,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Scan to scan QR code\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 92,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3790,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3786,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3882
+  },
+  "latency_ms": 43430
+}

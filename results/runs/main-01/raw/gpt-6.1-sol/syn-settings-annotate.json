@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-settings-annotate",
+  "content": "{\"elements\":[{\"name\":\"Display\",\"role\":\"button\",\"bbox\":[291,366,320,113]},{\"name\":\"Privacy\",\"role\":\"tab\",\"bbox\":[41,377,198,37]},{\"name\":\"Bluetooth\",\"role\":\"toggle\",\"bbox\":[1151,226,44,25]},{\"name\":\"Wi-Fi\",\"role\":\"toggle\",\"bbox\":[1151,298,44,25]}],\"action\":{\"type\":\"click\",\"x\":1173,\"y\":238,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the enabled Bluetooth toggle to turn it off.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1656,
+    "completion_tokens": 122,
+    "total_tokens": 1778,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1654
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3633
+}

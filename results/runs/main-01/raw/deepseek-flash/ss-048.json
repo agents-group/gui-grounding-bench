@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-048",
+  "content": "{\"elements\":[{\"name\":\"change the purchase quantity of the product\",\"role\":\"textbox\",\"bbox\":[1523,694,121,87]}],\"action\":{\"type\":\"click\",\"x\":1584,\"y\":738,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the quantity field to edit the purchase quantity.\"}}",
+  "reasoning": "We need answer JSON only. Need locate quantity input. Screenshot 2560x1440. Qty field at around x=1576? Let's estimate image displayed 2560x1440. The quantity box under Qty label. It's rectangular from maybe x=1524 to 1644, y=694 to 781? Let's derive. The Add to Cart button x 1667-1973, y 693-785. Qty box x 1523-1643, y 694-781. Center ~1584, 737. Element name exact \"change the purchase quantity of the product\", role textbox maybe input. bbox [1524, 694, 120, 88]. Action click at center [1584, 738]. Need exact one object. JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1317,
+    "completion_tokens": 240,
+    "total_tokens": 1557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 171
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1317
+  },
+  "latency_ms": 5126
+}

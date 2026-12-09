@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-060",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"restore all items\\\" — restore all items\", \"role\": \"button\", \"bbox\": [139, 62, 46, 62]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 161,\n    \"y\": 95,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Restore all items' button in the Recycle Bin Tools ribbon to restore all items.\"\n  }\n}",
+  "reasoning": "The target is \"Restore all items\" button in the Recycle Bin Tools ribbon. It's located at approximately x=161, y=95. The button includes an icon at (161, 75) and text \"Restore all items\" at around y=103-118.\n\nLet me estimate the bounding box: the icon is at ~(151-172, 65-90), text \"Restore all items\" spans ~(146-184, 98-122). So the overall button bbox could be [140, 62, 50, 62] roughly. Click point at [161, 95].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 241,
+    "total_tokens": 1176,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 126
+    }
+  },
+  "latency_ms": 5077
+}

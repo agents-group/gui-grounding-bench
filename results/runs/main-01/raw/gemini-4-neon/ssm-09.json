@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-09",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"home\", \"role\": \"button\", \"bbox\": [10, 65, 80, 28]},\n    {\"name\": \"\\\"back to previous page\\\" button\", \"role\": \"button\", \"bbox\": [4, 4, 36, 28]},\n    {\"name\": \"fax option\", \"role\": \"button\", \"bbox\": [340, 305, 100, 44]},\n    {\"name\": \"need some help\", \"role\": \"link\", \"bbox\": [932, 400, 92, 26]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 50,\n    \"y\": 79,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Home button in the top-left sidebar to switch to home.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1538,
+    "completion_tokens": 1363,
+    "total_tokens": 2901,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1131,
+      "text_tokens": 232
+    }
+  },
+  "latency_ms": 23021
+}

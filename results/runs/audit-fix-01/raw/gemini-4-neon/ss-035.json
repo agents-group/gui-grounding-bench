@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-035",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"select the Blank document template card\",\n      \"role\": \"button\",\n      \"bbox\": [318, 203, 206, 274]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 421,\n    \"y\": 340,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Blank Document template card to select it.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1476,
+    "completion_tokens": 1382,
+    "total_tokens": 2858,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1246,
+      "text_tokens": 136
+    }
+  },
+  "latency_ms": 59987
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-043",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"switch the payment option to upgrade program\",\n      \"role\": \"button\",\n      \"bbox\": [961, 472, 344, 186]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1133,\n    \"y\": 565,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Apple iPhone Upgrade Program payment option card.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 914,
+    "total_tokens": 2401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 773,
+      "text_tokens": 141
+    }
+  },
+  "latency_ms": 75780
+}

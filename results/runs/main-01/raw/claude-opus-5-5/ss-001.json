@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-001",
+  "content": "{\"elements\":[{\"name\":\"change the language to be translated into\",\"role\":\"button\",\"bbox\":[0,1383,1080,158]}],\"action\":{\"type\":\"click\",\"x\":540,\"y\":1463,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open Translate into setting\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 94,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3799,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3795,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3893
+  },
+  "latency_ms": 8099
+}

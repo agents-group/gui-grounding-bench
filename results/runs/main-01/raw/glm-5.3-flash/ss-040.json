@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-040",
+  "content": "{\"elements\": [{\"name\": \"name=\\\"input the email address\\\" — input the email address\", \"role\": \"textbox\", \"bbox\": [193, 270, 778, 70]}], \"action\": {\"type\": \"click\", \"x\": 580, \"y\": 300, \"text\": \"\", \"key\": \"\", \"direction\": \"\", \"reason\": \"Click the email address input field to focus it before typing the email address.\"}}",
+  "reasoning": "The target is the email input textbox with placeholder \"someone@example.com\". It spans roughly from x=193 to x=970, y around 280-340. The text baseline is at y≈298, the underline at y≈332. The input field bbox: [193, 270, 778, 70]. Click point center around [580, 300].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2418,
+    "completion_tokens": 183,
+    "total_tokens": 2601,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "latency_ms": 4847
+}

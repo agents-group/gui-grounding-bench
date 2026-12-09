@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-056",
+  "content": "{\"elements\":[{\"name\":\"click a hyperlink in main menu to show helps for how to edit wikipedia page information\",\"role\":\"link\",\"bbox\":[131,1038,214,39]}],\"action\":{\"type\":\"click\",\"x\":238,\"y\":1057,\"reason\":\"Click Learn to edit to view guidance on editing Wikipedia pages.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3950,
+    "completion_tokens": 72,
+    "total_tokens": 4022,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3948
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 6429
+}

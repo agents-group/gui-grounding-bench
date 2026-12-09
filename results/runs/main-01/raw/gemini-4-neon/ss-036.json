@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-036",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check battery usage history\",\n      \"role\": \"tab\",\n      \"bbox\": [20, 536, 266, 64]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 153,\n    \"y\": 568,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Usage History tab in the sidebar to view battery usage history.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1480,
+    "completion_tokens": 1068,
+    "total_tokens": 2548,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 930,
+      "text_tokens": 138
+    }
+  },
+  "latency_ms": 62964
+}

@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-sheet-annotate",
+  "content": "{\"elements\":[{\"name\":\"Share\",\"role\":\"button\",\"bbox\":[1214,115,126,36]},{\"name\":\"Formula bar\",\"role\":\"textbox\",\"bbox\":[303,185,758,35]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1093,246,109,39]},{\"name\":\"Insert chart\",\"role\":\"button\",\"bbox\":[1222,246,117,39]}],\"action\":{\"type\":\"scroll\",\"x\":850,\"y\":650,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Scroll the spreadsheet grid down to reveal more rows.\"}}",
+  "reasoning": "We need answer JSON only. Need identify elements bboxes: Share button top right purple, Formula bar field, Filter button, Insert chart button. Then action scroll down to see more rows. Need choose scrollable area center within spreadsheet grid area. Coordinates screenshot 1440x900. Need JSON schema.\n\nLet's inspect image dimensions. Elements:\nShare at approx x1214-1340 y115-151. bbox [1214,115,126,36] maybe center. \nFormula bar field approx [304,184,756,36]? It's textbox with \"fx Formula bar\". bbox maybe [303,185,758,35].\nFilter button approx [1093,246,110,39]? bbox [1093,246,109,39].\nInsert chart [1222,246,117,39].\nAction scroll down. Need x/y center of scrollable area. The spreadsheet grid is scrollable; center maybe x850 y650. Direction down. type scroll. text \"\", key \"\". reason short.\n\nNeed ensure one object per requested. roles: Share button, Formula bar textbox, Filter button, Insert chart button.\n\nNeed exact bboxes. Let's estimate based image. Formula bar from x303 to 1061 width 758, y185 to 220 height35. bbox [303,185,758,35].\nFilter button from x1093 to 1201, y246 to 285 maybe width108 height39. Insert chart x1222 y246 w117 h39. Share x1214 y115 w126 h36.\n\nAction scroll down likely x=850, y=600 in sheet area. Scrollable area center maybe x845 y584. Use y 600. Because instruction scroll down to see more rows. Could scroll in spreadsheet grid. x=850 y=650. Good.\n\nNeed no markdown. Only JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1183,
+    "completion_tokens": 512,
+    "total_tokens": 1695,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 388
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1183
+  },
+  "latency_ms": 3677
+}

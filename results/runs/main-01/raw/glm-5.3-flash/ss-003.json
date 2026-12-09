@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-003",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"display calendar in week view\\\" — display calendar in week view\", \"role\": \"button\", \"bbox\": [345, 262, 120, 135]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 405,\n    \"y\": 330,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Tap the 'Week' tab at the top of the calendar to switch to week view.\"\n  }\n}",
+  "reasoning": "The user wants to find the \"Week\" view button in the calendar app. The screenshot shows a calendar with view options: Month, Week, Day, Events at the top. The Week tab is at approximately x=405, y=360 (the \"Week\" text) with an icon above it at y~295.\n\nThe Week tab: icon at (405, 295), text \"Week\" at (405, 361). The bounding box for the whole tab could be around [340, 260, 130, 140] or similar. Let me estimate: the Week text is centered at ~405, y=361. The icon is at ~405, y=295. So bbox could be [350, 265, 110, 135].\n\nClick point: [405, 330] or [405, 361]. I'll use [405, 330] as center of the tab.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3675,
+    "completion_tokens": 325,
+    "total_tokens": 4000,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 205
+    }
+  },
+  "latency_ms": 6666
+}

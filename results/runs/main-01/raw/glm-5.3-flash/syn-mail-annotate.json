@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-mail-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search mail\", \"role\": \"textbox\", \"bbox\": [703, 117, 416, 37]},\n    {\"name\": \"Compose\", \"role\": \"button\", \"bbox\": [1042, 186, 158, 41]},\n    {\"name\": \"Settings\", \"role\": \"icon\", \"bbox\": [1341, 188, 38, 37]},\n    {\"name\": \"Inbox\", \"role\": \"link\", \"bbox\": [41, 148, 196, 31]}\n  ],\n  \"action\": {\n    \"type\": \"type\",\n    \"x\": 911,\n    \"y\": 136,\n    \"text\": \"quarterly report\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Type the search query into the 'Search mail' input field at the top of the inbox.\"\n  }\n}",
+  "reasoning": "Let me identify the elements:\n\n1. Search mail textbox: located around x=703 to 1119, y=117 to 154. Center approximately [911, 136]. Bbox: [703, 117, 416, 37].\n\n2. Compose button: purple button at approximately x=1042 to 1200, y=186 to 226. Center [1120, 207]. Bbox: [1042, 186, 158, 40].\n\n3. Settings: gear icon at approximately x=1342 to 1378, y=189 to 225. Center [1360, 206]. Bbox: [1341, 188, 38, 37].\n\n4. Inbox: sidebar item at approximately x=41 to 237, y=148 to 179. Center [140, 164]. Bbox: [41, 148, 196, 31].\n\nAction: type 'quarterly report' into search box at [911, 136].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2089,
+    "completion_tokens": 420,
+    "total_tokens": 2509,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 220
+    }
+  },
+  "latency_ms": 8495
+}

@@ -1,0 +1,5 @@
+{
+  "error": "HTTP 503: {\"error\":{\"code\":\"model_not_found\",\"message\":\"DP: No available channel for model agy-cli/gemini-3.8-flash under group default (distributor) (request id: 202612080914212786228998268d9d6E2DUY0sk) (HTTP 503, model_not_found)\",\"type\":\"new_api_error\"}}",
+  "model": "dp/agy-cli/gemini-3.8-flash",
+  "case": "ss-001"
+}

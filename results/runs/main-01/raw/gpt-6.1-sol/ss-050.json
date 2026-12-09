@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-050",
+  "content": "{\"elements\":[{\"name\":\"log in\",\"role\":\"button\",\"bbox\":[110,889,725,80]}],\"action\":{\"type\":\"click\",\"x\":473,\"y\":929,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the Log in button.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3908,
+    "completion_tokens": 58,
+    "total_tokens": 3966,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3906
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4227
+}

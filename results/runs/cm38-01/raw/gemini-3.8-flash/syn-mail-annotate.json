@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.8-flash",
+  "model_id": "gemini-3.8-flash",
+  "case_id": "syn-mail-annotate",
+  "content": "{\"elements\": [{\"name\": \"Search mail\", \"role\": \"textbox\", \"bbox\": [487, 127, 291, 32]}, {\"name\": \"Compose\", \"role\": \"button\", \"bbox\": [722, 206, 113, 36]}, {\"name\": \"Settings\", \"role\": \"button\", \"bbox\": [930, 206, 29, 36]}, {\"name\": \"Inbox\", \"role\": \"tab\", \"bbox\": [28, 163, 138, 32]}], \"action\": {\"type\": \"type\", \"x\": 632, \"y\": 143, \"text\": \"quarterly report\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Focus and type 'quarterly report' into the search box.\"}}",
+  "reasoning": "**Identify Important Elements**\n\nI'm focusing on pinpointing the exact locations of key UI components. Specifically, I'm working on defining the bounding boxes for the \"Search mail\" input field, the \"Compose\" button, and the \"Settings\" gear icon.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 765,
+    "total_tokens": 2249,
+    "prompt_tokens_details": {
+      "text_tokens": 392
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 565,
+      "text_tokens": 200
+    }
+  },
+  "latency_ms": 9029
+}

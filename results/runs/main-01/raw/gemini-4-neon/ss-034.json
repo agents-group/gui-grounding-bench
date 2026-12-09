@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-034",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view the language & region settings\",\n      \"role\": \"icon\",\n      \"bbox\": [1022, 370, 112, 142]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1078,\n    \"y\": 441,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Language & Region icon to view the language and region settings.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 1259,
+    "total_tokens": 2732,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1115,
+      "text_tokens": 144
+    }
+  },
+  "latency_ms": 56956
+}

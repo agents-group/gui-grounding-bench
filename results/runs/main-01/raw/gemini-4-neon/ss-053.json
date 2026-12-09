@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-053",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"share the map with someone\",\n      \"role\": \"button\",\n      \"bbox\": [2480, 550, 80, 80]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2520,\n    \"y\": 590,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Share button on the right sidebar to share the map.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1481,
+    "completion_tokens": 1058,
+    "total_tokens": 2539,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 918,
+      "text_tokens": 140
+    }
+  },
+  "latency_ms": 24658
+}

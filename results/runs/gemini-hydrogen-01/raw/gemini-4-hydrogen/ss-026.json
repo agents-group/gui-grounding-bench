@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "ss-026",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"adjust accessibility settings\", \"role\": \"button\", \"bbox\": [45, 635, 1080, 145]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 585,\n    \"y\": 707,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Tap the Accessibility row to adjust accessibility settings.\"\n  }\n}",
+  "reasoning": "**Navigating Accessibility Settings**\n\nI've identified the \"Accessibility\" option within the Settings menu of the Zoom application, presented as a selectable row. My next step is to accurately pinpoint its location on the provided screenshot for interaction.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 568,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "text_tokens": 375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 444,
+      "text_tokens": 124
+    }
+  },
+  "latency_ms": 6093
+}

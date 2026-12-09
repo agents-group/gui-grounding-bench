@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-shop-ground",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Wishlist\",\n      \"role\": \"button\",\n      \"bbox\": [1241, 109, 44, 44]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1263,\n    \"y\": 131,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Wishlist heart button to add the product to the wishlist.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1466,
+    "completion_tokens": 1041,
+    "total_tokens": 2507,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 905,
+      "text_tokens": 136
+    }
+  },
+  "latency_ms": 16795
+}

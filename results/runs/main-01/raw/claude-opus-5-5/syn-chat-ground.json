@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-chat-ground",
+  "content": "{\"elements\":[{\"name\":\"Members\",\"role\":\"button\",\"bbox\":[1341,116,40,39]}],\"action\":{\"type\":\"click\",\"x\":1361,\"y\":136,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open channel members\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 84,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2157,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2153,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2241
+  },
+  "latency_ms": 90111
+}

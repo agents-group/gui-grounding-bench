@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-023",
+  "content": "{\"elements\":[{\"name\":\"enable static application security testing\",\"role\":\"toggle\",\"bbox\":[669,1116,32,32]}],\"action\":{\"type\":\"click\",\"x\":685,\"y\":1132,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Check the SAST checkbox\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 96,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5226,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5222,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5322
+  },
+  "latency_ms": 7738
+}

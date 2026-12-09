@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-sheet-ground",
+  "content": "{\"elements\":[{\"name\":\"Find\",\"role\":\"textbox\",\"bbox\":[1101,183,160,36]}],\"action\":{\"type\":\"click\",\"x\":1181,\"y\":201,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Find box to search the sheet\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 93,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2150,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2146,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2243
+  },
+  "latency_ms": 10985
+}

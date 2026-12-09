@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-kanban-ground",
+  "content": "{\"elements\":[{\"name\":\"Board settings\",\"role\":\"icon\",\"bbox\":[1321,176,40,40]}],\"action\":{\"type\":\"click\",\"x\":1341,\"y\":196,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Gear icon opens board settings\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 92,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2150,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2146,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2242
+  },
+  "latency_ms": 43569
+}

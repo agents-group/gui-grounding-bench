@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-mail-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search mail\",\"role\":\"textbox\",\"bbox\":[702,116,421,41]},{\"name\":\"Compose\",\"role\":\"button\",\"bbox\":[1042,185,157,44]},{\"name\":\"Settings\",\"role\":\"button\",\"bbox\":[1342,187,28,35]},{\"name\":\"Inbox\",\"role\":\"tab\",\"bbox\":[41,145,177,34]}],\"action\":{\"type\":\"type\",\"x\":912,\"y\":136,\"text\":\"quarterly report\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Type the query into the mail search box\"}}",
+  "reasoning": "We need answer JSON only no markdown. Need identify bboxes for requested elements: Search mail, Compose, Settings, Inbox. Then action type 'quarterly report' into search box, with x/y center input field.\n\nImage 1440x900. Need coordinates.\n\nSearch mail box visible around x=702-1122, y=116-157? Let's inspect. Screenshot dimensions exactly. Search field: input from approx x 702 to 1123, y 117 to 156. Center ~912,136. Search icon at 719. Placeholder at 736. Need bbox [702,116,421,41] maybe. Name Search mail role textbox bbox.\n\nCompose button at approx x1042-1198, y186-229. Center 1120,207. bbox [1042,186,156,43]. Role button.\n\nSettings gear icon at x1341-1369 y186-222; approximate bbox [1341,186,30,36]? Let's see. Gear button likely around [1342,187,28,34]. Need exact enough.\n\nInbox sidebar item: x43? Text Inbox at 78,161? The whole row maybe x41 y144 width 118 height 35. Bbox [41,145,163,35]? Need \"Inbox\" element. It's link/tab? likely tab or link. Could use tab. bbox around [49,145,138,34]? Let's inspect. Sidebar nav begins at y147? Label Inbox at x79 y161? row has icon at x52 y161. The highlight row x40-217 y145-179. Bbox likely [40,145,177,35]. We need element name exactly.\n\nAction: type 'quarterly report' into search box. Need action type \"type\", text \"quarterly report\", x/y center search field. Use x=912, y=136. Maybe need click first? Instruction says action types text. Use type. x/y input field center.\n\nNeed ensure JSON schema includes key, direction maybe empty. Action fields all required? Schema includes type x y text key direction reason. Provide. For type, key empty, direction empty. reason short.\n\nNeed maybe bboxes for Settings icon maybe settings button. Let's carefully measure coordinates.\n\nFull screenshot 1440x900. App window from x25 to1417, y24 to879. Top title. Main content x259..1416. Header y68..? Inbox text.\n\nSearch field: white rounded rectangle. Left edge approx 702, right 1123, top 116, bottom 157 (height 41). Placeholder \"Search mail\" starts x735. Search icon x713-724. Center of entire field 912.5,136.5. If target \"Search mail\", could bbox around whole input [702,116,421,41].\n\nCompose: button purple rounded x1042 y185 to1198? y229. width 156 height 44. center 1120,207. Bbox [1042,185,157,44].\n\nSettings: gear icon in top right below ... at x1342 y187. It's a square outlined button likely x1341-1370 y186-223? Actually gear icon in rounded square. The screenshot shows a light rounded square border around gear. Left about 1342, right 1369, top 187, bottom 222. width 28 height35. Maybe bbox [1342,186,29,36].\n\nInbox: sidebar item. It's highlighted background x41 to218, y145 to179. Text \"Inbox\" at x78 y161. The icon at x52 y161. Could bbox [41,145,177,35] or [48,148,170,32]. Need robust. Let's approximate.\n\nNeed role: Search mail textbox. Compose button. Settings button/icon? Requested name Settings likely button. Inbox tab or link? Use tab maybe, because email folder nav. Schema allows tab.\n\nPotential issue: bbox should enclose clickable element not too large. For sidebar Inbox, bbox [41,145,177,34]. For Settings, bbox [1342,187,28,35]. Good.\n\nLet's produce single JSON. Need valid exact names.\n\nAction: type. x 912 y136. text \"quarterly report\". Maybe center of search box. Reason \"Enter search query in mail search field\".\n\nNo markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1191,
+    "completion_tokens": 1080,
+    "total_tokens": 2271,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 955
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 935
+  },
+  "latency_ms": 6486
+}

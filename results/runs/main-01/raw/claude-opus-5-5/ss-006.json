@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-006",
+  "content": "{\"elements\":[{\"name\":\"check tuesday data details\",\"role\":\"button\",\"bbox\":[202,902,68,313]}],\"action\":{\"type\":\"click\",\"x\":236,\"y\":1058,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Tuesday bar to view its data\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 97,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3796,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3792,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3893
+  },
+  "latency_ms": 10086
+}

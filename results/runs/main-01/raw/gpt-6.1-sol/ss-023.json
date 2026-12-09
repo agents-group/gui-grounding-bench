@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-023",
+  "content": "{\"elements\":[{\"name\":\"enable static application security testing\",\"role\":\"toggle\",\"bbox\":[669,1116,32,32]}],\"action\":{\"type\":\"click\",\"x\":685,\"y\":1132,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Select the checkbox to enable static application security testing.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3917,
+    "completion_tokens": 67,
+    "total_tokens": 3984,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3915
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4736
+}

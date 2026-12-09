@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-10",
+  "content": "{\"elements\":[{\"name\":\"zoom out\",\"role\":\"button\",\"bbox\":[1798,1562,46,44]},{\"name\":\"zoom in\",\"role\":\"button\",\"bbox\":[1847,1562,46,44]},{\"name\":\"device\",\"role\":\"tab\",\"bbox\":[201,107,184,43]},{\"name\":\"share my location\",\"role\":\"button\",\"bbox\":[41,1576,276,34]}],\"action\":{\"type\":\"click\",\"x\":1821,\"y\":1584,\"reason\":\"Click the minus button to zoom out.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3739,
+    "completion_tokens": 323,
+    "total_tokens": 4062,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3737
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 202
+    }
+  },
+  "latency_ms": 10883
+}

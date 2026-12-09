@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "ss-059",
+  "content": "{\"elements\": [{\"name\": \"open the menu\", \"role\": \"button\", \"bbox\": [1, 28, 62, 61]}], \"action\": {\"type\": \"click\", \"x\": 32, \"y\": 58, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click the Menu button in the top-left header to open the menu.\"}}",
+  "reasoning": "**Finding Menu Button**\n\nI'm zeroing in on the \"Menu\" button. Currently analyzing the top-left quadrant of the 960x540 screenshot. I've identified the title bar and the dark blue header bar, which should help me pinpoint its exact location.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 508,
+    "total_tokens": 1981,
+    "prompt_tokens_details": {
+      "text_tokens": 373
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 414,
+      "text_tokens": 94
+    }
+  },
+  "latency_ms": 5371
+}

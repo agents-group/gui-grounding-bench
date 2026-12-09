@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-039",
+  "content": "{\"elements\":[{\"name\":\"connect wifi\",\"role\":\"icon\",\"bbox\":[522,16,40,34]}],\"action\":{\"type\":\"click\",\"x\":542,\"y\":33,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the wifi icon in the menu bar\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 95,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1395,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1391,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1490
+  },
+  "latency_ms": 43251
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-012",
+  "content": "{\"elements\":[{\"name\":\"view formatting help\",\"role\":\"link\",\"bbox\":[334,1360,208,34]}],\"action\":{\"type\":\"click\",\"x\":437,\"y\":1377,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Formatting help link\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 90,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5220,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5216,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5310
+  },
+  "latency_ms": 6260
+}

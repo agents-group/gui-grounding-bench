@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-017",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"check whether installed gitlab\",\n      \"role\": \"link\",\n      \"bbox\": [1960, 830, 285, 48]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2102,\n    \"y\": 854,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Already installed?' link to check whether GitLab is already installed.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 1352,
+    "total_tokens": 2830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1211,
+      "text_tokens": 141
+    }
+  },
+  "latency_ms": 19139
+}

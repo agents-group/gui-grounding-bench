@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-04",
+  "content": "{\"elements\":[{\"name\":\"turn on earpiece mode\",\"role\":\"toggle\",\"bbox\":[856,556,143,79]},{\"name\":\"turn off mute ringer when recording\",\"role\":\"toggle\",\"bbox\":[856,1118,143,79]},{\"name\":\"change recording format\",\"role\":\"button\",\"bbox\":[846,1505,160,62]}],\"action\":{\"type\":\"click\",\"x\":927,\"y\":595,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Earpiece mode toggle is off; click to turn on\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 173,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3869,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3865,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4042
+  },
+  "latency_ms": 39306
+}

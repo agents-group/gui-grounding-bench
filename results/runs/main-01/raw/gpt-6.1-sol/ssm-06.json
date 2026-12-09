@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-06",
+  "content": "{\"elements\":[{\"name\":\"filter with featured creteria\",\"role\":\"button\",\"bbox\":[550,174,230,76]},{\"name\":\"wiki\",\"role\":\"link\",\"bbox\":[524,35,70,40]},{\"name\":\"log in my account\",\"role\":\"link\",\"bbox\":[2138,35,100,42]}],\"action\":{\"type\":\"click\",\"x\":665,\"y\":212,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click the Featured filter dropdown.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3962,
+    "completion_tokens": 104,
+    "total_tokens": 4066,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3960
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5616
+}

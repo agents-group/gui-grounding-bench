@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-013",
+  "content": "{\"elements\":[{\"name\":\"close the ad banner\",\"role\":\"button\",\"bbox\":[1974,1262,30,30]}],\"action\":{\"type\":\"click\",\"x\":1989,\"y\":1277,\"reason\":\"Click the X at the top-right of the ad banner to close it.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3914,
+    "completion_tokens": 65,
+    "total_tokens": 3979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5402
+}

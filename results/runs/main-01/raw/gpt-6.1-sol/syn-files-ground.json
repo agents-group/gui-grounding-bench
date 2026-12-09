@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-files-ground",
+  "content": "{\"elements\":[{\"name\":\"Upload\",\"role\":\"button\",\"bbox\":[861,191,120,41]}],\"action\":{\"type\":\"click\",\"x\":921,\"y\":212,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Upload to choose a file.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1611,
+    "completion_tokens": 58,
+    "total_tokens": 1669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1609
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3476
+}

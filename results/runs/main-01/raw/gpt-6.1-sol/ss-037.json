@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-037",
+  "content": "{\"elements\":[{\"name\":\"get the bear markdown notes app\",\"role\":\"button\",\"bbox\":[1066,234,133,43]}],\"action\":{\"type\":\"click\",\"x\":1132,\"y\":255,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click GET beside Bear Markdown Notes to download the app.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3029,
+    "completion_tokens": 208,
+    "total_tokens": 3237,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3027
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 137
+    }
+  },
+  "latency_ms": 10466
+}

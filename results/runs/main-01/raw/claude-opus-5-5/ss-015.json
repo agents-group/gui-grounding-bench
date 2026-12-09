@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-015",
+  "content": "{\"elements\":[{\"name\":\"adjust reading speed\",\"role\":\"button\",\"bbox\":[1505,818,107,62]}],\"action\":{\"type\":\"click\",\"x\":1558,\"y\":849,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click 1x speed button to adjust reading speed\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 100,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5226,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5222,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5326
+  },
+  "latency_ms": 46452
+}

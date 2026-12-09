@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-04",
+  "content": "{\"elements\":[{\"name\":\"turn on earpiece mode\",\"role\":\"toggle\",\"bbox\":[856,556,145,79]},{\"name\":\"turn off mute ringer when recording\",\"role\":\"toggle\",\"bbox\":[856,1118,145,80]},{\"name\":\"change recording format\",\"role\":\"button\",\"bbox\":[75,1485,930,99]}],\"action\":{\"type\":\"click\",\"x\":928,\"y\":595,\"reason\":\"Turn on earpiece mode using its currently off toggle.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2920,
+    "completion_tokens": 245,
+    "total_tokens": 3165,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2918
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 135
+    }
+  },
+  "latency_ms": 9681
+}

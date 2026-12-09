@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-033",
+  "content": "{\"elements\":[{\"name\":\"view the always allowed apps\",\"role\":\"tab\",\"bbox\":[24,900,354,56]}],\"action\":{\"type\":\"click\",\"x\":184,\"y\":927,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open Always Allowed section\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 93,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2605,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2601,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2698
+  },
+  "latency_ms": 7182
+}

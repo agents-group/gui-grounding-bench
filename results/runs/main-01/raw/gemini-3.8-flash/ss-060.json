@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.8-flash",
+  "model_id": "gemini-3.8-flash",
+  "case_id": "ss-060",
+  "content": "{\"elements\": [{\"name\": \"restore all items\", \"role\": \"button\", \"bbox\": [163, 111, 52, 121]}], \"action\": {\"type\": \"click\", \"x\": 189, \"y\": 171, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click on 'Restore all items' button in the Recycle Bin toolbar.\"}}",
+  "reasoning": "**Locating restore action**\n\nI'm currently pinpointing the \"restore all items\" UI element. My attention is focused on the Recycle Bin Tools section within the top ribbon, specifically under the \"Restore\" category. I'm examining the screenshot to identify its precise location for interaction.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1424,
+    "completion_tokens": 531,
+    "total_tokens": 1955,
+    "prompt_tokens_details": {
+      "text_tokens": 332
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 433,
+      "text_tokens": 98
+    }
+  },
+  "latency_ms": 5674
+}

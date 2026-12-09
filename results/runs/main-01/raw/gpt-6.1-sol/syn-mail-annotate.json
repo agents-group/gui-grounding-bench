@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-mail-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search mail\",\"role\":\"textbox\",\"bbox\":[701,119,420,41]},{\"name\":\"Compose\",\"role\":\"button\",\"bbox\":[1041,191,160,43]},{\"name\":\"Settings\",\"role\":\"button\",\"bbox\":[1341,191,40,41]},{\"name\":\"Inbox\",\"role\":\"link\",\"bbox\":[41,150,198,37]}],\"action\":{\"type\":\"type\",\"x\":911,\"y\":139,\"text\":\"quarterly report\",\"reason\":\"Enter the requested text into the Search mail field.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1672,
+    "completion_tokens": 119,
+    "total_tokens": 1791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1670
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3724
+}

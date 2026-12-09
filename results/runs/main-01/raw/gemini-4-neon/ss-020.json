@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-020",
+  "content": "{\"elements\": [{\"name\": \"contact gitlab\", \"role\": \"link\", \"bbox\": [1408, 188, 166, 36]}], \"action\": {\"type\": \"click\", \"x\": 1491, \"y\": 206, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the 'Contact us' link in the top navigation bar to contact GitLab\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1472,
+    "completion_tokens": 857,
+    "total_tokens": 2329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 755,
+      "text_tokens": 102
+    }
+  },
+  "latency_ms": 58160
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-01",
+  "content": "{\"elements\":[{\"name\":\"insert 3d shapes item\",\"role\":\"tab\",\"bbox\":[336,33,68,49]},{\"name\":\"undo\",\"role\":\"button\",\"bbox\":[946,33,68,49]},{\"name\":\"\\\"select all\\\"\",\"role\":\"button\",\"bbox\":[958,233,104,68]},{\"name\":\"rotate left\",\"role\":\"button\",\"bbox\":[958,541,49,48]}],\"action\":{\"type\":\"click\",\"x\":370,\"y\":58,\"reason\":\"Open the 3D shapes tab to insert a 3D shape.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1508,
+    "completion_tokens": 303,
+    "total_tokens": 1811,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1506
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 177
+    }
+  },
+  "latency_ms": 10093
+}

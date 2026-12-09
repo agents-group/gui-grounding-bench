@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-039",
+  "content": "{\"elements\":[{\"name\":\"connect wifi\",\"role\":\"icon\",\"bbox\":[527,20,35,29]}],\"action\":{\"type\":\"click\",\"x\":544,\"y\":34,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Wi-Fi menu to connect to a network.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1042,
+    "completion_tokens": 63,
+    "total_tokens": 1105,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1040
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3621
+}

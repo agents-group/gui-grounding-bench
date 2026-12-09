@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-033",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"view the always allowed apps\\\" — view the always allowed apps\", \"role\": \"button\", \"bbox\": [20, 902, 358, 52]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 199,\n    \"y\": 928,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the 'Always Allowed' item in the Screen Time sidebar to view the always allowed apps.\"\n  }\n}",
+  "reasoning": "The user wants to locate \"Always Allowed\" in the Screen Time settings sidebar. The element is at approximately x=186, y=927 for the text \"Always Allowed\". The sidebar item row spans roughly from x=20 to x=378, y=903 to y=953. Let me estimate the bbox for the \"Always Allowed\" item: the icon is at x≈55, y≈927, and text at x≈186, y≈927.\n\nThe clickable row would be around [20, 903, 358, 50]. Click point center would be around [199, 928].\n\nLet me define bbox: [20, 902, 358, 52], center at [199, 928].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2481,
+    "completion_tokens": 283,
+    "total_tokens": 2764,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 162
+    }
+  },
+  "latency_ms": 7072
+}

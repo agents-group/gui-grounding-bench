@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-046",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Switch the language that needs to be translated to Chinese\",\n      \"role\": \"tab\",\n      \"bbox\": [448, 138, 90, 40]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 493,\n    \"y\": 158,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Chinese (Simplified) tab on the source language side to switch the language to be translated to Chinese.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1496,
+    "completion_tokens": 1537,
+    "total_tokens": 3033,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1385,
+      "text_tokens": 152
+    }
+  },
+  "latency_ms": 65629
+}

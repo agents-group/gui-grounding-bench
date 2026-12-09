@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-023",
+  "content": "{\"elements\":[{\"name\":\"enable static application security testing\",\"role\":\"toggle\",\"bbox\":[677,1128,20,20]}],\"action\":{\"type\":\"click\",\"x\":687,\"y\":1138,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the SAST checkbox to enable it\"}}",
+  "reasoning": "We need answer JSON only. Need locate checkbox for Enable Static Application Security Testing (SAST). Screenshot 2560x1440. Element visible around x=686? Actually checkbox at approximately x 685, y 1139. Need bbox. Checkbox square roughly 20x20 from x678? Let's estimate.\n\nImage dimensions 2560x1440. Text \"Enable Static Application Security Testing (SAST)\" starts x715, y1139. Checkbox left around 684, top 1128? Let's inspect. It is an unchecked checkbox at x677-698, y1128-1148. Center ~687,1138.\n\nNeed elements object name exact \"enable static application security testing\"? Request name is quoted \"enable static application security testing\" lowercase. They want exact element name from request. Role toggle? checkbox -> toggle perhaps. Bbox [679,1129,20,20]. Action click point center. Need ensure all coords. Let's calibrate.\n\nKnown layout: left side panel ends x647; content starts x668. \"Project Configuration\" at x669 y956 (approx). README checkbox x685, y1014. SAST checkbox x685, y1139. So checkbox bbox [677,1128,20,20], click [687,1138].\n\nNeed one valid JSON. Reason short.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1311,
+    "completion_tokens": 348,
+    "total_tokens": 1659,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 283
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1311
+  },
+  "latency_ms": 3096
+}

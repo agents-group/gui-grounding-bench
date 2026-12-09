@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-058",
+  "content": "{\"elements\":[{\"name\":\"check hourly weather\",\"role\":\"tab\",\"bbox\":[242,422,74,40]}],\"action\":{\"type\":\"click\",\"x\":279,\"y\":442,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Hourly weather tab.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 60,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3941
+}

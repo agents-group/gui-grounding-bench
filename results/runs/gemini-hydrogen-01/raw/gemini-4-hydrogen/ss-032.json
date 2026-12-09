@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "ss-032",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"stop sharing my location\",\n      \"role\": \"toggle\",\n      \"bbox\": [548, 656, 106, 62]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 601,\n    \"y\": 687,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Toggle off 'Share My Location' to stop sharing location\"\n  }\n}",
+  "reasoning": "**Stopping My Location Sharing**\n\nI've identified the \"Share My Location\" toggle in the \"My Location\" section of the left sidebar. It's currently active, indicating my location is being shared.\n\n**Adjusting My Location Sharing**\n\nI'm pinpointing the exact coordinates for the \"Share My Location\" toggle. It's within a card on the left sidebar, with its active state showing a green toggle between roughly x=548 and x=652, and y values around 656 to 720.\n\n**Pinpointing Location Toggle**\n\nI've refined the coordinates for the \"Share My Location\" toggle, confirming its vertical center at approximately y=687. This places it well above the notification bell icon, which sits near the vertical center of the screen.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 1290,
+    "total_tokens": 2748,
+    "prompt_tokens_details": {
+      "text_tokens": 378
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1153,
+      "text_tokens": 137
+    }
+  },
+  "latency_ms": 11873
+}

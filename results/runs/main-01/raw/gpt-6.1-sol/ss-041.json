@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-041",
+  "content": "{\"elements\":[{\"name\":\"check the privacy and cookie policy\",\"role\":\"link\",\"bbox\":[39,1166,364,38]}],\"action\":{\"type\":\"click\",\"x\":221,\"y\":1185,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Privacy and Cookie Policy link.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3920,
+    "completion_tokens": 66,
+    "total_tokens": 3986,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3918
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4601
+}

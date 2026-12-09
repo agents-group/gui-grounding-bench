@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-analytics-annotate",
+  "content": "```json\n{\n  \"elements\": [\n    {\"name\": \"Date range\", \"role\": \"button\", \"bbox\": [983, 117, 197, 36]},\n    {\"name\": \"Export\", \"role\": \"button\", \"bbox\": [1205, 117, 105, 36]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1327, 117, 82, 36]},\n    {\"name\": \"Refresh\", \"role\": \"icon\", \"bbox\": [1327, 183, 29, 26]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1081,\n    \"y\": 135,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Date range button to open the date range selector and choose the last 30 days.\"\n  }\n}\n```",
+  "reasoning": "Let me identify the elements:\n\n1. \"Date range\" button — located at approximately x=982 to 1180, y=117 to 153. Center around [1081, 135]. The bbox looks like [983, 117, 197, 36].\n\n2. \"Export\" button — around x=1204 to 1309, y=117 to 153. Center [1256, 135]. Bbox [1205, 117, 105, 36].\n\n3. \"Filter\" button — around x=1327 to 1409, y=117 to 153. Center [1368, 135]. Bbox [1327, 117, 82, 36].\n\n4. \"Refresh\" — icon at top right of Churn card, around [1341, 196]. Bbox maybe [1327, 183, 29, 26]. The icon center ~[1341, 196].\n\nAction: Change the date range to last 30 days — click the \"Date range\" button.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2078,
+    "completion_tokens": 427,
+    "total_tokens": 2505,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 225
+    }
+  },
+  "latency_ms": 7241
+}

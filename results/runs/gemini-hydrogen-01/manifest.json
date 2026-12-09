@@ -1,0 +1,12 @@
+{
+  "run_id": "gemini-hydrogen-01",
+  "started_at": "2026-12-09T06:20:02.512789+00:00",
+  "models": [
+    {
+      "id": "gemini-4-hydrogen",
+      "model": "cm/gemini-4-hydrogen",
+      "label": "Gemini 4 Hydrogen"
+    }
+  ],
+  "case_count": 96
+}

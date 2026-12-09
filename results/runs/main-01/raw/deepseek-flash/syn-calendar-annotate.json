@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-calendar-annotate",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Search calendar\",\n      \"role\": \"textbox\",\n      \"bbox\": [701, 115, 259, 41]\n    },\n    {\n      \"name\": \"Today\",\n      \"role\": \"button\",\n      \"bbox\": [984, 116, 96, 39]\n    },\n    {\n      \"name\": \"New event\",\n      \"role\": \"button\",\n      \"bbox\": [1162, 115, 150, 40]\n    },\n    {\n      \"name\": \"Week view\",\n      \"role\": \"tab\",\n      \"bbox\": [1002, 179, 92, 31]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1237,\n    \"y\": 135,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the New event button to create a new event.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need identify bounding boxes for requested: Search calendar, Today, New event, Week view. Need action Create new event click. Screenshot 1440x900.\n\nWe need precise pixel coords. Let's estimate from image.\n\nSearch calendar textbox around x 700 to 960? Image shows search field centered top. In screenshot: Search calendar box top y ~116 to 155, x ~700 to 960? Let's determine. Field with placeholder icon begins x ~701? Actually \"Search calendar\" at x 749 y135. Box left maybe 701, right 960, top 116, bottom155. Need bbox.\n\nToday button at x ~984 to 1080, y 116-155. New event at x ~1162 to 1312, y 115-155 (shaded). Week view tab at x 1002 to 1094, y 178-210 maybe. Need exact.\n\nLet's inspect visual. Image dimensions 1440x900. Calendar window x 24 to 1415. Top title bar 36. Header: \"December 2026\" x287 y86. Search box: appears from x701 to 960, y115 to155. \"Search calendar\" text centered. Today button x984 to1081, y116 to155. New event blue button x1162 to1312, y115-155. Week view selected: x1002 to1094, y179-210. Month view x1112-1190.\n\nNeed return role possible. Search calendar textbox. Today button. New event button. Week view tab or button. Use bbox.\n\nAction: click New event button at center ~1237,135. Need type click x/y. No text/key etc maybe empty. reason short. JSON only. Ensure exactly elements for all. Bboxes format [x,y,width,height]. Need likely include action.\n\nLet's produce robust bboxes. Search box dimensions maybe [700,115,261,41]? Today [984,116,97,40]? New event [1162,115,151,41]? Week view [1002,179,93,32]? Let's be accurate.\n\nScreenshot: search box left edge 701? Search icon at 716. Right edge 960. Top 116, bottom155. Width 259 height39. Use [701,115,259,41].\nToday button left edge 984? right 1081. Top 116 bottom155. use [984,116,96,39].\nNew event left 1162 right 1312 top115 bottom155 => width150 height40.\nWeek view selected left 1002 right1094 top179 bottom210 => width92 height31.\nNeed if \"Week view\" is tab. role tab. Today button role button. New event button. Search calendar textbox.\n\nAction click center [1237,135]. Let's ensure center of New event: x 1162+75=1237; y 115+20=135. Good.\n\nFinal JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1176,
+    "completion_tokens": 854,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 642
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1176
+  },
+  "latency_ms": 5644
+}

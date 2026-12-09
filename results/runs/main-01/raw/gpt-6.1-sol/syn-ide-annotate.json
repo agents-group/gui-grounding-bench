@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-ide-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search files\",\"role\":\"textbox\",\"bbox\":[861,119,240,37]},{\"name\":\"Run\",\"role\":\"button\",\"bbox\":[1181,119,110,37]},{\"name\":\"File explorer\",\"role\":\"tab\",\"bbox\":[41,149,198,38]},{\"name\":\"Terminal\",\"role\":\"other\",\"bbox\":[291,789,1120,113]}],\"action\":{\"type\":\"press_key\",\"x\":851,\"y\":479,\"text\":\"\",\"key\":\"Enter\",\"direction\":\"down\",\"reason\":\"Press Enter to run the current file.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1670,
+    "completion_tokens": 123,
+    "total_tokens": 1793,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1668
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3861
+}

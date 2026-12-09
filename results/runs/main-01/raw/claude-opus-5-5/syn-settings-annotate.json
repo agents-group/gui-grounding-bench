@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-settings-annotate",
+  "content": "{\"elements\":[{\"name\":\"Display\",\"role\":\"other\",\"bbox\":[291,355,320,110]},{\"name\":\"Privacy\",\"role\":\"tab\",\"bbox\":[41,369,198,32]},{\"name\":\"Bluetooth\",\"role\":\"toggle\",\"bbox\":[1151,219,44,24]},{\"name\":\"Wi-Fi\",\"role\":\"toggle\",\"bbox\":[1151,289,44,24]}],\"action\":{\"type\":\"click\",\"x\":1173,\"y\":231,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Bluetooth toggle is on; click to turn off\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 194,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2229,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2225,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2423
+  },
+  "latency_ms": 37922
+}

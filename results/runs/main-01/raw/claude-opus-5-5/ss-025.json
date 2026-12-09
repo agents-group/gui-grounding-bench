@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-025",
+  "content": "{\"elements\":[{\"name\":\"add this song to library\",\"role\":\"button\",\"bbox\":[397,142,748,131]}],\"action\":{\"type\":\"click\",\"x\":770,\"y\":208,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Tap Add to Library in context menu\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 92,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4258,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4254,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4350
+  },
+  "latency_ms": 39495
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-005",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Tap the division sign in the calculator\",\n      \"role\": \"button\",\n      \"bbox\": [805, 1115, 197, 194]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 903,\n    \"y\": 1212,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Tap the division sign (÷) button on the calculator keypad.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 1017,
+    "total_tokens": 2482,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 873,
+      "text_tokens": 144
+    }
+  },
+  "latency_ms": 23062
+}

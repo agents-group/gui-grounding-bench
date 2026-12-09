@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-007",
+  "content": "{\"elements\":[{\"name\":\"search in this page\",\"role\":\"button\",\"bbox\":[657,139,68,65]}],\"action\":{\"type\":\"click\",\"x\":691,\"y\":172,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click the magnifying glass to search in this page.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2864,
+    "completion_tokens": 65,
+    "total_tokens": 2929,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2862
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4954
+}

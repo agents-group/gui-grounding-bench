@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-ide-annotate",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Search files\",\n      \"role\": \"textbox\",\n      \"bbox\": [861, 115, 240, 36]\n    },\n    {\n      \"name\": \"Run\",\n      \"role\": \"button\",\n      \"bbox\": [1181, 115, 110, 36]\n    },\n    {\n      \"name\": \"File explorer\",\n      \"role\": \"tab\",\n      \"bbox\": [40, 145, 198, 36]\n    },\n    {\n      \"name\": \"Terminal\",\n      \"role\": \"other\",\n      \"bbox\": [291, 766, 1121, 110]\n    }\n  ],\n  \"action\": {\n    \"type\": \"press_key\",\n    \"x\": 851,\n    \"y\": 465,\n    \"text\": \"\",\n    \"key\": \"Enter\",\n    \"direction\": \"down\",\n    \"reason\": \"Press Enter to run the current file.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 1020,
+    "total_tokens": 2544,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 744,
+      "text_tokens": 276
+    }
+  },
+  "latency_ms": 59796
+}

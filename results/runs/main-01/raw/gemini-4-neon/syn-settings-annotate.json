@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-settings-annotate",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Display\",\n      \"role\": \"button\",\n      \"bbox\": [291, 355, 320, 109]\n    },\n    {\n      \"name\": \"Privacy\",\n      \"role\": \"tab\",\n      \"bbox\": [42, 368, 196, 35]\n    },\n    {\n      \"name\": \"Bluetooth\",\n      \"role\": \"toggle\",\n      \"bbox\": [1151, 219, 44, 24]\n    },\n    {\n      \"name\": \"Wi-Fi\",\n      \"role\": \"toggle\",\n      \"bbox\": [1151, 289, 44, 24]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1173,\n    \"y\": 231,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Bluetooth toggle switch to turn off Bluetooth.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 1724,
+    "total_tokens": 3235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1451,
+      "text_tokens": 273
+    }
+  },
+  "latency_ms": 19711
+}

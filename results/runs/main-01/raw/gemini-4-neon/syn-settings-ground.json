@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-settings-ground",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Add device\", \"role\": \"button\", \"bbox\": [1001, 385, 180, 40]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1091,\n    \"y\": 405,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Add device button to add a new device.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1466,
+    "completion_tokens": 1021,
+    "total_tokens": 2487,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 895,
+      "text_tokens": 126
+    }
+  },
+  "latency_ms": 59687
+}

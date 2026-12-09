@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-10",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"zoom out\",\n      \"role\": \"button\",\n      \"bbox\": [1800, 1561, 44, 44]\n    },\n    {\n      \"name\": \"zoom in\",\n      \"role\": \"button\",\n      \"bbox\": [1846, 1561, 44, 44]\n    },\n    {\n      \"name\": \"device\",\n      \"role\": \"tab\",\n      \"bbox\": [202, 106, 180, 42]\n    },\n    {\n      \"name\": \"share my location\",\n      \"role\": \"button\",\n      \"bbox\": [40, 1572, 276, 40]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1822,\n    \"y\": 1583,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the zoom out button (-) at the bottom right of the map.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1497,
+    "completion_tokens": 1553,
+    "total_tokens": 3050,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1271,
+      "text_tokens": 282
+    }
+  },
+  "latency_ms": 48593
+}

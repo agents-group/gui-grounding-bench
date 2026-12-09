@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1440px; height: 900px; overflow: hidden; }
+body {
+  font-family: "Segoe UI", "Microsoft YaHei", "Segoe UI Emoji", sans-serif;
+  background: radial-gradient(circle at 20% 10%, #c7d7ff 0, transparent 36%),
+              radial-gradient(circle at 82% 78%, #ffd9c7 0, transparent 40%),
+              linear-gradient(135deg, #e8edf7 0%, #dfe7f3 45%, #eef1f7 100%);
+}
+body.dark {
+  background: radial-gradient(circle at 18% 12%, #1e2b5c 0, transparent 38%),
+              radial-gradient(circle at 84% 78%, #3b1d4a 0, transparent 42%),
+              linear-gradient(135deg, #080d18 0%, #0c1322 55%, #101728 100%);
+}
+:root {
+  --window: #ffffff; --chrome: #f7f9fc; --sidebar: #f3f5f9; --surface: #ffffff;
+  --text: #101828; --muted: #667085; --border: #e3e8ef; --accent: #4f46e5;
+  --accent-soft: #eef2ff; --shadow: 0 30px 80px rgba(15, 23, 42, .24);
+}
+.dark {
+  --window: #121a2b; --chrome: #0d1423; --sidebar: #0f1727; --surface: #172033;
+  --text: #e6edf8; --muted: #8ea0b8; --border: #22304a; --accent: #7c8cff;
+  --accent-soft: #1b2540; --shadow: 0 30px 90px rgba(0, 0, 0, .55);
+}
+.window {
+  position: absolute; left: 24px; top: 24px; width: 1392px; height: 852px;
+  background: var(--window); border-radius: 16px; box-shadow: var(--shadow);
+  overflow: hidden; border: 1px solid rgba(255,255,255,.08);
+}
+.titlebar {
+  position: absolute; left: 0; top: 0; width: 1392px; height: 40px;
+  background: var(--chrome); border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; padding: 0 14px; gap: 8px; z-index: 3;
+}
+.light-dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+.window-title {
+  margin-left: 10px; color: var(--muted); font-size: 12px; letter-spacing: .2px;
+}
+.title-spacer { flex: 1; }
+.win-ctrl { color: var(--muted); font-size: 13px; margin-left: 10px; }
+.sidebar {
+  position: absolute; left: 0; top: 40px; width: 230px; height: 812px;
+  background: var(--sidebar); border-right: 1px solid var(--border); z-index: 2;
+}
+.side-brand {
+  position: absolute; display: flex; align-items: center; gap: 9px;
+  font-weight: 700; font-size: 15px; color: var(--text); padding: 0 10px;
+}
+.brand-dot {
+  width: 24px; height: 24px; border-radius: 8px; display: inline-block;
+  background: linear-gradient(135deg, #6366f1, #0ea5e9);
+  box-shadow: 0 4px 10px rgba(79,70,229,.35);
+}
+.side-item {
+  position: absolute; display: flex; align-items: center; gap: 10px;
+  padding: 0 10px; border-radius: 8px; color: var(--muted); font-size: 13px;
+}
+.side-item.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.side-glyph { width: 18px; display: inline-flex; justify-content: center; }
+.main { position: absolute; left: 0; top: 40px; width: 1392px; height: 812px; }
+.topbar {
+  position: absolute; left: 0; top: 0; width: 1392px; height: 72px;
+  border-bottom: 1px solid var(--border); z-index: 1;
+}
+.topbar-title {
+  position: absolute; left: 266px; top: 16px; color: var(--text);
+  font-size: 20px; font-weight: 700;
+}
+.topbar-sub { position: absolute; left: 266px; top: 44px; color: var(--muted); font-size: 11px; }
+.decor { position: absolute; z-index: 2; }
+.el { position: absolute; z-index: 5; display: flex; align-items: center; }
+.el-hit { z-index: 6; }
+.btn-primary {
+  background: var(--accent); color: #fff; border-radius: 9px; padding: 0 16px;
+  font-size: 13px; font-weight: 650; gap: 8px; justify-content: center;
+  box-shadow: 0 8px 20px rgba(79,70,229,.28);
+}
+.btn-secondary {
+  background: var(--surface); color: var(--text); border: 1px solid var(--border);
+  border-radius: 9px; padding: 0 14px; font-size: 12.5px; font-weight: 600; gap: 8px;
+  justify-content: center;
+}
+.glyph { opacity: .9; }
+.input {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0 12px; gap: 8px; color: var(--muted); font-size: 12.5px;
+}
+.input.has-value { color: var(--text); }
+.input-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.icon-btn {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 9px;
+  justify-content: center; color: var(--text); font-size: 16px;
+}
+.toggle { justify-content: center; }
+.track {
+  width: 44px; height: 24px; border-radius: 999px; background: #cbd5e1;
+  position: relative; display: inline-block;
+}
+.track.on { background: var(--accent); }
+.knob {
+  position: absolute; top: 3px; left: 3px; width: 18px; height: 18px;
+  border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25);
+}
+.track.on .knob { left: 23px; }
+.tab {
+  justify-content: center; border-radius: 8px; color: var(--muted); font-size: 12px;
+  font-weight: 600;
+}
+.tab.active { background: var(--accent-soft); color: var(--accent); }
+.chip {
+  justify-content: center; border-radius: 20px; border: 1px solid var(--border);
+  color: var(--text); font-size: 12px; background: var(--surface);
+}
+.chip.selected { background: var(--text); color: var(--window); border-color: var(--text); }
+.card-hit {
+  display: block; padding: 16px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px;
+}
+.card-title { color: var(--text); font-weight: 650; font-size: 14px; }
+.card-sub { color: var(--muted); font-size: 11px; margin-top: 6px; }
+.avatar {
+  width: 36px; height: 36px; border-radius: 50%; color: #fff; display: flex;
+  align-items: center; justify-content: center; font-weight: 700; font-size: 13px;
+  flex: 0 0 36px;
+}
+.mail-row {
+  position: absolute; display: flex; align-items: center; gap: 14px;
+  border-bottom: 1px solid var(--border); padding: 0 10px;
+}
+.mail-main { min-width: 0; flex: 1; }
+.mail-top { display: flex; justify-content: space-between; }
+.mail-name { color: var(--text); font-weight: 650; font-size: 12.5px; }
+.mail-time { color: var(--muted); font-size: 11px; }
+.mail-subject { color: var(--text); font-size: 12.5px; margin-top: 3px; }
+.mail-preview { color: var(--muted); font-size: 11.5px; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.file-tile {
+  position: absolute; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 14px;
+}
+.file-icon {
+  width: 38px; height: 38px; border-radius: 9px; display: flex; align-items: center;
+  justify-content: center; font-size: 10px; font-weight: 800; letter-spacing: .5px;
+}
+.file-name { color: var(--text); font-size: 12.5px; font-weight: 600; margin-top: 12px; }
+.file-meta { color: var(--muted); font-size: 10.5px; margin-top: 4px; }
+.device-row {
+  position: absolute; display: flex; align-items: center; gap: 14px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 0 16px;
+}
+.device-icon { font-size: 20px; }
+.device-name { color: var(--text); font-size: 12.5px; font-weight: 600; }
+.device-meta { color: var(--muted); font-size: 11px; margin-top: 2px; }
+.sheet-wrap { position: absolute; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.sheet-row { position: absolute; left: 0; }
+.sheet-head {
+  position: absolute; height: 32px; background: var(--chrome); border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border); color: var(--muted); font-size: 10px;
+  display: flex; align-items: center; justify-content: center;
+}
+.sheet-cell {
+  position: absolute; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  color: var(--text); font-size: 10.5px; padding: 0 8px; display: flex; align-items: center;
+}
+.msg-row { position: absolute; display: flex; gap: 12px; }
+.msg-body { flex: 1; }
+.msg-top { display: flex; align-items: baseline; gap: 8px; }
+.msg-name { color: var(--text); font-weight: 650; font-size: 12.5px; }
+.msg-time { color: var(--muted); font-size: 10.5px; }
+.msg-text { color: var(--text); font-size: 12.5px; margin-top: 5px; line-height: 1.45; }
+.product-art {
+  position: absolute; border-radius: 20px; overflow: hidden;
+  background: linear-gradient(135deg, #dbeafe 0%, #ede9fe 55%, #fce7f3 100%);
+}
+.product-glow {
+  position: absolute; left: 120px; top: 90px; width: 480px; height: 480px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(99,102,241,.35), transparent 68%);
+}
+.product-shoe {
+  position: absolute; left: 110px; top: 190px; width: 500px; height: 240px;
+  border-radius: 120px 180px 80px 120px; background: linear-gradient(135deg, #312e81, #6366f1 60%, #a5b4fc);
+  box-shadow: inset -30px -30px 60px rgba(0,0,0,.25), 0 40px 60px rgba(49,46,129,.35);
+  color: rgba(255,255,255,.85); font-size: 54px; font-weight: 800; letter-spacing: 8px;
+  display: flex; align-items: center; justify-content: center; transform: rotate(-8deg);
+}
+.product-caption {
+  position: absolute; left: 40px; bottom: 36px; color: #3730a3; font-size: 12px; font-weight: 600;
+}
+.shop-title { position: absolute; color: var(--text); font-size: 30px; font-weight: 750; }
+.shop-price { position: absolute; color: var(--text); font-size: 24px; font-weight: 700; }
+.shop-copy { position: absolute; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+.shop-label { position: absolute; color: var(--text); font-size: 12px; font-weight: 650; }
+.stars { position: absolute; color: #f59e0b; font-size: 13px; letter-spacing: 2px; }
+.stars span { color: var(--muted); font-size: 11px; letter-spacing: 0; margin-left: 6px; }
+.code-wrap {
+  position: absolute; background: #0b1020; border-radius: 12px; border: 1px solid #1e293b;
+  padding: 18px 0; overflow: hidden;
+}
+.code-line {
+  position: absolute; left: 0; width: 100%; height: 32px; display: flex; align-items: center;
+  color: #cbd5e1; font-family: "Cascadia Code", Consolas, monospace; font-size: 12px;
+}
+.line-no { width: 46px; text-align: right; padding-right: 18px; color: #475569; }
+.kw { color: #93c5fd; }
+.terminal-wrap {
+  position: absolute; background: #080d18; border-radius: 12px; border: 1px solid #1e293b;
+  padding: 16px 18px; color: #d1d5db; font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 11.5px; line-height: 1.8;
+}
+.terminal-line.muted { color: #64748b; }
+.prompt { color: #34d399; }
+.cal-wrap { position: absolute; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.cal-head {
+  position: absolute; top: 0; height: 44px; color: var(--muted); font-size: 10.5px;
+  display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--border);
+}
+.cal-cell { position: absolute; top: 44px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.cal-event {
+  position: absolute; border-radius: 6px; color: #fff; font-size: 9.5px; padding: 5px 6px;
+  opacity: .92; overflow: hidden;
+}
+.kpi-card {
+  position: absolute; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 16px;
+}
+.kpi-label { color: var(--muted); font-size: 11px; }
+.kpi-value { color: var(--text); font-size: 24px; font-weight: 750; margin-top: 8px; }
+.kpi-delta { font-size: 10.5px; margin-top: 4px; }
+.chart-panel {
+  position: absolute; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.chart-title { position: absolute; left: 24px; top: 18px; color: var(--text); font-size: 13px; font-weight: 650; }
+.chart-bars { position: absolute; display: flex; align-items: flex-end; gap: 32px; }
+.bar { position: absolute; bottom: 0; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #818cf8, #4f46e5); opacity: .9; }
+.chart-baseline { position: absolute; height: 1px; background: var(--border); }
+.chart-axis { position: absolute; color: var(--muted); font-size: 9.5px; letter-spacing: .2px; }
+.kanban-col {
+  position: absolute; background: var(--sidebar); border: 1px solid var(--border);
+  border-radius: 14px; padding: 10px;
+}
+.kanban-head {
+  display: flex; align-items: center; gap: 8px; color: var(--text);
+  font-size: 12px; font-weight: 650; padding: 4px 4px 10px;
+}
+.kanban-head span { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.kanban-card { position: absolute; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 9px; }
+.kanban-tag { display: inline-block; border-radius: 5px; padding: 2px 6px; font-size: 8.5px; font-weight: 700; }
+.kanban-title { color: var(--text); font-size: 11px; font-weight: 600; margin-top: 7px; }
+</style>
+</head>
+<body class="light">
+<div class="window">
+  <div class="titlebar">
+    <span class="light-dot" style="background:#ff5f57"></span>
+    <span class="light-dot" style="background:#febc2e"></span>
+    <span class="light-dot" style="background:#28c840"></span>
+    <span class="window-title">Sprint 42 — Nimbus Board</span>
+    <span class="title-spacer"></span>
+    <span class="win-ctrl">—</span><span class="win-ctrl">▢</span><span class="win-ctrl">✕</span>
+  </div>
+  <div class="sidebar"><div class="side-brand" style="left:16px;top:14px;width:198px;height:44px"><span class="brand-dot"></span><span>Nimbus Board</span></div><div class="side-item active" style="left:16px;top:80px;width:198px;height:36px"><span class="side-glyph">▦</span><span>Projects</span></div><div class="side-item" style="left:16px;top:124px;width:198px;height:36px"><span class="side-glyph">✓</span><span>My tasks</span></div><div class="side-item" style="left:16px;top:168px;width:198px;height:36px"><span class="side-glyph">✉</span><span>Inbox</span></div><div class="side-item" style="left:16px;top:212px;width:198px;height:36px"><span class="side-glyph">◇</span><span>Roadmap</span></div></div>
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">Sprint 42</div>
+      <div class="topbar-sub">12 tasks · 4 days left</div>
+    </div>
+    <div class="kanban-col" style="left:266px;top:140px;width:268px;height:660px"><div class="kanban-head"><span style="background:#64748b"></span>Backlog</div><div class="kanban-card" style="left:8px;top:64px;width:252px;height:78px"><div class="kanban-tag" style="background:#64748b1a;color:#64748b">Task</div><div class="kanban-title">Dark mode audit</div></div><div class="kanban-card" style="left:8px;top:156px;width:252px;height:78px"><div class="kanban-tag" style="background:#64748b1a;color:#64748b">Task</div><div class="kanban-title">Export CSV</div></div><div class="kanban-card" style="left:8px;top:248px;width:252px;height:78px"><div class="kanban-tag" style="background:#64748b1a;color:#64748b">Task</div><div class="kanban-title">Empty state copy</div></div></div><div class="kanban-col" style="left:546px;top:140px;width:268px;height:660px"><div class="kanban-head"><span style="background:#6366f1"></span>In progress</div><div class="kanban-card" style="left:8px;top:64px;width:252px;height:78px"><div class="kanban-tag" style="background:#6366f11a;color:#6366f1">Task</div><div class="kanban-title">Login bug</div></div><div class="kanban-card" style="left:8px;top:156px;width:252px;height:78px"><div class="kanban-tag" style="background:#6366f11a;color:#6366f1">Task</div><div class="kanban-title">New onboarding</div></div><div class="kanban-card" style="left:8px;top:248px;width:252px;height:78px"><div class="kanban-tag" style="background:#6366f11a;color:#6366f1">Task</div><div class="kanban-title">Search filters</div></div></div><div class="kanban-col" style="left:826px;top:140px;width:268px;height:660px"><div class="kanban-head"><span style="background:#f59e0b"></span>Review</div><div class="kanban-card" style="left:8px;top:64px;width:252px;height:78px"><div class="kanban-tag" style="background:#f59e0b1a;color:#f59e0b">Task</div><div class="kanban-title">Billing page</div></div><div class="kanban-card" style="left:8px;top:156px;width:252px;height:78px"><div class="kanban-tag" style="background:#f59e0b1a;color:#f59e0b">Task</div><div class="kanban-title">Mobile nav</div></div></div><div class="kanban-col" style="left:1106px;top:140px;width:268px;height:660px"><div class="kanban-head"><span style="background:#10b981"></span>Done</div><div class="kanban-card" style="left:8px;top:64px;width:252px;height:78px"><div class="kanban-tag" style="background:#10b9811a;color:#10b981">Task</div><div class="kanban-title">SSO setup</div></div><div class="kanban-card" style="left:8px;top:156px;width:252px;height:78px"><div class="kanban-tag" style="background:#10b9811a;color:#10b981">Task</div><div class="kanban-title">Audit log</div></div></div>
+    <div class="el input " style="left:676px;top:50px;width:340px;height:40px;" data-id="search"><span class="glyph">⌕</span><span class="input-text">Search board</span></div><div class="el btn-primary" style="left:1136px;top:50px;width:150px;height:40px;" data-id="new_task"><span class="glyph">+</span><span>New task</span></div><div class="el btn-secondary" style="left:1296px;top:50px;width:90px;height:40px;" data-id="filter"><span class="glyph">⌄</span><span>Filter</span></div><div class="el icon-btn" style="left:1296px;top:110px;width:40px;height:40px;" data-id="settings"><span>⚙</span></div><div class="el icon-btn" style="left:1216px;top:180px;width:40px;height:40px;" data-id="assignee"><span>M</span></div><div class="el el-hit" style="left:266px;top:140px;width:1120px;height:680px;" data-id="board"></div>
+  </div>
+</div>
+</body>
+</html>

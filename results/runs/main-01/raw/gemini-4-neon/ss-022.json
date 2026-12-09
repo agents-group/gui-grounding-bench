@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-022",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Click the thumbs down icon on this issue\",\n      \"role\": \"button\",\n      \"bbox\": [664, 702, 104, 64]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 716,\n    \"y\": 734,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the thumbs down reaction button on the issue\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1490,
+    "completion_tokens": 1796,
+    "total_tokens": 3286,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1657,
+      "text_tokens": 139
+    }
+  },
+  "latency_ms": 66058
+}

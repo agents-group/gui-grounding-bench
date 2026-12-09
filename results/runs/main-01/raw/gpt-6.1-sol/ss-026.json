@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-026",
+  "content": "{\"elements\":[{\"name\":\"adjust accessibility settings\",\"role\":\"button\",\"bbox\":[48,635,1074,146]}],\"action\":{\"type\":\"click\",\"x\":585,\"y\":708,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open Accessibility to adjust accessibility settings.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3271,
+    "completion_tokens": 158,
+    "total_tokens": 3429,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3269
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    }
+  },
+  "latency_ms": 7385
+}

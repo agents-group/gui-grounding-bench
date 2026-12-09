@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-023",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"name=\\\"enable static application security testing\\\" — enable static application security testing\",\n      \"role\": \"toggle\",\n      \"bbox\": [668, 1114, 36, 36]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 686,\n    \"y\": 1132,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the unchecked 'Enable Static Application Security Testing (SAST)' checkbox to enable it in the Project Configuration section.\"\n  }\n}",
+  "reasoning": "The target is the \"Enable Static Application Security Testing (SAST)\" checkbox on the GitLab Create blank project page. The checkbox appears at around x=685, y=1132 in the 2560x1440 screenshot. Let me estimate its bounding box. The checkbox square is roughly from x=668 to x=702, y=1116 to y=1150. So bbox [668, 1116, 34, 34], click point at center ~[685, 1133].\n\nThe screenshot given is scaled — the image shown is 2560x1440 (stated). The coordinates I estimate from the displayed image: the checkbox is at approximately (685, 1132). The label text \"Enable Static Application Security Testing (SAST)\" spans from ~718 to ~1355.\n\nReturn one element with role \"toggle\" (it's a checkbox). Click at [685, 1132].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 5105,
+    "completion_tokens": 332,
+    "total_tokens": 5437,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 200
+    }
+  },
+  "latency_ms": 8374
+}

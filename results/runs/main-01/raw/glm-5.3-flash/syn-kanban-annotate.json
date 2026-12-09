@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-kanban-annotate",
+  "content": "```json\n{\n  \"elements\": [\n    {\"name\": \"Search board\", \"role\": \"textbox\", \"bbox\": [712, 117, 327, 37]},\n    {\"name\": \"New task\", \"role\": \"button\", \"bbox\": [1161, 116, 157, 39]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1325, 117, 88, 38]},\n    {\"name\": \"Assignee\", \"role\": \"other\", \"bbox\": [1330, 160, 100, 30]}\n  ],\n  \"action\": {\n    \"type\": \"type\",\n    \"x\": 876,\n    \"y\": 135,\n    \"text\": \"login bug\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Type 'login bug' into the 'Search board' input field at the top center to search the board.\"\n  }\n}\n```",
+  "reasoning": "Let me identify the elements:\n\n1. \"Search board\" — search input at top center, roughly x from 712 to 1039, y from 117 to 153. Center around (876, 135). Bbox: [712, 117, 327, 36].\n\n2. \"New task\" — purple button top right, around [1161, 116, 157, 39]. Center (1239, 136).\n\n3. \"Filter\" — button at [1325, 117, 88, 38]. Center (1369, 136).\n\n4. \"Assignee\" — not visible in screenshot; best guess? Maybe it would be under Filter dropdown. Since not visible, return best guess. Perhaps guess a location near the Filter button. I'll estimate something like [1340, 160, 90, 30] as a guess. Hmm, \"Assignee\" might be a filter option that appears after clicking Filter. Best guess: place near Filter button.\n\nAction: type 'login bug' into search board field at (876, 135).",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2088,
+    "completion_tokens": 444,
+    "total_tokens": 2532,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 234
+    }
+  },
+  "latency_ms": 9168
+}

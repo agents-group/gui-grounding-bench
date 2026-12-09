@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-016",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"support the second book\",\n      \"role\": \"button\",\n      \"bbox\": [136, 606, 28, 28]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 150,\n    \"y\": 620,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the upvote button for the second book submission\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 2064,
+    "total_tokens": 3542,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1930,
+      "text_tokens": 134
+    }
+  },
+  "latency_ms": 27138
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-028",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"sign in\", \"role\": \"button\", \"bbox\": [2224, 1484, 110, 48]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 2279,\n    \"y\": 1508,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Sign in button in the bottom banner\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1452,
+    "completion_tokens": 1118,
+    "total_tokens": 2570,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 991,
+      "text_tokens": 127
+    }
+  },
+  "latency_ms": 53755
+}

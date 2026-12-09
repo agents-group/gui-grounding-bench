@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ssm-11",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"save current settings\", \"role\": \"button\", \"bbox\": [1013, 228, 110, 58]},\n    {\"name\": \"add title\", \"role\": \"textbox\", \"bbox\": [65, 385, 230, 70]},\n    {\"name\": \"add guests\", \"role\": \"textbox\", \"bbox\": [140, 625, 260, 55]},\n    {\"name\": \"set no repeats\", \"role\": \"button\", \"bbox\": [140, 1288, 240, 58]},\n    {\"name\": \"add description\", \"role\": \"textbox\", \"bbox\": [140, 2135, 340, 55]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1070,\n    \"y\": 256,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Save button at the top-right to save current settings\"\n  }\n}",
+  "reasoning": "Let me identify the elements:\n\n1. \"save current settings\" — the \"Save\" button at top right, approximately at (1070, 255). The text \"Save\" is at around x=1017-1120, y=230-282. Center around (1070, 256).\n\n2. \"add title\" — the \"Add title\" placeholder text at around (175, 418). Text spans x=65-290, y=385-450. Center around (175, 418). It's a textbox.\n\n3. \"add guests\" — \"Add Guests\" at around (268, 652). Text spans x=140-395, y=625-680. Center around (267, 652).\n\n4. \"set no repeats\" — \"No repeats\" at around (258, 1315). Text spans x=140-375, y=1290-1340. Center around (258, 1315).\n\n5. \"add description\" — \"Add description\" at around (310, 2160). Text spans x=140-480, y=2135-2185. Center around (310, 2160).\n\nAction: click \"Save\" at (1070, 256).",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4200,
+    "completion_tokens": 499,
+    "total_tokens": 4699,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 273
+    }
+  },
+  "latency_ms": 9213
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-029",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"open the wlan\",\n      \"role\": \"toggle\",\n      \"bbox\": [921, 397, 152, 94]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 997,\n    \"y\": 444,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the WLAN toggle switch to open WLAN\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 1104,
+    "total_tokens": 2557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 973,
+      "text_tokens": 131
+    }
+  },
+  "latency_ms": 55719
+}

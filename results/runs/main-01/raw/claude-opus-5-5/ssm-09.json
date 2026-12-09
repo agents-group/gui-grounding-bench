@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-09",
+  "content": "{\"elements\":[{\"name\":\"home\",\"role\":\"link\",\"bbox\":[10,60,300,28]},{\"name\":\"\\\"back to previous page\\\" button\",\"role\":\"button\",\"bbox\":[6,4,32,26]},{\"name\":\"fax option\",\"role\":\"button\",\"bbox\":[340,282,560,46]},{\"name\":\"need some help\",\"role\":\"link\",\"bbox\":[930,372,92,22]}],\"action\":{\"type\":\"click\",\"x\":64,\"y\":74,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Home\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 171,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1966,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1962,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2137
+  },
+  "latency_ms": 37896
+}

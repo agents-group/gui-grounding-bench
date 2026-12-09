@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "model_id": "gemini-3.8-flash",
+  "case_id": "ssm-11",
+  "content": "{\"elements\": [{\"name\": \"save current settings\", \"role\": \"button\", \"bbox\": [868, 92, 89, 21]}, {\"name\": \"add title\", \"role\": \"textbox\", \"bbox\": [55, 155, 191, 31]}, {\"name\": \"add guests\", \"role\": \"button\", \"bbox\": [118, 252, 233, 269]}, {\"name\": \"set no repeats\", \"role\": \"button\", \"bbox\": [43, 508, 951, 31]}, {\"name\": \"add description\", \"role\": \"button\", \"bbox\": [43, 861, 367, 31]}], \"action\": {\"type\": \"click\", \"x\": 912, \"y\": 102, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"save current settings\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 224,
+    "total_tokens": 1699,
+    "prompt_tokens_details": {
+      "text_tokens": 397
+    },
+    "completion_tokens_details": {
+      "text_tokens": 224
+    }
+  },
+  "latency_ms": 4879
+}

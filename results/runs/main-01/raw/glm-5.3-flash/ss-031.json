@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-031",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"name=\\\"view personal information\\\" — view personal information\", \"role\": \"icon\", \"bbox\": [1025, 295, 90, 90]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1070,\n    \"y\": 340,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"The profile icon in the top-right corner opens personal information; clicking it views personal details.\"\n  }\n}",
+  "reasoning": "The target is \"view personal information\" — that's the profile icon in the top right corner of the Fitness app Summary screen. The icon is the green circle with a person silhouette at approximately (1070, 340).\n\nLet me estimate the bounding box: the icon appears centered around x=1070, y=340, with a size of about 90x90 pixels. So bbox would be [1025, 295, 90, 90].\n\nClick point: [1070, 340].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4138,
+    "completion_tokens": 222,
+    "total_tokens": 4360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 106
+    }
+  },
+  "latency_ms": 6026
+}

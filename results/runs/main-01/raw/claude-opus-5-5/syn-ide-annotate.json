@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-ide-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search files\",\"role\":\"textbox\",\"bbox\":[861,115,240,36]},{\"name\":\"Run\",\"role\":\"button\",\"bbox\":[1181,115,110,36]},{\"name\":\"File explorer\",\"role\":\"tab\",\"bbox\":[41,145,198,36]},{\"name\":\"Terminal\",\"role\":\"other\",\"bbox\":[291,766,1119,110]}],\"action\":{\"type\":\"press_key\",\"x\":850,\"y\":465,\"text\":\"\",\"key\":\"Enter\",\"direction\":\"down\",\"reason\":\"Press Enter to run current file\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 182,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2227,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2223,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2409
+  },
+  "latency_ms": 41424
+}

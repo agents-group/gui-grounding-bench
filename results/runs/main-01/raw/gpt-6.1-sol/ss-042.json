@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-042",
+  "content": "{\"elements\":[{\"name\":\"search in this folder\",\"role\":\"textbox\",\"bbox\":[2206,76,649,55]}],\"action\":{\"type\":\"click\",\"x\":2531,\"y\":104,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Focus the folder search field.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 5444,
+    "completion_tokens": 62,
+    "total_tokens": 5506,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 5442
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5507
+}

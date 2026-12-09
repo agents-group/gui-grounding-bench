@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-shop-ground",
+  "content": "{\"elements\":[{\"name\":\"Wishlist\",\"role\":\"button\",\"bbox\":[1241,112,44,46]}],\"action\":{\"type\":\"click\",\"x\":1263,\"y\":135,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the heart button to add the product to your wishlist.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 65,
+    "total_tokens": 1679,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1612
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4041
+}

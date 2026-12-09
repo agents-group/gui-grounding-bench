@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-sheet-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Share\", \"role\": \"button\", \"bbox\": [1211, 115, 130, 36]},\n    {\"name\": \"Formula bar\", \"role\": \"textbox\", \"bbox\": [301, 183, 760, 36]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1091, 243, 110, 36]},\n    {\"name\": \"Insert chart\", \"role\": \"button\", \"bbox\": [1211, 243, 130, 36]}\n  ],\n  \"action\": {\n    \"type\": \"scroll\",\n    \"x\": 835,\n    \"y\": 584,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Scroll down on the spreadsheet grid to reveal more rows\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1519,
+    "completion_tokens": 1464,
+    "total_tokens": 2983,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1228,
+      "text_tokens": 236
+    }
+  },
+  "latency_ms": 21036
+}

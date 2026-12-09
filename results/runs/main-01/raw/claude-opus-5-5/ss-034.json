@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-034",
+  "content": "{\"elements\":[{\"name\":\"view the language & region settings\",\"role\":\"icon\",\"bbox\":[1018,366,122,150]}],\"action\":{\"type\":\"click\",\"x\":1078,\"y\":438,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open Language & Region preferences\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 95,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2794,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2790,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2889
+  },
+  "latency_ms": 7539
+}

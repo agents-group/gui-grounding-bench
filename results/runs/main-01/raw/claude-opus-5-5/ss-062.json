@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-062",
+  "content": "{\"elements\":[{\"name\":\"click the \\\"settings and more\\\" button\",\"role\":\"button\",\"bbox\":[920,18,34,30]}],\"action\":{\"type\":\"click\",\"x\":937,\"y\":33,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Settings and more (...) button in browser toolbar\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 102,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1146,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1142,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1248
+  },
+  "latency_ms": 8893
+}

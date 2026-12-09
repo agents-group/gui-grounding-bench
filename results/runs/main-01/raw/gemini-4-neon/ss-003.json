@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-003",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"display calendar in week view\",\n      \"role\": \"tab\",\n      \"bbox\": [335, 260, 140, 130]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 405,\n    \"y\": 325,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Week tab to display the calendar in week view\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1459,
+    "completion_tokens": 1526,
+    "total_tokens": 2985,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1389,
+      "text_tokens": 137
+    }
+  },
+  "latency_ms": 24432
+}

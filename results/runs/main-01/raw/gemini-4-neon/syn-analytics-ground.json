@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-analytics-ground",
+  "content": "{\"elements\":[{\"name\":\"Segments\",\"role\":\"tab\",\"bbox\":[42,234,197,36]}],\"action\":{\"type\":\"click\",\"x\":140,\"y\":252,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Segments in the left navigation sidebar to open the Segments report.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1464,
+    "completion_tokens": 1330,
+    "total_tokens": 2794,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1259,
+      "text_tokens": 71
+    }
+  },
+  "latency_ms": 19808
+}

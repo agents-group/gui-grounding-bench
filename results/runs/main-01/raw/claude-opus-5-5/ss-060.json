@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-060",
+  "content": "{\"elements\":[{\"name\":\"restore all items\",\"role\":\"button\",\"bbox\":[139,60,48,66]}],\"action\":{\"type\":\"click\",\"x\":163,\"y\":93,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Restore all items button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 87,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1051,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1047,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1138
+  },
+  "latency_ms": 9407
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-calendar-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search calendar\",\"role\":\"textbox\",\"bbox\":[701,119,260,40]},{\"name\":\"Today\",\"role\":\"button\",\"bbox\":[981,119,100,40]},{\"name\":\"New event\",\"role\":\"button\",\"bbox\":[1161,119,150,40]},{\"name\":\"Week view\",\"role\":\"button\",\"bbox\":[1001,180,90,36]}],\"action\":{\"type\":\"click\",\"x\":1236,\"y\":139,\"reason\":\"Click New event to create a new calendar event.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1661,
+    "completion_tokens": 116,
+    "total_tokens": 1777,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1659
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3370
+}

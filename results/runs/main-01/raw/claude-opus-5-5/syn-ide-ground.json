@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-ide-ground",
+  "content": "{\"elements\":[{\"name\":\"Debug\",\"role\":\"button\",\"bbox\":[1301,115,110,36]}],\"action\":{\"type\":\"click\",\"x\":1356,\"y\":133,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Debug button to start debugging\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 91,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2151,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2147,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2242
+  },
+  "latency_ms": 40879
+}

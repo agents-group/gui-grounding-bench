@@ -1,0 +1,12 @@
+{
+  "run_id": "audit-fix-01",
+  "started_at": "2026-12-09T06:52:04.956463+00:00",
+  "models": [
+    {
+      "id": "hy4flash-free",
+      "model": "workbuddy/hy4flash-free",
+      "label": "HY4 Flash Free"
+    }
+  ],
+  "case_count": 1
+}

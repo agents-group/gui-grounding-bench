@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-settings-ground",
+  "content": "{\"elements\":[{\"name\":\"Add device\",\"role\":\"button\",\"bbox\":[1001,397,180,41]}],\"action\":{\"type\":\"click\",\"x\":1091,\"y\":418,\"reason\":\"Click Add device to add a new device.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 55,
+    "total_tokens": 1669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1612
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3467
+}

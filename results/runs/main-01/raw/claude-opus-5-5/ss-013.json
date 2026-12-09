@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-013",
+  "content": "{\"elements\":[{\"name\":\"close the ad banner\",\"role\":\"button\",\"bbox\":[1974,1262,32,30]}],\"action\":{\"type\":\"click\",\"x\":1990,\"y\":1277,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click X on ad banner\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 93,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5223,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5219,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5316
+  },
+  "latency_ms": 36931
+}

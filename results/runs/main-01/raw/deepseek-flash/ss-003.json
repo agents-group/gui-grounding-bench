@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-003",
+  "content": "{\"elements\":[{\"name\":\"display calendar in week view\",\"role\":\"tab\",\"bbox\":[315,275,170,110]}],\"action\":{\"type\":\"click\",\"x\":400,\"y\":330,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Tap the Week tab to switch calendar to week view\"}}",
+  "reasoning": "The target is \"Week\" tab at top. Coordinates approximately x=400, y=360 for text. Icon above at ~398, 300. The clickable tab likely spans around x 300-500, y 270-400. Let's pick bbox for the \"Week\" element: icon+text region. bbox [310, 270, 180, 120]? The text \"Week\" is at y~355, icon at y~300. Center click at [400, 340].\n\nLet me estimate bbox: x from 320 to 480, y from 280 to 380. Width 160, height 100. Click point [400, 340].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1290,
+    "completion_tokens": 211,
+    "total_tokens": 1501,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1290
+  },
+  "latency_ms": 2029
+}

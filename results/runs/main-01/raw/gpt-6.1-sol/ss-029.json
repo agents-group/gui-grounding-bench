@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-029",
+  "content": "{\"elements\":[{\"name\":\"open the wlan\",\"role\":\"toggle\",\"bbox\":[921,398,154,94]}],\"action\":{\"type\":\"click\",\"x\":998,\"y\":445,\"reason\":\"Click the WLAN toggle.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3271,
+    "completion_tokens": 135,
+    "total_tokens": 3406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3269
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 83
+    }
+  },
+  "latency_ms": 6741
+}

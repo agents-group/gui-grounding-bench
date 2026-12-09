@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-025",
+  "content": "{\"elements\": [{\"name\": \"add this song to library\", \"role\": \"button\", \"bbox\": [396, 140, 750, 132]}], \"action\": {\"type\": \"click\", \"x\": 771, \"y\": 206, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click the 'Add to Library' menu option to add the song to the library\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1459,
+    "completion_tokens": 641,
+    "total_tokens": 2100,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 537,
+      "text_tokens": 104
+    }
+  },
+  "latency_ms": 55653
+}

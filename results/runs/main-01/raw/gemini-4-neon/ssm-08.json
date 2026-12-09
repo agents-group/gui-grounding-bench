@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-08",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"read wikipedia in my language\",\n      \"role\": \"button\",\n      \"bbox\": [945, 46, 670, 78]\n    },\n    {\n      \"name\": \"download wikipedia app in google play store\",\n      \"role\": \"link\",\n      \"bbox\": [215, 829, 269, 80]\n    },\n    {\n      \"name\": \"download in apple app store\",\n      \"role\": \"link\",\n      \"bbox\": [497, 829, 235, 80]\n    },\n    {\n      \"name\": \"look into wikidata\",\n      \"role\": \"link\",\n      \"bbox\": [2017, 540, 390, 76]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1280,\n    \"y\": 85,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 'Read Wikipedia in your language' button\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 1143,
+    "total_tokens": 2694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 855,
+      "text_tokens": 288
+    }
+  },
+  "latency_ms": 23738
+}

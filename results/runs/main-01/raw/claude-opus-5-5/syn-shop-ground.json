@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-shop-ground",
+  "content": "{\"elements\":[{\"name\":\"Wishlist\",\"role\":\"button\",\"bbox\":[1241,109,44,44]}],\"action\":{\"type\":\"click\",\"x\":1263,\"y\":131,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click wishlist heart button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 91,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2157,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2153,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2248
+  },
+  "latency_ms": 7738
+}

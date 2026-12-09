@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-001",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"change the language to be translated into\",\n      \"role\": \"button\",\n      \"bbox\": [0, 1385, 1080, 160]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 540,\n    \"y\": 1465,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click on the 'Translate into' option to change the target translation language\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 1419,
+    "total_tokens": 2884,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1276,
+      "text_tokens": 143
+    }
+  },
+  "latency_ms": 21746
+}

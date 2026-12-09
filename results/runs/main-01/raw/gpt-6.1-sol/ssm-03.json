@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-03",
+  "content": "{\"elements\":[{\"name\":\"my account\",\"role\":\"button\",\"bbox\":[1009,298,94,95]},{\"name\":\"search bar\",\"role\":\"textbox\",\"bbox\":[60,432,1050,108]},{\"name\":\"cancel the ads\",\"role\":\"button\",\"bbox\":[1038,653,46,47]},{\"name\":\"\\\"try it free\\\"\",\"role\":\"button\",\"bbox\":[257,1544,657,102]},{\"name\":\"library\",\"role\":\"tab\",\"bbox\":[678,2299,108,127]}],\"action\":{\"type\":\"click\",\"x\":1056,\"y\":345,\"reason\":\"Open my account.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3337,
+    "completion_tokens": 391,
+    "total_tokens": 3728,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3335
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 252
+    }
+  },
+  "latency_ms": 11522
+}

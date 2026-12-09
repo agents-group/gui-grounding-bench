@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-002",
+  "content": "{\"elements\":[{\"name\":\"copy link to share\",\"role\":\"button\",\"bbox\":[606,2077,146,166]}],\"action\":{\"type\":\"click\",\"x\":679,\"y\":2160,\"reason\":\"Click Copy link in the share menu.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2864,
+    "completion_tokens": 146,
+    "total_tokens": 3010,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2862
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 88
+    }
+  },
+  "latency_ms": 6325
+}

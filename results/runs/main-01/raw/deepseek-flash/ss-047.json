@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-047",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view previous images\",\n      \"role\": \"button\",\n      \"bbox\": [89, 399, 41, 55]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 110,\n    \"y\": 427,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the left chevron to view previous product images.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need locate \"view previous images\" likely left chevron on main image. Need bbox. Screenshot 2560x1440. Left chevron centered around x=108 y=425? Wait displayed image dimensions maybe full 2560x1440. The chevron is at left side around x 109, y 426. Let's inspect: Main product image region left of center, chevron visible at x about 108, y 425 in screenshot. Need bbox [x,y,w,h]. likely around [86,397,47,57]? Let's estimate. The chevron icon drawn at left of large image. In image coordinates shown 2560x1440. The left arrow \"<\" spanning x 91 to 126? y 401 to 450. Could bbox [89, 397, 40, 60]. Click center [109,427]. Need action click same point.\n\nLet's ensure no other \"view previous images\" could be thumbnail? The left arrow is view previous images. We return element name exactly \"view previous images\", role button, bbox. action click.\n\nNeed maybe click point center of target. Use bbox [89,399,41,55], center (109.5,426.5) => [110,427]. Let's craft valid JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1305,
+    "completion_tokens": 394,
+    "total_tokens": 1699,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 286
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1305
+  },
+  "latency_ms": 6377
+}

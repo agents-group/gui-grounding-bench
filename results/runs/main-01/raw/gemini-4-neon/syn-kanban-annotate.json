@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-kanban-annotate",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Search board\",\n      \"role\": \"textbox\",\n      \"bbox\": [701, 115, 340, 40]\n    },\n    {\n      \"name\": \"New task\",\n      \"role\": \"button\",\n      \"bbox\": [1161, 115, 149, 40]\n    },\n    {\n      \"name\": \"Filter\",\n      \"role\": \"button\",\n      \"bbox\": [1322, 115, 88, 40]\n    },\n    {\n      \"name\": \"Assignee\",\n      \"role\": \"button\",\n      \"bbox\": [1242, 246, 38, 38]\n    }\n  ],\n  \"action\": {\n    \"type\": \"type\",\n    \"x\": 871,\n    \"y\": 135,\n    \"text\": \"login bug\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Type 'login bug' into the Search board input field\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 1319,
+    "total_tokens": 2843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1041,
+      "text_tokens": 278
+    }
+  },
+  "latency_ms": 67887
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-037",
+  "content": "{\"elements\":[{\"name\":\"get the bear markdown notes app\",\"role\":\"button\",\"bbox\":[1066,235,132,42]}],\"action\":{\"type\":\"click\",\"x\":1131,\"y\":256,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click GET for Bear Markdown Notes\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 102,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3979,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3975,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4081
+  },
+  "latency_ms": 40569
+}

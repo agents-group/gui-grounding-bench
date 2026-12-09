@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-062",
+  "content": "{\"elements\": [{\"name\": \"click the \\\"settings and more\\\" button\", \"role\": \"button\", \"bbox\": [921, 19, 32, 28]}], \"action\": {\"type\": \"click\", \"x\": 937, \"y\": 33, \"text\": \"\", \"key\": \"\", \"direction\": \"down\", \"reason\": \"Click the 'Settings and more' (...) button in the top-right toolbar of Microsoft Edge.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1488,
+    "completion_tokens": 780,
+    "total_tokens": 2268,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 675,
+      "text_tokens": 105
+    }
+  },
+  "latency_ms": 48592
+}

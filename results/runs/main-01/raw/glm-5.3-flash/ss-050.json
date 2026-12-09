@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "ss-050",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"log in\", \"role\": \"button\", \"bbox\": [110, 892, 725, 74]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 472,\n    \"y\": 929,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the blue 'Log in' button to submit the login form.\"\n  }\n}",
+  "reasoning": "The target is name=\"log in\" — the \"Log in\" button. Looking at the screenshot, there's a blue \"Log in\" button at approximately x=110 to x=835, y=893 to y=965. The center would be around [472, 929].\n\nLet me estimate the bounding box: the blue button spans from about x=110 to x=835, so width ~725, y from ~893 to ~965, height ~72.\n\nClick point: [472, 929].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 5096,
+    "completion_tokens": 223,
+    "total_tokens": 5319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 118
+    }
+  },
+  "latency_ms": 5657
+}

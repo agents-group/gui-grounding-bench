@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-012",
+  "content": "{\"elements\":[{\"name\":\"view formatting help\",\"role\":\"link\",\"bbox\":[334,1359,209,35]}],\"action\":{\"type\":\"click\",\"x\":439,\"y\":1377,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open formatting help.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3911,
+    "completion_tokens": 59,
+    "total_tokens": 3970,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3909
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4192
+}

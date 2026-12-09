@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-004",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"scan qr code\",\n      \"role\": \"button\",\n      \"bbox\": [55, 220, 145, 120]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 127,\n    \"y\": 280,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Scan button to scan a QR code.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need locate \"scan qr code\" likely Scan button top left. Need bbox pixels screenshot 1080x2400. Scan icon/label at x around 124, y 300? Let's inspect. Top blue area. Scan element from x ~72 to 168? Icon at y 230-290, label \"Scan\" y 302-332. Bounding box target name scan qr code. Need role button. Bbox likely [66,220,125,120]? Let's estimate exact dimensions.\n\nScreenshot width 1080 height 2400. Top status bar. At y ~95 location. Search. Quick actions row: icons: Scan centered x 125 y 260, label y 315. Pay/Collect centered 371. Transport 655. Pocket 941. Scan clickable area perhaps x 55-190, y 225-340. Bbox [52, 220, 145, 125]. Click center [124, 282]? Need action clicks scan qr code. Target visually icon + label. Center maybe x125, y 285 (icon center) or y 300. Most buttons actions click icon. Let's use bbox x 55 y 220 width 145 height 120, click point x 127 y 280.\n\nNeed ensure exact element name \"scan qr code\" rather than \"Scan\". Task says name=\"scan qr code\" — scan qr code. Schema says exact element name from request. Put \"scan qr code\". Role button. Action click x maybe 127 y 275. reason. JSON only.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1287,
+    "completion_tokens": 446,
+    "total_tokens": 1733,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 341
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1287
+  },
+  "latency_ms": 3837
+}

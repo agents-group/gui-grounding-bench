@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.8-flash",
+  "model_id": "gemini-3.8-flash",
+  "case_id": "syn-sheet-ground",
+  "content": "{\"elements\": [{\"name\": \"Find\", \"role\": \"textbox\", \"bbox\": [763, 204, 169, 40]}], \"action\": {\"type\": \"click\", \"x\": 848, \"y\": 224, \"text\": \"\", \"key\": \"\", \"direction\": \"none\", \"reason\": \"Click on the Find input box to search for a value in the sheet.\"}}",
+  "reasoning": "**Locating Search Input**\n\nI've identified the UI element corresponding to \"Find\" as an input box with a magnifying glass icon, situated near coordinates [764, 204]. This element has the placeholder text \"Find\".\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1425,
+    "completion_tokens": 366,
+    "total_tokens": 1791,
+    "prompt_tokens_details": {
+      "text_tokens": 333
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 269,
+      "text_tokens": 97
+    }
+  },
+  "latency_ms": 4647
+}

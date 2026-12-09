@@ -1,0 +1,25 @@
+{
+  "model": "Gemini 3.8 Flash",
+  "checked_at": "2026-12-08T17:40:00+08:00",
+  "gateway": "http://127.0.0.1:3425/v1",
+  "benchmark_run": "main-01",
+  "status": "unavailable",
+  "included_in_ranking": false,
+  "probes": [
+    {
+      "model_id": "dp/auto/gemini-3.8-flash",
+      "http_status": 503,
+      "error_type": "model_not_found",
+      "message": "DP: No available channel for model auto/gemini-3.8-flash under group default (distributor) (request id: 202612080940528123762248268d9d6l3Y6HSLc) (HTTP 503, model_not_found)",
+      "request_id": "202612080940528123762248268d9d6l3Y6HSLc"
+    },
+    {
+      "model_id": "dp/agy-cli/gemini-3.8-flash",
+      "http_status": 503,
+      "error_type": "model_not_found",
+      "message": "DP: No available channel for model agy-cli/gemini-3.8-flash under group default (distributor) (request id: 202612080941308779618568268d9d686o4DCQf) (HTTP 503, model_not_found)",
+      "request_id": "202612080941308779618568268d9d686o4DCQf"
+    }
+  ],
+  "note": "Both DP routes returned 503 during the benchmark window. No score is reported, so the model is excluded from the final average instead of being scored as 0."
+}

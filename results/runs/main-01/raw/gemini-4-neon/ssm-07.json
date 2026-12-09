@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-07",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"type of issue\",\n      \"role\": \"button\",\n      \"bbox\": [544, 610, 496, 68]\n    },\n    {\n      \"name\": \"bold lettering\",\n      \"role\": \"button\",\n      \"bbox\": [1579, 788, 48, 48]\n    },\n    {\n      \"name\": \"full screen display\",\n      \"role\": \"button\",\n      \"bbox\": [2434, 788, 48, 48]\n    },\n    {\n      \"name\": \"insert tables\",\n      \"role\": \"button\",\n      \"bbox\": [2291, 788, 48, 48]\n    },\n    {\n      \"name\": \"write a description\",\n      \"role\": \"textbox\",\n      \"bbox\": [548, 852, 1976, 280]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 792,\n    \"y\": 644,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Type dropdown to choose the type of issue.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1542,
+    "completion_tokens": 1864,
+    "total_tokens": 3406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1537,
+      "text_tokens": 327
+    }
+  },
+  "latency_ms": 52879
+}

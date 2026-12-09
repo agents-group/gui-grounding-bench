@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-022",
+  "content": "{\"elements\":[{\"name\":\"Click the thumbs down icon on this issue\",\"role\":\"button\",\"bbox\":[665,704,105,63]}],\"action\":{\"type\":\"click\",\"x\":717,\"y\":735,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Thumbs down button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 96,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5247,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5243,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5343
+  },
+  "latency_ms": 8664
+}

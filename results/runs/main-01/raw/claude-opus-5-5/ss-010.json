@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-010",
+  "content": "{\"elements\":[{\"name\":\"check the index\",\"role\":\"link\",\"bbox\":[1318,940,1024,90]}],\"action\":{\"type\":\"click\",\"x\":1404,\"y\":984,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Index link\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 86,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5214,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5210,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5300
+  },
+  "latency_ms": 13166
+}

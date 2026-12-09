@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-016",
+  "content": "{\"elements\":[{\"name\":\"support the second book\",\"role\":\"button\",\"bbox\":[134,602,34,36]}],\"action\":{\"type\":\"click\",\"x\":151,\"y\":620,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"upvote second submission\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 85,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5217,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5213,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5302
+  },
+  "latency_ms": 41707
+}

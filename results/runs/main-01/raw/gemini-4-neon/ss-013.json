@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-013",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"close the ad banner\",\n      \"role\": \"button\",\n      \"bbox\": [1976, 1261, 30, 30]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1991,\n    \"y\": 1276,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the close (X) button at the top-right corner of the bottom ad banner.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 2044,
+    "total_tokens": 3522,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1897,
+      "text_tokens": 147
+    }
+  },
+  "latency_ms": 29396
+}

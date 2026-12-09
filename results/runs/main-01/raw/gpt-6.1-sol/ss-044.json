@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-044",
+  "content": "{\"elements\":[{\"name\":\"view classic rock's video\",\"role\":\"link\",\"bbox\":[758,953,311,125]}],\"action\":{\"type\":\"click\",\"x\":818,\"y\":1016,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Classic Rock's video playlist.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2357,
+    "completion_tokens": 64,
+    "total_tokens": 2421,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2355
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5305
+}

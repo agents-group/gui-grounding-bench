@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-011",
+  "content": "{\"elements\":[{\"name\":\"follow sadie gurman\",\"role\":\"button\",\"bbox\":[387,1266,121,48]}],\"action\":{\"type\":\"click\",\"x\":447,\"y\":1290,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Follow button next to Sadie Gurman\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 101,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5229,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5225,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5330
+  },
+  "latency_ms": 6744
+}

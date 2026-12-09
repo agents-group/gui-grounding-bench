@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-files-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search files\", \"role\": \"textbox\", \"bbox\": [703, 116, 357, 38]},\n    {\"name\": \"New folder\", \"role\": \"button\", \"bbox\": [1001, 186, 140, 38]},\n    {\"name\": \"Sort\", \"role\": \"button\", \"bbox\": [1152, 186, 118, 38]},\n    {\"name\": \"Details\", \"role\": \"button\", \"bbox\": [1282, 186, 118, 38]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 140,\n    \"y\": 252,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Downloads item in the sidebar to open the Downloads folder.\"\n  }\n}",
+  "reasoning": "Let me identify the elements:\n\n1. \"Search files\" — the search textbox at top center: approximately x from 703 to 1060, y from 116 to 154. Bounding box: [703, 116, 357, 38]. Click point center: (881, 135).\n\n2. \"New folder\" — the purple button: approximately x from 1001 to 1141, y from 186 to 224. Bounding box: [1001, 186, 140, 38]. Center: (1071, 205).\n\n3. \"Sort\" — button at x from 1152 to 1270, y 186-224. Bounding box: [1152, 186, 118, 38]. Center: (1211, 205).\n\n4. \"Details\" — button at x from 1282 to 1400, y 186-224. Bounding box: [1282, 186, 118, 38]. Center: (1341, 205).\n\nTask 2: Open the Downloads folder. The Downloads sidebar item is already highlighted, but the action is to click it. The Downloads sidebar item is at approximately y=252, x=113. The sidebar item spans from about x=43 to x=238, y=235 to 269. Click point: (140, 252) or (113, 252).\n\nLet me use (113, 252) — the text \"Downloads\" center. Actually the whole item center might be around x=140. I'll use (140, 252).",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2074,
+    "completion_tokens": 541,
+    "total_tokens": 2615,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 350
+    }
+  },
+  "latency_ms": 9513
+}

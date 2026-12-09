@@ -1,0 +1,117 @@
+[
+  {
+    "id": "gemini-3.8-flash",
+    "model": "gemini-3.8-flash",
+    "gateway": "cm-upstream",
+    "provider": "cm",
+    "coordinate_space": [1024, 1024],
+    "label": "Gemini 3.8 Flash",
+    "vendor": "Google · CM",
+    "color": "#4285F4",
+    "pricing": {
+      "prompt": 0.75,
+      "completion": 3.75
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "deepseek-flash",
+    "model": "cm/deepseek-flash",
+    "label": "DeepSeek V4.1 Flash",
+    "vendor": "DeepSeek · CM",
+    "color": "#5B6CFF",
+    "pricing": {
+      "prompt": 0.15,
+      "completion": 0.6
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "gemini-4-neon",
+    "model": "cm/gemini-4-neon",
+    "label": "Gemini 4 Neon",
+    "vendor": "Google · CM",
+    "color": "#34A853",
+    "pricing": {
+      "prompt": 3.0,
+      "completion": 15.0
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "model": "cm/gemini-4-hydrogen",
+    "label": "Gemini 4 Hydrogen",
+    "vendor": "Google · CM",
+    "color": "#EA4335",
+    "pricing": {
+      "prompt": 1.5,
+      "completion": 7.5
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "glm-5.3-flash",
+    "model": "auto/glm-5.3-flash",
+    "label": "GLM-5.3 Flash",
+    "vendor": "Zhipu · routing",
+    "color": "#14B8A6",
+    "pricing": {
+      "prompt": 0.11952,
+      "completion": 0.41831
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "gpt-6.1-sol",
+    "model": "cm/gpt-6.1-sol",
+    "label": "GPT-6.1 Sol",
+    "vendor": "OpenAI · CM",
+    "color": "#10A37F",
+    "pricing": {
+      "prompt": 2.0,
+      "completion": 10.0
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "claude-opus-5-5",
+    "model": "cm/claude-opus-5-5",
+    "label": "Claude Opus 5.5",
+    "vendor": "Anthropic · CM",
+    "color": "#D97757",
+    "pricing": {
+      "prompt": 4.0,
+      "completion": 20.0
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  {
+    "id": "hy4flash-free",
+    "model": "workbuddy/hy4flash-free",
+    "label": "HY4 Flash Free",
+    "vendor": "WorkBuddy · DP",
+    "color": "#A855F7",
+    "pricing": {
+      "prompt": 0.0,
+      "completion": 0.0
+    },
+    "reasoning": true,
+    "effort": "low",
+    "max_tokens": 8192
+  }
+]

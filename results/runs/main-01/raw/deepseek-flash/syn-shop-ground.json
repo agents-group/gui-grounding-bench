@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-shop-ground",
+  "content": "{\"elements\":[{\"name\":\"Wishlist\",\"role\":\"button\",\"bbox\":[1240,113,36,36]}],\"action\":{\"type\":\"click\",\"x\":1258,\"y\":131,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the heart Wishlist button to add the product.\"}}",
+  "reasoning": "We need answer JSON only. Need locate Wishlist element. Screenshot shows top right heart icon at approx x1259 y131. Name Wishlist likely button/icon. Need bbox. Then action add to wishlist click heart. We need infer exact bbox around icon: heart button appears 36x36? At x1240? Let's inspect. Top bar: search 482-900, heart button around 1240-1277? Actually image width 1440 but window starts x25 ends 1415. The heart icon visible at x1259 y131. Container likely x1240 y112 width36 height36? Dots button x1302-1338 y112-148. Heart at x1259. It's a button with heart icon. Bbox maybe [1240,113,36,36]. Need exact element name \"Wishlist\" role button. Click center 1258,131. Let's craft. Ensure valid JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1133,
+    "completion_tokens": 267,
+    "total_tokens": 1400,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 202
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1133
+  },
+  "latency_ms": 2269
+}

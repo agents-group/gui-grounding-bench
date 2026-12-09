@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-022",
+  "content": "{\"elements\":[{\"name\":\"Click the thumbs down icon on this issue\",\"role\":\"button\",\"bbox\":[665,703,106,64]}],\"action\":{\"type\":\"click\",\"x\":718,\"y\":735,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click the issue's thumbs down reaction button.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3926,
+    "completion_tokens": 67,
+    "total_tokens": 3993,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3924
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5676
+}

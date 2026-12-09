@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-hydrogen",
+  "model_id": "gemini-4-hydrogen",
+  "case_id": "ssm-08",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"read wikipedia in my language\", \"role\": \"button\", \"bbox\": [943, 47, 674, 77]},\n    {\"name\": \"download wikipedia app in google play store\", \"role\": \"button\", \"bbox\": [213, 829, 269, 78]},\n    {\"name\": \"download in apple app store\", \"role\": \"button\", \"bbox\": [497, 829, 235, 78]},\n    {\"name\": \"look into wikidata\", \"role\": \"link\", \"bbox\": [2015, 538, 395, 82]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1280,\n    \"y\": 85,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 'Read Wikipedia in your language' button\"\n  }\n}",
+  "reasoning": "**Finding Visual Elements**\n\nI'm currently working on pinpointing the exact coordinates for the \"Read Wikipedia in your language\" element on the screenshot. Initial estimations place it in the upper central portion, spanning horizontally from around x=943 to x=1617 and vertically from y=47 to y=124.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 825,
+    "total_tokens": 2376,
+    "prompt_tokens_details": {
+      "text_tokens": 451
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 577,
+      "text_tokens": 248
+    }
+  },
+  "latency_ms": 15066
+}

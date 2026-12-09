@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-032",
+  "content": "{\"elements\":[{\"name\":\"stop sharing my location\",\"role\":\"toggle\",\"bbox\":[535,639,100,61]}],\"action\":{\"type\":\"click\",\"x\":585,\"y\":669,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Turn off Share My Location toggle\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 96,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5173,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5169,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5269
+  },
+  "latency_ms": 43272
+}

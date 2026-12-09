@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-029",
+  "content": "{\"elements\":[{\"name\":\"open the wlan\",\"role\":\"toggle\",\"bbox\":[920,398,154,94]}],\"action\":{\"type\":\"click\",\"x\":997,\"y\":445,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"WLAN toggle is the target; it appears already on\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 98,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4258,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4254,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4356
+  },
+  "latency_ms": 32991
+}

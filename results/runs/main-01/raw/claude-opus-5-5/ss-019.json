@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-019",
+  "content": "{\"elements\":[{\"name\":\"view all solutions\",\"role\":\"link\",\"bbox\":[641,985,342,46]}],\"action\":{\"type\":\"click\",\"x\":811,\"y\":1007,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click View all solutions link\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 89,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5220,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5216,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5309
+  },
+  "latency_ms": 38515
+}

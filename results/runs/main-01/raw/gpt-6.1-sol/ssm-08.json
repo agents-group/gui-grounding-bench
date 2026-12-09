@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-08",
+  "content": "{\"elements\":[{\"name\":\"read wikipedia in my language\",\"role\":\"button\",\"bbox\":[944,46,672,79]},{\"name\":\"download wikipedia app in google play store\",\"role\":\"link\",\"bbox\":[215,829,269,81]},{\"name\":\"download in apple app store\",\"role\":\"link\",\"bbox\":[496,829,237,81]},{\"name\":\"look into wikidata\",\"role\":\"link\",\"bbox\":[2018,540,391,75]}],\"action\":{\"type\":\"click\",\"x\":1280,\"y\":85,\"reason\":\"Open the Wikipedia language selector.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 125,
+    "total_tokens": 4111,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3984
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 6564
+}

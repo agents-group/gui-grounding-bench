@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ssm-07",
+  "content": "{\"elements\":[{\"name\":\"type of issue\",\"role\":\"button\",\"bbox\":[544,610,500,68]},{\"name\":\"bold lettering\",\"role\":\"icon\",\"bbox\":[1580,788,44,46]},{\"name\":\"full screen display\",\"role\":\"icon\",\"bbox\":[2440,788,44,46]},{\"name\":\"insert tables\",\"role\":\"icon\",\"bbox\":[2297,788,44,46]},{\"name\":\"write a description\",\"role\":\"textbox\",\"bbox\":[578,862,1916,270]}],\"action\":{\"type\":\"click\",\"x\":793,\"y\":644,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"open type dropdown\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 210,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5304,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5300,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5514
+  },
+  "latency_ms": 37714
+}

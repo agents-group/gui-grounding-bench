@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-030",
+  "content": "{\"elements\":[{\"name\":\"click the top-left sidebar menu icon\",\"role\":\"icon\",\"bbox\":[57,72,40,40]}],\"action\":{\"type\":\"click\",\"x\":77,\"y\":92,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the top-left sidebar menu icon.\"}}",
+  "reasoning": "We need answer JSON only. Need locate top-left sidebar menu icon. Screenshot 2360x1640. Icon near x about 77 y 92? Need bbox. It appears blue outline rectangle with left column. Likely at around [57,72] to [98,113]? Let's inspect. Top-left icon at pixel roughly 77,92. Bbox maybe [57,72,39,40]. Click point center [77,92]. Need elements array exact name. Role button/icon. Then action click x/y. Must be valid JSON no markdown. Ensure dimensions. Let's derive: image shown 2360x1640 scaled maybe original exact. Icon coordinates: left margin ~57, top ~72, width 40, height 40. So bbox [57,72,40,40], click [77,92]. Need maybe center of actual icon around x77 y92. Good.\n\nFinal JSON only.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1339,
+    "completion_tokens": 263,
+    "total_tokens": 1602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 199
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1339
+  },
+  "latency_ms": 4273
+}

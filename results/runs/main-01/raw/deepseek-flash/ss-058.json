@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-058",
+  "content": "{\"elements\":[{\"name\":\"check hourly weather\",\"role\":\"tab\",\"bbox\":[238,429,50,20]}],\"action\":{\"type\":\"click\",\"x\":263,\"y\":439,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the Hourly tab to view hourly weather.\"}}",
+  "reasoning": "We need answer JSON only. Need locate \"check hourly weather\" likely tab \"Hourly\" in bottom forecast tabs. Need bbox. Screenshot 960x540. Bottom section at y ~432 tabs Summary, Hourly, More details. \"Hourly\" text around x=257 y=439. Need bbox maybe [239,429,53,20]? Let's inspect. Tabs area y 424-458. Summary underlined. Hourly label center ~271? Actually screenshot width. At bottom: \"Summary\" x~160, \"Hourly\" x~250, \"More details\" x~339. Need exact. Target name \"check hourly weather\" maps to Hourly tab. Return role tab, bbox likely [239,429,45,20] maybe x 238 y 430 width 48 height 18. Click point center [262,439]. Action click x 262 y 439. Ensure JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 259,
+    "total_tokens": 908,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 197
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 649
+  },
+  "latency_ms": 2057
+}

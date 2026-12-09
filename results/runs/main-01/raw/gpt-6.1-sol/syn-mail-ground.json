@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-mail-ground",
+  "content": "{\"elements\":[{\"name\":\"Refresh\",\"role\":\"button\",\"bbox\":[1241,119,40,40]}],\"action\":{\"type\":\"click\",\"x\":1261,\"y\":139,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Refresh the inbox.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1611,
+    "completion_tokens": 57,
+    "total_tokens": 1668,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1609
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3641
+}

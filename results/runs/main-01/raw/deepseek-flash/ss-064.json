@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-064",
+  "content": "{\"elements\":[{\"name\":\"insert an image\",\"role\":\"icon\",\"bbox\":[218,282,24,22]}],\"action\":{\"type\":\"click\",\"x\":230,\"y\":293,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Click the image icon in the toolbar to insert an image.\"}}",
+  "reasoning": "We need answer JSON only. Need identify insert image icon bottom toolbar. Screenshot 362x313. Icons at bottom: B at x~20 y~292; I x~74; U x~107; ab x~142; bullet/list x~187; image icon x~229 y~292. Bbox for image icon maybe [218,281,24,22]? Need exact element name from request \"insert an image\". Role button/icon. Action click center. Need valid JSON. Let's estimate image icon centered around 229,292. Bounding box [218,282,23,21]. Need concise. Ensure elements array. Final only JSON no markdown.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 208,
+    "total_tokens": 740,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 144
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 532
+  },
+  "latency_ms": 1801
+}

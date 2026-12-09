@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.8-flash",
+  "model_id": "gemini-3.8-flash",
+  "case_id": "syn-sheet-annotate",
+  "content": "{\"elements\":[{\"name\":\"Share\",\"role\":\"button\",\"bbox\":[1210,127,131,41]},{\"name\":\"Formula bar\",\"role\":\"textbox\",\"bbox\":[208,204,735,40]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[758,273,73,38]},{\"name\":\"Insert chart\",\"role\":\"button\",\"bbox\":[841,273,90,38]}],\"action\":{\"type\":\"scroll\",\"x\":580,\"y\":600,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Scroll down on the spreadsheet to view more rows\"}}",
+  "reasoning": "**Identifying Elements**\n\nI'm currently pinpointing key interactive elements. My focus is on extracting specific UI components like the \"Share\" button and the \"Formula bar,\" noting their positions and dimensions for precise reference.\n\n",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1479,
+    "completion_tokens": 389,
+    "total_tokens": 1868,
+    "prompt_tokens_details": {
+      "text_tokens": 387
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 243,
+      "text_tokens": 146
+    }
+  },
+  "latency_ms": 5206
+}

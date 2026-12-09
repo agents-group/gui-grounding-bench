@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-calendar-ground",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Month view\",\n      \"role\": \"tab\",\n      \"bbox\": [1100, 176, 92, 34]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1146,\n    \"y\": 193,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Month view tab to switch to month view.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1466,
+    "completion_tokens": 1409,
+    "total_tokens": 2875,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1274,
+      "text_tokens": 135
+    }
+  },
+  "latency_ms": 19235
+}

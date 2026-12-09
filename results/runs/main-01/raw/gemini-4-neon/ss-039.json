@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-039",
+  "content": "{\"elements\": [{\"name\": \"connect wifi\", \"role\": \"icon\", \"bbox\": [522, 18, 38, 32]}], \"action\": {\"type\": \"click\", \"x\": 541, \"y\": 34, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click the Wi-Fi icon in the menu bar to connect to Wi-Fi\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1446,
+    "completion_tokens": 835,
+    "total_tokens": 2281,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 738,
+      "text_tokens": 97
+    }
+  },
+  "latency_ms": 52228
+}

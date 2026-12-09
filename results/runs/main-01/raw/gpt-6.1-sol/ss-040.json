@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-040",
+  "content": "{\"elements\":[{\"name\":\"input the email address\",\"role\":\"textbox\",\"bbox\":[193,274,790,65]}],\"action\":{\"type\":\"click\",\"x\":588,\"y\":306,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Focus the email address input field.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 206,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1940
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 143
+    }
+  },
+  "latency_ms": 7564
+}

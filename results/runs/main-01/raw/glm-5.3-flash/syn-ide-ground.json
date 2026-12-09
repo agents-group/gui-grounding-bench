@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-ide-ground",
+  "content": "{\"elements\": [{\"name\": \"name=\\\"Debug\\\" — Debug\", \"role\": \"button\", \"bbox\": [1302, 114, 112, 38]}], \"action\": {\"type\": \"click\", \"x\": 1358, \"y\": 133, \"text\": \"\", \"key\": \"\", \"direction\": \"\", \"reason\": \"Click the Debug button in the top toolbar to start debugging the current file.\"}}",
+  "reasoning": "The user wants me to locate the \"Debug\" button and return a click action to start debugging.\n\nLooking at the screenshot, there's a \"Debug\" button in the top-right area at approximately [1305, 133] center. The bounding box appears to be roughly x=1303, y=115, width=110, height=36. Let me estimate: the button spans from about x=1303 to x=1413, y=115 to y=151. Center around [1358, 133].\n\nActually, looking at the button \"Debug\" with a play icon at around x=1330, text at x=1365. The button center is around [1358, 133].\n\nLet me estimate the bbox: [1302, 114, 112, 38], center [1358, 133].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2028,
+    "completion_tokens": 267,
+    "total_tokens": 2295,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 175
+    }
+  },
+  "latency_ms": 5974
+}

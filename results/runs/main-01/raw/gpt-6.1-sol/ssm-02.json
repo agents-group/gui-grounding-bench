@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-02",
+  "content": "{\"elements\":[{\"name\":\"switch on do not disturb mode\",\"role\":\"toggle\",\"bbox\":[977,109,271,126]},{\"name\":\"adjust keyboard brightness\",\"role\":\"button\",\"bbox\":[977,255,127,127]},{\"name\":\"go to music app\",\"role\":\"button\",\"bbox\":[708,714,404,84]},{\"name\":\"bluetooth\",\"role\":\"button\",\"bbox\":[708,215,232,65]}],\"action\":{\"type\":\"click\",\"x\":1026,\"y\":173,\"reason\":\"Click the Do Not Disturb toggle to switch it on.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1695,
+    "completion_tokens": 124,
+    "total_tokens": 1819,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1693
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 7885
+}

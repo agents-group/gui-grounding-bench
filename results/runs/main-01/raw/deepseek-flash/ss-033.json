@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-033",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Always Allowed\",\n      \"role\": \"button\",\n      \"bbox\": [31, 907, 344, 50]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 200,\n    \"y\": 932,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Open the Always Allowed settings to view always allowed apps.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need locate \"Always Allowed\" element. In sidebar left, item \"Always Allowed\" around y 931, x maybe 220 text, icon at x 54. Need bbox exact element likely row. Let's inspect image dimensions 1338x1254. Sidebar items start x~32 icon, text x90. Always Allowed row around y=908-955? Let's map. At y 916? Looking screenshot, items:\nApp Usage y503\nNotifications y566\nPickups y629\nDowntime y742\nApp Limits y805\nCommunication Limits y868\nAlways Allowed y931\nContent & Privacy y994\nOptions bottom y1199.\nBounding box for \"Always Allowed\" likely [31, 908, 340, 48]? Need choose. Target name=\"view the always allowed apps\" — view the always allowed apps. Element name exact? They expect \"Always Allowed\" row. bbox likely encompasses icon + text. x=31, y=908, width=330? Let's calculate row. Text baseline center y931. Icon green square at x53 y931? Bbox icon 40x40 from x32 to 73, y911 to 952. Text \"Always Allowed\" from x89 to 279, y920-944. Row clickable maybe x30-375 y906-957. I'll return bbox [31, 907, 344, 50] or [31, 910, 344, 44]. Need one object.\n\nAction click point center of target. If bbox [31,907,344,50], center [203,932]. likely click x 200 y 931. Let's ensure click on row. Could click text x 180, y 932. \n\nNeed JSON schema with action. type click, x/y. text \"\", key \"\", direction maybe \"\"? Schema says direction up|down|left|right but can be empty string likely. Need reason. Return JSON only.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1335,
+    "completion_tokens": 531,
+    "total_tokens": 1866,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 425
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1335
+  },
+  "latency_ms": 4412
+}

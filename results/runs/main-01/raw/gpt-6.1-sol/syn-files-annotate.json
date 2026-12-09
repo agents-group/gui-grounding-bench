@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-files-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search files\",\"role\":\"textbox\",\"bbox\":[701,119,360,41]},{\"name\":\"New folder\",\"role\":\"button\",\"bbox\":[1001,191,140,41]},{\"name\":\"Sort\",\"role\":\"button\",\"bbox\":[1151,191,120,41]},{\"name\":\"Details\",\"role\":\"button\",\"bbox\":[1281,191,120,41]}],\"action\":{\"type\":\"click\",\"x\":140,\"y\":260,\"reason\":\"Click Downloads in the left sidebar to open the folder.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1659,
+    "completion_tokens": 116,
+    "total_tokens": 1775,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1657
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3845
+}

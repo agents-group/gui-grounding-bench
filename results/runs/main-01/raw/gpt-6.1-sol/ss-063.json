@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-063",
+  "content": "{\"elements\":[{\"name\":\"check the date and time menu\",\"role\":\"button\",\"bbox\":[861,504,67,36]}],\"action\":{\"type\":\"click\",\"x\":894,\"y\":522,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open the taskbar date and time menu.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 65,
+    "total_tokens": 893,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3744
+}

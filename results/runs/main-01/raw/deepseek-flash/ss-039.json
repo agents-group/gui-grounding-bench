@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "ss-039",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"connect wifi\",\n      \"role\": \"icon\",\n      \"bbox\": [528, 13, 31, 31]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 543,\n    \"y\": 28,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Wi-Fi icon in the top menu bar to connect to Wi-Fi.\"\n  }\n}",
+  "reasoning": "We need answer JSON only. Need locate \"connect wifi\" likely wifi icon in top menu bar. Screenshot 1116x648. Top bar icons: at x~543 wifi symbol? Let's inspect. There are icons around x158 chat, 236 yd, 302, 382, 447 battery, 543 wifi, 607 search, 674 stack, 735 toggle, 797 color. The wifi icon appears crescent? Actually x543 is WiFi icon (arcs). Need bbox and click center. Need target name \"connect wifi\". Role button/icon. Bbox approximate [528,16,31,32]? Need precise. Let's estimate from image: top bar y 0-54? Icons at y 26. WiFi at x543? Looking at screenshot, icons: 158,236,302,382,447,543,607,675,735,797. Wifi icon at 543. It spans maybe x527-560 y14-39. Let's set bbox [528,13,31,31]. Click [543,27]. Need maybe element name \"connect wifi\" exact request: \"connect wifi\". Return single.\n\nAction click x543 y27. Reason open wifi menu. JSON only no markdown. Ensure schema fields all.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 783,
+    "completion_tokens": 379,
+    "total_tokens": 1162,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 270
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 783
+  },
+  "latency_ms": 2996
+}

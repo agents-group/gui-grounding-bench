@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-002",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"copy link to share\",\n      \"role\": \"button\",\n      \"bbox\": [605, 2080, 140, 170]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 675,\n    \"y\": 2165,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Copy link button in the Share to menu\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1456,
+    "completion_tokens": 2821,
+    "total_tokens": 4277,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2682,
+      "text_tokens": 139
+    }
+  },
+  "latency_ms": 31673
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-032",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"stop sharing my location\",\n      \"role\": \"toggle\",\n      \"bbox\": [550, 657, 102, 62]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 601,\n    \"y\": 688,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Toggle off the Share My Location switch to stop sharing location\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 1375,
+    "total_tokens": 2833,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1238,
+      "text_tokens": 137
+    }
+  },
+  "latency_ms": 56916
+}

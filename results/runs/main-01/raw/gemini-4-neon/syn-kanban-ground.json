@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-kanban-ground",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Board settings\",\n      \"role\": \"button\",\n      \"bbox\": [1321, 175, 39, 39]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1340,\n    \"y\": 195,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the gear icon button to open board settings.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 1193,
+    "total_tokens": 2658,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1059,
+      "text_tokens": 134
+    }
+  },
+  "latency_ms": 74195
+}

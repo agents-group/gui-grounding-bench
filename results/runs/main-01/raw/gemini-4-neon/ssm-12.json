@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-12",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"user profile\", \"role\": \"button\", \"bbox\": [66, 650, 948, 210]},\n    {\"name\": \"search setttings\", \"role\": \"textbox\", \"bbox\": [68, 444, 944, 120]},\n    {\"name\": \"turn off bluetooth\", \"role\": \"button\", \"bbox\": [66, 1625, 948, 160]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 540,\n    \"y\": 755,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click on the user profile row to open it.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1497,
+    "completion_tokens": 1604,
+    "total_tokens": 3101,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1403,
+      "text_tokens": 201
+    }
+  },
+  "latency_ms": 24576
+}

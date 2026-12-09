@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-017",
+  "content": "{\"elements\":[{\"name\":\"check whether installed gitlab\",\"role\":\"link\",\"bbox\":[1968,827,272,53]}],\"action\":{\"type\":\"click\",\"x\":2104,\"y\":854,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Already installed? section.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3917,
+    "completion_tokens": 64,
+    "total_tokens": 3981,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3915
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4908
+}

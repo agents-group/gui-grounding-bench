@@ -1,0 +1,773 @@
+[
+  {
+    "id": "mail",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/mail.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Inbox",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search mail",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          420,
+          40
+        ]
+      },
+      {
+        "id": "refresh",
+        "name": "Refresh",
+        "role": "icon",
+        "bbox": [
+          1240,
+          114,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "more",
+        "name": "More",
+        "role": "icon",
+        "bbox": [
+          1290,
+          114,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "avatar",
+        "name": "Account",
+        "role": "icon",
+        "bbox": [
+          1340,
+          114,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "compose",
+        "name": "Compose",
+        "role": "button",
+        "bbox": [
+          1040,
+          184,
+          160,
+          42
+        ]
+      },
+      {
+        "id": "settings",
+        "name": "Settings",
+        "role": "icon",
+        "bbox": [
+          1340,
+          184,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "inbox",
+        "name": "Inbox",
+        "role": "button",
+        "bbox": [
+          40,
+          144,
+          198,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "files",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/files.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Downloads",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search files",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          360,
+          40
+        ]
+      },
+      {
+        "id": "upload",
+        "name": "Upload",
+        "role": "button",
+        "bbox": [
+          860,
+          184,
+          120,
+          40
+        ]
+      },
+      {
+        "id": "new_folder",
+        "name": "New folder",
+        "role": "button",
+        "bbox": [
+          1000,
+          184,
+          140,
+          40
+        ]
+      },
+      {
+        "id": "sort",
+        "name": "Sort",
+        "role": "button",
+        "bbox": [
+          1150,
+          184,
+          120,
+          40
+        ]
+      },
+      {
+        "id": "details",
+        "name": "Details",
+        "role": "button",
+        "bbox": [
+          1280,
+          184,
+          120,
+          40
+        ]
+      },
+      {
+        "id": "downloads",
+        "name": "Downloads",
+        "role": "button",
+        "bbox": [
+          40,
+          232,
+          198,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "settings",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/settings.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Bluetooth & devices",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search settings",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          360,
+          40
+        ]
+      },
+      {
+        "id": "display",
+        "name": "Display",
+        "role": "card",
+        "bbox": [
+          290,
+          354,
+          320,
+          110
+        ]
+      },
+      {
+        "id": "privacy",
+        "name": "Privacy",
+        "role": "button",
+        "bbox": [
+          40,
+          364,
+          198,
+          36
+        ]
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "role": "toggle",
+        "bbox": [
+          1140,
+          214,
+          64,
+          32
+        ]
+      },
+      {
+        "id": "wifi",
+        "name": "Wi-Fi",
+        "role": "toggle",
+        "bbox": [
+          1140,
+          284,
+          64,
+          32
+        ]
+      },
+      {
+        "id": "add_device",
+        "name": "Add device",
+        "role": "button",
+        "bbox": [
+          1000,
+          384,
+          180,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sheet",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/sheet.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Q4 Budget.xlsx",
+    "elements": [
+      {
+        "id": "share",
+        "name": "Share",
+        "role": "button",
+        "bbox": [
+          1210,
+          114,
+          130,
+          36
+        ]
+      },
+      {
+        "id": "formula",
+        "name": "Formula bar",
+        "role": "input",
+        "bbox": [
+          300,
+          182,
+          760,
+          36
+        ]
+      },
+      {
+        "id": "find",
+        "name": "Find",
+        "role": "input",
+        "bbox": [
+          1100,
+          182,
+          160,
+          36
+        ]
+      },
+      {
+        "id": "filter",
+        "name": "Filter",
+        "role": "button",
+        "bbox": [
+          1090,
+          242,
+          110,
+          36
+        ]
+      },
+      {
+        "id": "chart",
+        "name": "Insert chart",
+        "role": "button",
+        "bbox": [
+          1210,
+          242,
+          130,
+          36
+        ]
+      },
+      {
+        "id": "grid",
+        "name": "Spreadsheet grid",
+        "role": "button",
+        "bbox": [
+          290,
+          292,
+          1120,
+          600
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chat",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/chat.png",
+    "width": 1440,
+    "height": 900,
+    "title": "# design",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search messages",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          420,
+          40
+        ]
+      },
+      {
+        "id": "members",
+        "name": "Members",
+        "role": "icon",
+        "bbox": [
+          1340,
+          114,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "channels",
+        "name": "Channel list",
+        "role": "button",
+        "bbox": [
+          40,
+          184,
+          198,
+          36
+        ]
+      },
+      {
+        "id": "attach",
+        "name": "Attach file",
+        "role": "icon",
+        "bbox": [
+          1180,
+          814,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "emoji",
+        "name": "Emoji",
+        "role": "icon",
+        "bbox": [
+          1230,
+          814,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "send",
+        "name": "Send",
+        "role": "button",
+        "bbox": [
+          1290,
+          814,
+          110,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/shop.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Nimbus Store",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search products",
+        "role": "input",
+        "bbox": [
+          480,
+          108,
+          420,
+          44
+        ]
+      },
+      {
+        "id": "wishlist",
+        "name": "Wishlist",
+        "role": "icon",
+        "bbox": [
+          1240,
+          108,
+          44,
+          44
+        ]
+      },
+      {
+        "id": "cart",
+        "name": "Cart",
+        "role": "icon",
+        "bbox": [
+          1300,
+          108,
+          44,
+          44
+        ]
+      },
+      {
+        "id": "size_l",
+        "name": "Size Large",
+        "role": "chip",
+        "bbox": [
+          1040,
+          504,
+          70,
+          40
+        ]
+      },
+      {
+        "id": "add_to_cart",
+        "name": "Add to cart",
+        "role": "button",
+        "bbox": [
+          900,
+          584,
+          280,
+          56
+        ]
+      },
+      {
+        "id": "reviews",
+        "name": "Reviews",
+        "role": "button",
+        "bbox": [
+          900,
+          674,
+          180,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ide",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/ide.png",
+    "width": 1440,
+    "height": 900,
+    "title": "app.py",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search files",
+        "role": "input",
+        "bbox": [
+          860,
+          114,
+          240,
+          36
+        ]
+      },
+      {
+        "id": "run",
+        "name": "Run",
+        "role": "button",
+        "bbox": [
+          1180,
+          114,
+          110,
+          36
+        ]
+      },
+      {
+        "id": "debug",
+        "name": "Debug",
+        "role": "button",
+        "bbox": [
+          1300,
+          114,
+          110,
+          36
+        ]
+      },
+      {
+        "id": "explorer",
+        "name": "File explorer",
+        "role": "button",
+        "bbox": [
+          40,
+          184,
+          198,
+          36
+        ]
+      },
+      {
+        "id": "editor",
+        "name": "Editor",
+        "role": "button",
+        "bbox": [
+          290,
+          184,
+          1120,
+          560
+        ]
+      },
+      {
+        "id": "terminal",
+        "name": "Terminal",
+        "role": "button",
+        "bbox": [
+          290,
+          764,
+          1120,
+          120
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calendar",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/calendar.png",
+    "width": 1440,
+    "height": 900,
+    "title": "December 2026",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search calendar",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          260,
+          40
+        ]
+      },
+      {
+        "id": "today",
+        "name": "Today",
+        "role": "button",
+        "bbox": [
+          980,
+          114,
+          100,
+          40
+        ]
+      },
+      {
+        "id": "new_event",
+        "name": "New event",
+        "role": "button",
+        "bbox": [
+          1160,
+          114,
+          150,
+          40
+        ]
+      },
+      {
+        "id": "week",
+        "name": "Week view",
+        "role": "tab",
+        "bbox": [
+          1000,
+          174,
+          90,
+          34
+        ]
+      },
+      {
+        "id": "month",
+        "name": "Month view",
+        "role": "tab",
+        "bbox": [
+          1100,
+          174,
+          90,
+          34
+        ]
+      },
+      {
+        "id": "calendar_list",
+        "name": "Calendar list",
+        "role": "button",
+        "bbox": [
+          40,
+          324,
+          198,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "analytics",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/analytics.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Product analytics",
+    "elements": [
+      {
+        "id": "date_range",
+        "name": "Date range",
+        "role": "button",
+        "bbox": [
+          980,
+          114,
+          200,
+          40
+        ]
+      },
+      {
+        "id": "export",
+        "name": "Export",
+        "role": "button",
+        "bbox": [
+          1200,
+          114,
+          110,
+          40
+        ]
+      },
+      {
+        "id": "filter",
+        "name": "Filter",
+        "role": "button",
+        "bbox": [
+          1320,
+          114,
+          90,
+          40
+        ]
+      },
+      {
+        "id": "refresh",
+        "name": "Refresh",
+        "role": "icon",
+        "bbox": [
+          1320,
+          174,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "segments",
+        "name": "Segments",
+        "role": "button",
+        "bbox": [
+          40,
+          232,
+          198,
+          36
+        ]
+      },
+      {
+        "id": "chart",
+        "name": "Revenue chart",
+        "role": "button",
+        "bbox": [
+          290,
+          344,
+          1120,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kanban",
+    "kind": "synthetic",
+    "image": "data/cases/synthetic/kanban.png",
+    "width": 1440,
+    "height": 900,
+    "title": "Sprint 42",
+    "elements": [
+      {
+        "id": "search",
+        "name": "Search board",
+        "role": "input",
+        "bbox": [
+          700,
+          114,
+          340,
+          40
+        ]
+      },
+      {
+        "id": "new_task",
+        "name": "New task",
+        "role": "button",
+        "bbox": [
+          1160,
+          114,
+          150,
+          40
+        ]
+      },
+      {
+        "id": "filter",
+        "name": "Filter",
+        "role": "button",
+        "bbox": [
+          1320,
+          114,
+          90,
+          40
+        ]
+      },
+      {
+        "id": "settings",
+        "name": "Board settings",
+        "role": "icon",
+        "bbox": [
+          1320,
+          174,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "assignee",
+        "name": "Assignee",
+        "role": "icon",
+        "bbox": [
+          1240,
+          244,
+          40,
+          40
+        ]
+      },
+      {
+        "id": "board",
+        "name": "Board",
+        "role": "button",
+        "bbox": [
+          290,
+          204,
+          1120,
+          680
+        ]
+      }
+    ]
+  }
+]

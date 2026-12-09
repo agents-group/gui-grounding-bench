@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-021",
+  "content": "{\"elements\":[{\"name\":\"add a new one\",\"role\":\"button\",\"bbox\":[1773,16,88,64]}],\"action\":{\"type\":\"click\",\"x\":1817,\"y\":48,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the add-new menu using the plus button.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3914,
+    "completion_tokens": 114,
+    "total_tokens": 4028,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  },
+  "latency_ms": 5678
+}

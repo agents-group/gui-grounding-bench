@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-028",
+  "content": "{\"elements\":[{\"name\":\"sign in\",\"role\":\"button\",\"bbox\":[2160,1446,112,52]}],\"action\":{\"type\":\"click\",\"x\":2216,\"y\":1472,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click Sign in link in banner\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 92,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5161,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 5157,
+      "cached_tokens": 0
+    },
+    "total_tokens": 5253
+  },
+  "latency_ms": 35620
+}

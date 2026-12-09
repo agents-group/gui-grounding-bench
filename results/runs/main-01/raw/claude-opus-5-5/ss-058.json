@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-058",
+  "content": "{\"elements\":[{\"name\":\"check hourly weather\",\"role\":\"tab\",\"bbox\":[250,428,56,22]}],\"action\":{\"type\":\"click\",\"x\":278,\"y\":439,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Click Hourly tab\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 90,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1137,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1133,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1227
+  },
+  "latency_ms": 33707
+}

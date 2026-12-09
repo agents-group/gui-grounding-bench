@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-006",
+  "content": "{\"elements\": [{\"name\": \"check tuesday data details\", \"role\": \"button\", \"bbox\": [202, 900, 68, 315]}], \"action\": {\"type\": \"click\", \"x\": 236, \"y\": 1058, \"text\": \"\", \"key\": \"\", \"direction\": \"up\", \"reason\": \"Click the Tuesday bar in the screen time chart to view Tuesday's data details.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1459,
+    "completion_tokens": 1247,
+    "total_tokens": 2706,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1142,
+      "text_tokens": 105
+    }
+  },
+  "latency_ms": 20823
+}

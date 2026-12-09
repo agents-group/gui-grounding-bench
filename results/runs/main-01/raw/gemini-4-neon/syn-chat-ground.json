@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-chat-ground",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Members\",\n      \"role\": \"button\",\n      \"bbox\": [1340, 115, 40, 40]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1360,\n    \"y\": 135,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the top-right Members icon button to view channel members.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1472,
+    "completion_tokens": 1659,
+    "total_tokens": 3131,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1523,
+      "text_tokens": 136
+    }
+  },
+  "latency_ms": 28301
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-057",
+  "content": "{\"elements\":[{\"name\":\"check email and account\",\"role\":\"link\",\"bbox\":[23,204,327,51]}],\"action\":{\"type\":\"click\",\"x\":186,\"y\":230,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open Email and accounts.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 812,
+    "completion_tokens": 59,
+    "total_tokens": 871,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4457
+}

@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-calendar-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search calendar\", \"role\": \"textbox\", \"bbox\": [703, 117, 257, 36]},\n    {\"name\": \"Today\", \"role\": \"button\", \"bbox\": [982, 117, 102, 36]},\n    {\"name\": \"New event\", \"role\": \"button\", \"bbox\": [1161, 117, 150, 37]},\n    {\"name\": \"Week view\", \"role\": \"button\", \"bbox\": [1002, 178, 92, 28]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1236,\n    \"y\": 136,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the 'New event' button to start creating a new event.\"\n  }\n}",
+  "reasoning": "Let me identify the key elements:\n\n1. \"Search calendar\" - search box at around [703, 117, 257, 36]. Center around (831, 135).\n2. \"Today\" - button at around [982, 117, 102, 36]. Center around (1031, 135).\n3. \"New event\" - purple button at around [1161, 117, 150, 37]. Center around (1236, 136).\n4. \"Week view\" - pill button at around [1002, 178, 92, 28]. Center around (1046, 192).\n\nTask 2: Create a new event → click \"New event\" button at (1236, 136).",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 357,
+    "total_tokens": 2433,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 162
+    }
+  },
+  "latency_ms": 6154
+}

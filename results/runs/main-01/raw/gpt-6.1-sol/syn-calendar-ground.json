@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-calendar-ground",
+  "content": "{\"elements\":[{\"name\":\"Month view\",\"role\":\"button\",\"bbox\":[1101,180,91,36]}],\"action\":{\"type\":\"click\",\"x\":1146,\"y\":198,\"reason\":\"Switch to month view.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 51,
+    "total_tokens": 1665,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1612
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 3307
+}

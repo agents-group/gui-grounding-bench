@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-019",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view all solutions\",\n      \"role\": \"link\",\n      \"bbox\": [640, 990, 338, 36]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 809,\n    \"y\": 1008,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the 'View all solutions' link in the Solutions dropdown menu.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1475,
+    "completion_tokens": 1021,
+    "total_tokens": 2496,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 882,
+      "text_tokens": 139
+    }
+  },
+  "latency_ms": 19475
+}

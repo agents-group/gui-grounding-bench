@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-002",
+  "content": "{\"elements\":[{\"name\":\"copy link to share\",\"role\":\"button\",\"bbox\":[580,2070,190,200]}],\"action\":{\"type\":\"click\",\"x\":675,\"y\":2155,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Tap Copy link option\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 90,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 3790,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 3786,
+      "cached_tokens": 0
+    },
+    "total_tokens": 3880
+  },
+  "latency_ms": 5898
+}

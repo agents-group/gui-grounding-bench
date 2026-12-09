@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-analytics-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Date range\", \"role\": \"button\", \"bbox\": [981, 115, 200, 40]},\n    {\"name\": \"Export\", \"role\": \"button\", \"bbox\": [1197, 115, 113, 40]},\n    {\"name\": \"Filter\", \"role\": \"button\", \"bbox\": [1322, 115, 88, 40]},\n    {\"name\": \"Refresh\", \"role\": \"button\", \"bbox\": [1322, 179, 40, 36]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1081,\n    \"y\": 135,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Date range button to change the date range to the last 30 days.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1517,
+    "completion_tokens": 1434,
+    "total_tokens": 2951,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1193,
+      "text_tokens": 241
+    }
+  },
+  "latency_ms": 25548
+}

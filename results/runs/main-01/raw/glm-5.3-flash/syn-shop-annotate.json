@@ -1,0 +1,20 @@
+{
+  "model": "auto/glm-5.3-flash",
+  "model_id": "glm-5.3-flash",
+  "case_id": "syn-shop-annotate",
+  "content": "{\n  \"elements\": [\n    {\"name\": \"Search products\", \"role\": \"textbox\", \"bbox\": [484, 113, 417, 39]},\n    {\"name\": \"Size Large\", \"role\": \"button\", \"bbox\": [1040, 506, 71, 37]},\n    {\"name\": \"Add to cart\", \"role\": \"button\", \"bbox\": [901, 585, 280, 55]},\n    {\"name\": \"Reviews\", \"role\": \"button\", \"bbox\": [901, 677, 180, 36]}\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1075,\n    \"y\": 524,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"\",\n    \"reason\": \"Click the Size Large option to select size Large.\"\n  }\n}",
+  "reasoning": "Let me identify the elements:\n\n1. \"Search products\" — the search box at top center: approximately [484, 113] to [901, 152]. The search box spans roughly x=484 to x=901, y=113 to y=152. So bbox [484, 113, 417, 39]. Click point around [692, 132].\n\n2. \"Size Large\" — the dark pill button at [1040, 506] to [1111, 543]. Center ~[1075, 524]. bbox [1040, 506, 71, 37].\n\n3. \"Add to cart\" — the purple button [901, 585] to [1181, 640]. Center ~[1040, 613]. bbox [901, 585, 280, 55].\n\n4. \"Reviews\" — the button below, [901, 677] to [1081, 713]. Center ~[991, 695]. bbox [901, 677, 180, 36].\n\nNext action: click \"Size Large\" at [1075, 524].",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2077,
+    "completion_tokens": 456,
+    "total_tokens": 2533,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 262
+    }
+  },
+  "latency_ms": 8487
+}

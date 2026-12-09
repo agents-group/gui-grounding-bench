@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-023",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"enable static application security testing\",\n      \"role\": \"toggle\",\n      \"bbox\": [669, 1116, 32, 32]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 685,\n    \"y\": 1132,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the checkbox to enable Static Application Security Testing (SAST)\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1481,
+    "completion_tokens": 1551,
+    "total_tokens": 3032,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1411,
+      "text_tokens": 140
+    }
+  },
+  "latency_ms": 28093
+}

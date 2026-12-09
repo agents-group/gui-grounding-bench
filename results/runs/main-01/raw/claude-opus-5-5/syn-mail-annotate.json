@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "syn-mail-annotate",
+  "content": "{\"elements\":[{\"name\":\"Search mail\",\"role\":\"textbox\",\"bbox\":[702,116,418,38]},{\"name\":\"Compose\",\"role\":\"button\",\"bbox\":[1041,185,160,42]},{\"name\":\"Settings\",\"role\":\"button\",\"bbox\":[1341,186,40,40]},{\"name\":\"Inbox\",\"role\":\"tab\",\"bbox\":[42,146,196,36]}],\"action\":{\"type\":\"type\",\"x\":911,\"y\":135,\"text\":\"quarterly report\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Type query into search box\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 180,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2230,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 2226,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2410
+  },
+  "latency_ms": 10236
+}

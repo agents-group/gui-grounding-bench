@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-031",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"view personal information\",\n      \"role\": \"icon\",\n      \"bbox\": [1028, 302, 84, 84]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1070,\n    \"y\": 344,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the profile icon in the top right to view personal information.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 851,
+    "total_tokens": 2304,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 713,
+      "text_tokens": 138
+    }
+  },
+  "latency_ms": 52000
+}

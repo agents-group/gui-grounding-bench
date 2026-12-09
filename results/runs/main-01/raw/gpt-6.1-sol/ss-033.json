@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-033",
+  "content": "{\"elements\":[{\"name\":\"view the always allowed apps\",\"role\":\"tab\",\"bbox\":[31,922,253,52]}],\"action\":{\"type\":\"click\",\"x\":158,\"y\":948,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open Always Allowed to view the always allowed apps.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1997,
+    "completion_tokens": 65,
+    "total_tokens": 2062,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1995
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4204
+}

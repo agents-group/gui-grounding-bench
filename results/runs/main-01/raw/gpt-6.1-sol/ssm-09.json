@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ssm-09",
+  "content": "{\"elements\":[{\"name\":\"home\",\"role\":\"button\",\"bbox\":[14,61,79,26]},{\"name\":\"\\\"back to previous page\\\" button\",\"role\":\"button\",\"bbox\":[7,5,31,27]},{\"name\":\"fax option\",\"role\":\"button\",\"bbox\":[347,282,91,43]},{\"name\":\"need some help\",\"role\":\"link\",\"bbox\":[947,371,94,27]}],\"action\":{\"type\":\"click\",\"x\":54,\"y\":74,\"reason\":\"Click Home to switch to home.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 180,
+    "total_tokens": 1653,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1471
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "latency_ms": 6897
+}

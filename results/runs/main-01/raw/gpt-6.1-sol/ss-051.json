@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-051",
+  "content": "{\"elements\":[{\"name\":\"view the result of erie country\",\"role\":\"link\",\"bbox\":[29,760,586,76]}],\"action\":{\"type\":\"click\",\"x\":322,\"y\":798,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open the search result for Town of Boston, Erie County, New York.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3923,
+    "completion_tokens": 72,
+    "total_tokens": 3995,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3921
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 12399
+}

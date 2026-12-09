@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-026",
+  "content": "{\"elements\":[{\"name\":\"adjust accessibility settings\",\"role\":\"button\",\"bbox\":[48,635,1073,144]}],\"action\":{\"type\":\"click\",\"x\":584,\"y\":707,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open Accessibility settings\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 94,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4270,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 4266,
+      "cached_tokens": 0
+    },
+    "total_tokens": 4364
+  },
+  "latency_ms": 11148
+}

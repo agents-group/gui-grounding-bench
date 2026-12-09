@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-009",
+  "content": "{\"elements\":[{\"name\":\"check the books on true crime\",\"role\":\"link\",\"bbox\":[918,142,184,38]}],\"action\":{\"type\":\"click\",\"x\":1010,\"y\":161,\"reason\":\"Open the True Crime section to browse its books.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3920,
+    "completion_tokens": 59,
+    "total_tokens": 3979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3918
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5355
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-064",
+  "content": "{\"elements\":[{\"name\":\"insert an image\",\"role\":\"button\",\"bbox\":[233,289,23,22]}],\"action\":{\"type\":\"click\",\"x\":244,\"y\":300,\"reason\":\"Click the image button to insert an image.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 151,
+    "total_tokens": 580,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    }
+  },
+  "latency_ms": 5334
+}

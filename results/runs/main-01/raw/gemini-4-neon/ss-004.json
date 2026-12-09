@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-004",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"scan qr code\",\n      \"role\": \"button\",\n      \"bbox\": [75, 250, 120, 165]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 135,\n    \"y\": 332,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the Scan button to scan a QR code\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 794,
+    "total_tokens": 2247,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 660,
+      "text_tokens": 134
+    }
+  },
+  "latency_ms": 55027
+}

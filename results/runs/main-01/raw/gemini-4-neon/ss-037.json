@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ss-037",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"get the bear markdown notes app\",\n      \"role\": \"button\",\n      \"bbox\": [1068, 233, 130, 44]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1133,\n    \"y\": 255,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the GET button next to Bear Markdown Notes to download the app\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1464,
+    "completion_tokens": 1222,
+    "total_tokens": 2686,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1079,
+      "text_tokens": 143
+    }
+  },
+  "latency_ms": 23999
+}

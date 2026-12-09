@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "ssm-01",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"insert 3d shapes item\",\n      \"role\": \"tab\",\n      \"bbox\": [342, 36, 58, 44]\n    },\n    {\n      \"name\": \"undo\",\n      \"role\": \"button\",\n      \"bbox\": [960, 36, 38, 44]\n    },\n    {\n      \"name\": \"\\\"select all\\\"\",\n      \"role\": \"button\",\n      \"bbox\": [959, 234, 103, 66]\n    },\n    {\n      \"name\": \"rotate left\",\n      \"role\": \"button\",\n      \"bbox\": [959, 541, 48, 48]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 371,\n    \"y\": 58,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"up\",\n    \"reason\": \"Click the 3D shapes button in the top toolbar to insert 3D shapes.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1507,
+    "completion_tokens": 2542,
+    "total_tokens": 4049,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2263,
+      "text_tokens": 279
+    }
+  },
+  "latency_ms": 59780
+}

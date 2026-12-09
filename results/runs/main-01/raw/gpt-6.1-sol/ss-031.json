@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-031",
+  "content": "{\"elements\":[{\"name\":\"view personal information\",\"role\":\"button\",\"bbox\":[1026,302,88,86]}],\"action\":{\"type\":\"click\",\"x\":1070,\"y\":345,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Open personal information using the profile button.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3271,
+    "completion_tokens": 63,
+    "total_tokens": 3334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3269
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5336
+}

@@ -1,0 +1,21 @@
+{
+  "model": "cm/gemini-4-neon",
+  "model_id": "gemini-4-neon",
+  "case_id": "syn-chat-annotate",
+  "content": "{\n  \"elements\": [\n    {\n      \"name\": \"Search messages\",\n      \"role\": \"textbox\",\n      \"bbox\": [700, 115, 420, 40]\n    },\n    {\n      \"name\": \"Channel list\",\n      \"role\": \"other\",\n      \"bbox\": [40, 148, 200, 215]\n    },\n    {\n      \"name\": \"Attach file\",\n      \"role\": \"button\",\n      \"bbox\": [1182, 815, 40, 40]\n    },\n    {\n      \"name\": \"Send\",\n      \"role\": \"button\",\n      \"bbox\": [1290, 815, 110, 40]\n    }\n  ],\n  \"action\": {\n    \"type\": \"click\",\n    \"x\": 1345,\n    \"y\": 835,\n    \"text\": \"\",\n    \"key\": \"\",\n    \"direction\": \"down\",\n    \"reason\": \"Click the Send button to send the current message.\"\n  }\n}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 1500,
+    "total_tokens": 3014,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1225,
+      "text_tokens": 275
+    }
+  },
+  "latency_ms": 59295
+}

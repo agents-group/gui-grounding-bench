@@ -1,0 +1,22 @@
+{
+  "model": "cm/deepseek-flash",
+  "model_id": "deepseek-flash",
+  "case_id": "syn-kanban-ground",
+  "content": "{\"elements\":[{\"name\":\"Board settings\",\"role\":\"button\",\"bbox\":[1324,181,32,32]}],\"action\":{\"type\":\"click\",\"x\":1340,\"y\":197,\"text\":\"\",\"key\":\"\",\"direction\":\"\",\"reason\":\"Open board settings via the gear icon\"}}",
+  "reasoning": "We need answer JSON only. Need locate Board settings. Screenshot top right near filter there is gear icon likely board settings at approx x=1340 y=197, bbox maybe 18x18. Need action click center. Need exact element name \"Board settings\". Role icon/button. Bbox [1331,189,18,18]? Let's inspect image dimensions 1440x900. Gear icon visible at right edge above columns, around x=1340, y=197. The white rounded square maybe 32x32 from 1324 to 1356? Let's estimate. In screenshot gear centered at 1340,197. It sits top right of board, below Filter button. Bounding box maybe [1324,181,32,32]. Need accurate enough. Action click center 1340,197.\n\nReturn elements array one object. Action type click x 1340 y 197 text \"\" key \"\" direction \"\"? Schema asks direction. Reason short. No markdown. Ensure valid JSON.",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1128,
+    "completion_tokens": 274,
+    "total_tokens": 1402,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 213
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1128
+  },
+  "latency_ms": 2294
+}

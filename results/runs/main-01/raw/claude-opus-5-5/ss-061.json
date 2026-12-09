@@ -1,0 +1,21 @@
+{
+  "model": "cm/claude-opus-5-5",
+  "model_id": "claude-opus-5-5",
+  "case_id": "ss-061",
+  "content": "{\"elements\":[{\"name\":\"refresh the page\",\"role\":\"button\",\"bbox\":[26,22,26,26]}],\"action\":{\"type\":\"click\",\"x\":39,\"y\":35,\"text\":\"\",\"key\":\"\",\"direction\":\"up\",\"reason\":\"Click the browser refresh button\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 89,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1134,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 1130,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1223
+  },
+  "latency_ms": 32581
+}

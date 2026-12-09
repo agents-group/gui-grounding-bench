@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "ss-049",
+  "content": "{\"elements\":[{\"name\":\"open page about arsene wenger\",\"role\":\"link\",\"bbox\":[786,1097,865,154]}],\"action\":{\"type\":\"click\",\"x\":1218,\"y\":1174,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the Arsène Wenger search suggestion.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3923,
+    "completion_tokens": 68,
+    "total_tokens": 3991,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3921
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 5223
+}

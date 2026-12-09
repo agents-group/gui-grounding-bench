@@ -1,0 +1,21 @@
+{
+  "model": "cm/gpt-6.1-sol",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "syn-analytics-annotate",
+  "content": "{\"elements\":[{\"name\":\"Date range\",\"role\":\"button\",\"bbox\":[981,119,200,41]},{\"name\":\"Export\",\"role\":\"button\",\"bbox\":[1201,119,110,41]},{\"name\":\"Filter\",\"role\":\"button\",\"bbox\":[1321,119,90,41]},{\"name\":\"Refresh\",\"role\":\"button\",\"bbox\":[1321,181,40,41]}],\"action\":{\"type\":\"click\",\"x\":1081,\"y\":139,\"text\":\"\",\"key\":\"\",\"direction\":\"down\",\"reason\":\"Open the date range selector to choose the last 30 days.\"}}",
+  "reasoning": "",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1663,
+    "completion_tokens": 126,
+    "total_tokens": 1789,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1661
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_ms": 4292
+}
